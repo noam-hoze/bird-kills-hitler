@@ -39,6 +39,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_VO_Hitler_Shoot_Shout" ID="{D2C042F6-CE68-4645-83AB-D1A35AE66392}">
+					<ChildrenList>
+						<Action Name="" ID="{17D0D090-A6FD-4AC9-87B3-B0DE119047EA}" ShortID="697372328">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Hitler_Shoot_shouts" ID="{B938B5B7-57A6-45A2-BB17-42EADA200A66}" WorkUnitID="{4A1D12BE-B356-47F0-9CF6-9EE29A567908}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

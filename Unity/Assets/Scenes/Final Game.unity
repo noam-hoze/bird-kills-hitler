@@ -29797,6 +29797,11 @@ MonoBehaviour:
   fadeDuration: 1
   displayDuration: 3
   endCanvas: {fileID: 282601482}
+  shootSoundEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: e6903394f751e4bd297a5cc15eea040d,
+      type: 2}
   projectilePrefab: {fileID: 8039217772709648041, guid: b3aa7b5c44c3e43f5b1280a353b76c02,
     type: 3}
   minShootInterval: 1

@@ -37,6 +37,9 @@ public class HitlerBehavior : MonoBehaviour
     public float displayDuration = 3f;
     public GameObject endCanvas;
 
+    [Header("Shoot Sound Event")]
+    public AK.Wwise.Event shootSoundEvent;
+
     // Health Bar UI
     private float maxHealth = 100f;
     private float currentHealth;
@@ -291,6 +294,13 @@ public class HitlerBehavior : MonoBehaviour
                     // Face player and shoot
                     transform.rotation = Quaternion.LookRotation(player.transform.position - transform.position);
                     anim.SetInteger("State", 2); // Use hurt animation for shooting
+                    
+                    // Trigger Hitler attack sound
+                    if (shootSoundEvent != null)
+                    {
+                        shootSoundEvent.Post(gameObject);
+                    }
+                    
                     if (!isGameOver)  // Only create projectile if game is not over
                     {
                         GameObject projectile = Instantiate(projectilePrefab, transform.position + transform.forward * 2f + Vector3.up * 1.5f, transform.rotation);
