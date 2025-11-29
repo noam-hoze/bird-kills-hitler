@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{A0510643-B3BF-4EB1-B897-B06D234FDAD1}" SchemaVersion="123">
+	<Triggers>
+		<WorkUnit Name="Default Work Unit" ID="{A0510643-B3BF-4EB1-B897-B06D234FDAD1}" PersistMode="Standalone">
+			<ChildrenList>
+				<Trigger Name="phrase_strings_1" ID="{3CA5F646-6493-476B-873F-C0E18E945A9B}"/>
+			</ChildrenList>
+		</WorkUnit>
+	</Triggers>
+</WwiseDocument>

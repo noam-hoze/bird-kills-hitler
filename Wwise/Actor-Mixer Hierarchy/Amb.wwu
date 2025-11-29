@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{031F3329-BFD3-46E5-9436-0033F99CC513}" SchemaVersion="123">
+	<AudioObjects>
+		<WorkUnit Name="Amb" ID="{031F3329-BFD3-46E5-9436-0033F99CC513}" PersistMode="Standalone">
+			<ChildrenList>
+				<ActorMixer Name="AMB_Weather" ID="{48711D34-0186-47A1-A2EE-5692BEB339EC}" ShortID="1046586380">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Amb" ID="{B80B8B9C-07B0-4FE4-A4B1-3FBAFA345578}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<RandomSequenceContainer Name="AMB_Weather_Thunder" ID="{77228391-1602-4C91-961A-56BD48A3433A}" ShortID="119109130">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="7"/>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>12</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="AMB_Thunder_01" ID="{DFF22F77-75BD-4530-81EC-B83EA5E059DD}" ShortID="485296375">
+									<PropertyList>
+										<Property Name="Color" Type="int16" Value="7"/>
+										<Property Name="OverrideColor" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="utomp3_com - Thunder Sound Effect  No Copyright" ID="{38A0EFEF-7A5B-4A74-8BCB-F201F2ED4A02}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="5.4"/>
+												<Property Name="FadeOutShape" Type="int16" Value="1"/>
+												<Property Name="LoopBegin" Type="Real64" Value="1.08259824101906"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.947565418936085"/>
+												<Property Name="TrimEnd" Type="Real64" Value="10.2458270946804"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>utomp3.com - Thunder Sound Effect  No Copyright.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="484360974"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="utomp3_com - Thunder Sound Effect  No Copyright" ID="{38A0EFEF-7A5B-4A74-8BCB-F201F2ED4A02}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Thunder_02" ID="{9179E29D-D70E-4DD3-B59B-43933AF69E38}" ShortID="750481360">
+									<PropertyList>
+										<Property Name="Color" Type="int16" Value="7"/>
+										<Property Name="OverrideColor" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="utomp3_com - Thunder Sound Effect  No Copyright" ID="{91AC0A8F-D180-441D-B991-AA0F988DFF71}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="3"/>
+												<Property Name="FadeOutShape" Type="int16" Value="1"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="10.0436076532286"/>
+												<Property Name="TrimEnd" Type="Real64" Value="21.1430658110111"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>utomp3.com - Thunder Sound Effect  No Copyright.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="47186934"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="utomp3_com - Thunder Sound Effect  No Copyright" ID="{91AC0A8F-D180-441D-B991-AA0F988DFF71}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Thunder_03" ID="{16AE2181-B950-46D2-BB6D-ED6BC9DB01BA}" ShortID="233097681">
+									<PropertyList>
+										<Property Name="Color" Type="int16" Value="7"/>
+										<Property Name="OverrideColor" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="utomp3_com - Thunder Sound Effect  No Copyright" ID="{FB0B70FF-A329-4AF5-B060-A23CFE779B58}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="3.4"/>
+												<Property Name="FadeOutShape" Type="int16" Value="1"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="26.7334986965643"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>utomp3.com - Thunder Sound Effect  No Copyright.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="822966481"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="utomp3_com - Thunder Sound Effect  No Copyright" ID="{FB0B70FF-A329-4AF5-B060-A23CFE779B58}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<ActorMixer Name="AMB_Weather_Rain" ID="{2B7E1719-B057-4A2F-B2AD-29F076BD7E7A}" ShortID="929608612">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="AMB_Rain_Medium_Loop" ID="{F1046B11-35AE-4FB5-A2A6-C698A1F96AA3}" ShortID="366850685">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="STORM_Storm Rain Rumble Thunder Heavy Rain_PSE_GEN5_Hs5h8" ID="{76A66BAE-7E4D-4532-863E-B8E994269D99}">
+											<Language>SFX</Language>
+											<AudioFile>STORM_Storm Rain Rumble Thunder Heavy Rain_PSE_GEN5_Hs5h8.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="593795747"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="STORM_Storm Rain Rumble Thunder Heavy Rain_PSE_GEN5_Hs5h8" ID="{76A66BAE-7E4D-4532-863E-B8E994269D99}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{DDC5C2AB-5437-44DB-B0FA-81C64AF03BC8}" ShortID="376525252">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="rainVolumeRTPC" ID="{B61BCE3C-A0A0-4470-9858-0A770DAD5BC1}" WorkUnitID="{7971B10C-5EF9-41BB-BFE2-4EF3CE835CFD}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{A665A04B-2300-4AA1-8070-CD0A92A04707}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Log2</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>1.17968</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Log2</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>39.83666</XPos>
+																		<YPos>-8.40155999999999</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Log2</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>80.0388</XPos>
+																		<YPos>-2.21939</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Log2</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>0</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</ActorMixer>
+					</ChildrenList>
+				</ActorMixer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

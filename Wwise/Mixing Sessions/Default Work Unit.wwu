@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{FF2B597D-F839-4192-A94C-D65206565B8F}" SchemaVersion="123">
+	<MixingSessions>
+		<WorkUnit Name="Default Work Unit" ID="{FF2B597D-F839-4192-A94C-D65206565B8F}" PersistMode="Standalone">
+			<ChildrenList>
+				<MixingSession Name="New Mixing Session" ID="{CD93841A-7F9C-470E-AA73-1978DF224033}">
+					<ObjectList>
+						<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+						<ObjectRef Name="Amb" ID="{B80B8B9C-07B0-4FE4-A4B1-3FBAFA345578}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+						<ObjectRef Name="Music" ID="{70457B6E-7244-447F-9050-E327FD6788B7}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+						<ObjectRef Name="Dialogue" ID="{18526DC7-12A0-42B8-8379-C2C42098DC57}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+						<ObjectRef Name="Bird Phrases" ID="{2C5AF936-D1EB-4476-AA3C-FD4A5CD35C2B}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+					</ObjectList>
+				</MixingSession>
+			</ChildrenList>
+		</WorkUnit>
+	</MixingSessions>
+</WwiseDocument>

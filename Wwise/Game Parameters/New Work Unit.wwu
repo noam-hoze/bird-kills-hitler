@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{7971B10C-5EF9-41BB-BFE2-4EF3CE835CFD}" SchemaVersion="123">
+	<GameParameters>
+		<WorkUnit Name="New Work Unit" ID="{7971B10C-5EF9-41BB-BFE2-4EF3CE835CFD}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="rainVolumeRTPC" ID="{B61BCE3C-A0A0-4470-9858-0A770DAD5BC1}">
+					<PropertyList>
+						<Property Name="FilterTimeDown" Type="Real64" Value="4"/>
+						<Property Name="FilterTimeUp" Type="Real64" Value="4"/>
+						<Property Name="InitialValue" Type="Real64" Value="100"/>
+						<Property Name="RTPCRamping" Type="int16" Value="1"/>
+						<Property Name="SlewRateDown" Type="Real64" Value="74"/>
+						<Property Name="SlewRateUp" Type="Real64" Value="100"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

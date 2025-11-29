@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{DBBE090C-AC7E-4E31-A7E9-743FA17102CD}" SchemaVersion="123">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{DBBE090C-AC7E-4E31-A7E9-743FA17102CD}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Start_Game" ID="{AA5AE4B8-37B0-4802-9F2B-AFF832C17C4B}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="4"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{FCDB5787-40DB-481E-B28C-9C2C0EC4A51C}" ShortID="544488863">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Explore" ID="{F67E3DDC-B714-42DD-A0E1-A35227108750}" WorkUnitID="{8F45B4D6-BBB4-429F-9979-976E2B783212}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{97D60C5C-C6E7-497E-81F4-5C0FFC2846C5}" ShortID="434620476">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Music_1" ID="{EE9FAC44-BF85-4534-9B80-43D57A78272C}" WorkUnitID="{8F45B4D6-BBB4-429F-9979-976E2B783212}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{ECE019A1-432D-492D-9BB3-14CBB4633204}" ShortID="474702451">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Game Play" ID="{1B7FE34A-A3C2-47C8-A2BF-128D760B1917}" WorkUnitID="{349F7FA7-93D3-455C-B4AE-5E275DA1A4EA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{C095D17E-1E78-43D0-9A6D-A3A726BCFA24}" ShortID="26051322">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="AMB_Rain_Medium_Loop" ID="{F1046B11-35AE-4FB5-A2A6-C698A1F96AA3}" WorkUnitID="{031F3329-BFD3-46E5-9436-0033F99CC513}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_All" ID="{A688DA3E-BA64-45B0-B758-5A7186C02697}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{08BF1710-6126-4317-8187-900892DA5C6A}" ShortID="550752794">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="3"/>
+								<Property Name="FadeOutCurve" Type="int16" Value="5"/>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+							</PropertyList>
+							<ReferenceList/>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Combat" ID="{E7CEC887-840E-4AC4-B2AC-D02E65B042BB}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="8"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{4C15BE65-EC03-491E-9245-CD927174BF94}" ShortID="734798906">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Combat" ID="{7DDCDBF0-43D5-4758-8604-C3B7C2E8BE76}" WorkUnitID="{8F45B4D6-BBB4-429F-9979-976E2B783212}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{0F3BFCB9-8278-4127-97E2-FFAC96B083DA}" ShortID="813586345">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Combat" ID="{F9C615E4-374C-4035-A5CE-CC2609E4B690}" WorkUnitID="{349F7FA7-93D3-455C-B4AE-5E275DA1A4EA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Bird_shoots_phrase_1" ID="{5024AD77-8A34-43E6-9726-91980FE2CC0F}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="19"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{693F520F-31D7-4029-BC2B-55A81CFFC26B}" ShortID="195427085">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Music_2" ID="{4C46E9CC-0F13-4BE8-97CD-49000F876979}" WorkUnitID="{8F45B4D6-BBB4-429F-9979-976E2B783212}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Bird_shoots_phrase_2" ID="{D935B2F1-94A5-4D52-879E-23A0FA7F8F42}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="19"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{1E170FE0-5E40-4224-BB76-7876E1EF4E20}" ShortID="392737400">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Music_3" ID="{861D267D-2B4B-4B0B-90B4-E2AD4BDDEE13}" WorkUnitID="{8F45B4D6-BBB4-429F-9979-976E2B783212}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_Everything" ID="{D1015216-4F50-496E-BE71-B7089F30B818}">
+					<ChildrenList>
+						<Action Name="" ID="{DC27A276-C650-40A6-9787-B0BC1A2E0BAF}" ShortID="372122858">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="3"/>
+								<Property Name="FadeOutCurve" Type="int16" Value="3"/>
+								<Property Name="FadeTime" Type="Real64" Value="1.5"/>
+							</PropertyList>
+							<ReferenceList/>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_Exploring" ID="{01D4AF55-C4EA-4AA4-B43B-CC061A0E8855}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{27AE0732-C25D-4182-A560-A510A99C5688}" ShortID="105134213">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeOutCurve" Type="int16" Value="5"/>
+								<Property Name="FadeTime" Type="Real64" Value="3"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Exploring" ID="{9F4E216E-5E67-4AF0-985A-4602E95DFE1B}" WorkUnitID="{349F7FA7-93D3-455C-B4AE-5E275DA1A4EA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

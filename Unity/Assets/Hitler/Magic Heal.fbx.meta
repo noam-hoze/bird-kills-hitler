@@ -1,0 +1,470 @@
+fileFormatVersion: 2
+guid: 4203ff6e848fd834e8069d7bbb0aa108
+ModelImporter:
+  serializedVersion: 21300
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 1
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: mixamo.com
+      takeName: mixamo.com
+      internalID: -203655887218126122
+      firstFrame: 0
+      lastFrame: 87
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 100
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Magic Heal(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:node_id24
+      parentName: Magic Heal(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:Hips
+      parentName: Magic Heal(Clone)
+      position: {x: 0, y: 2.0592828, z: 0.023356915}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:Spine
+      parentName: ImageToStl_com_adolf_hitler6:Hips
+      position: {x: -0, y: 0.2307322, z: -0.02171079}
+      rotation: {x: -0.04689231, y: -0, z: -0, w: 0.9989}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:Spine1
+      parentName: ImageToStl_com_adolf_hitler6:Spine
+      position: {x: -0, y: 0.2703765, z: -3.3415404e-10}
+      rotation: {x: 0.000000026077029, y: -0, z: -0, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 0.9999999}
+    - name: ImageToStl_com_adolf_hitler6:Spine2
+      parentName: ImageToStl_com_adolf_hitler6:Spine1
+      position: {x: -0, y: 0.30900186, z: 1.8115906e-10}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 0.9999999, y: 1.0000001, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:RightShoulder
+      parentName: ImageToStl_com_adolf_hitler6:Spine2
+      position: {x: 0.15216282, y: 0.28801748, z: -0.0058923154}
+      rotation: {x: -0.56479573, y: -0.41796064, z: 0.5852561, w: -0.40470985}
+      scale: {x: 1.0000005, y: 1.0000004, z: 1.0000004}
+    - name: ImageToStl_com_adolf_hitler6:RightArm
+      parentName: ImageToStl_com_adolf_hitler6:RightShoulder
+      position: {x: 6.899881e-11, y: 0.3254236, z: 5.773577e-10}
+      rotation: {x: -0.13531265, y: -0.0018222628, z: 0.014898835, w: 0.9906893}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:RightForeArm
+      parentName: ImageToStl_com_adolf_hitler6:RightArm
+      position: {x: 0.0000000013651146, y: 0.49023035, z: 0.000000011372169}
+      rotation: {x: -0.036902845, y: -0.00073871395, z: 0.019997247, w: 0.9991185}
+      scale: {x: 1.0000002, y: 1.0000007, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:RightHand
+      parentName: ImageToStl_com_adolf_hitler6:RightForeArm
+      position: {x: -0.0000000014395463, y: 0.57059515, z: -0.00000001603619}
+      rotation: {x: 0.007558844, y: -0.015965259, z: -0.036237337, w: 0.9991871}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000006}
+    - name: ImageToStl_com_adolf_hitler6:RightHandPinky1
+      parentName: ImageToStl_com_adolf_hitler6:RightHand
+      position: {x: 0.06933621, y: 0.18423422, z: -0.00017970933}
+      rotation: {x: 0.009676029, y: -0.011363525, z: -0.018108847, w: 0.9997246}
+      scale: {x: 0.99999994, y: 0.9999998, z: 1.0000007}
+    - name: ImageToStl_com_adolf_hitler6:RightHandPinky2
+      parentName: ImageToStl_com_adolf_hitler6:RightHandPinky1
+      position: {x: 0.0000752301, y: 0.059980445, z: 8.224932e-11}
+      rotation: {x: 0.04027201, y: -0.000000035390258, z: 0.000000024738256, w: 0.99918884}
+      scale: {x: 1.0000001, y: 1.0000005, z: 0.99999994}
+    - name: ImageToStl_com_adolf_hitler6:RightHandPinky3
+      parentName: ImageToStl_com_adolf_hitler6:RightHandPinky2
+      position: {x: -0.000014180684, y: 0.048218038, z: -5.7663074e-10}
+      rotation: {x: 0.01273844, y: -0.000000009793972, z: -0.00000005009541, w: 0.99991894}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000004}
+    - name: ImageToStl_com_adolf_hitler6:RightHandPinky4
+      parentName: ImageToStl_com_adolf_hitler6:RightHandPinky3
+      position: {x: -0.000061045546, y: 0.042163547, z: -0.0000000015152515}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:RightHandThumb1
+      parentName: ImageToStl_com_adolf_hitler6:RightHand
+      position: {x: -0.05557699, y: 0.054185245, z: 0.028468067}
+      rotation: {x: -0.12164721, y: -0.028207181, z: -0.33133885, w: -0.9352117}
+      scale: {x: 0.9999998, y: 1, z: 1.0000004}
+    - name: ImageToStl_com_adolf_hitler6:RightHandThumb2
+      parentName: ImageToStl_com_adolf_hitler6:RightHandThumb1
+      position: {x: -0.009710067, y: 0.06542388, z: 6.920673e-10}
+      rotation: {x: -0.006535176, y: 0.00049336784, z: 0.049126953, w: 0.9987711}
+      scale: {x: 1.0000004, y: 1.0000005, z: 1.0000004}
+    - name: ImageToStl_com_adolf_hitler6:RightHandThumb3
+      parentName: ImageToStl_com_adolf_hitler6:RightHandThumb2
+      position: {x: 0.0020055228, y: 0.07102828, z: -0.0000000029755611}
+      rotation: {x: 0.009393476, y: 0.00014335182, z: 0.0080457525, w: 0.9999235}
+      scale: {x: 1.0000005, y: 0.99999994, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:RightHandThumb4
+      parentName: ImageToStl_com_adolf_hitler6:RightHandThumb3
+      position: {x: 0.007704537, y: 0.061567895, z: 0.0000000010444547}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:RightHandIndex1
+      parentName: ImageToStl_com_adolf_hitler6:RightHand
+      position: {x: -0.07411016, y: 0.19825846, z: 0.001237427}
+      rotation: {x: -0.0318222, y: -0.004577329, z: -0.12588973, w: -0.99152315}
+      scale: {x: 1.0000001, y: 0.9999998, z: 1.0000008}
+    - name: ImageToStl_com_adolf_hitler6:RightHandIndex2
+      parentName: ImageToStl_com_adolf_hitler6:RightHandIndex1
+      position: {x: 0.000003123224, y: 0.0600322, z: 0.0000000029937137}
+      rotation: {x: -0.0018380582, y: -0.000000014901161, z: -0.000000014901161, w: 0.99999833}
+      scale: {x: 0.99999994, y: 1.0000004, z: 0.9999997}
+    - name: ImageToStl_com_adolf_hitler6:RightHandIndex3
+      parentName: ImageToStl_com_adolf_hitler6:RightHandIndex2
+      position: {x: 0.000026467882, y: 0.059936985, z: 0.000000001335398}
+      rotation: {x: 0.04080628, y: -0.0000015924752, z: -0.0001507174, w: 0.99916714}
+      scale: {x: 1, y: 0.99999994, z: 1.0000005}
+    - name: ImageToStl_com_adolf_hitler6:RightHandIndex4
+      parentName: ImageToStl_com_adolf_hitler6:RightHandIndex3
+      position: {x: -0.000029589626, y: 0.04534062, z: 2.2138158e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:RightHandMiddle1
+      parentName: ImageToStl_com_adolf_hitler6:RightHand
+      position: {x: -0.022177188, y: 0.20694228, z: -0.00292906}
+      rotation: {x: 0.00397179, y: 0.000107405715, z: 0.027005939, w: 0.9996274}
+      scale: {x: 1.0000002, y: 0.99999994, z: 1.000001}
+    - name: ImageToStl_com_adolf_hitler6:RightHandMiddle2
+      parentName: ImageToStl_com_adolf_hitler6:RightHandMiddle1
+      position: {x: 0.000042648746, y: 0.06894255, z: 0.0000000011632548}
+      rotation: {x: 0.020874409, y: -0.00000005662877, z: -0.00000004456319, w: 0.9997821}
+      scale: {x: 1, y: 1.0000004, z: 0.9999997}
+    - name: ImageToStl_com_adolf_hitler6:RightHandMiddle3
+      parentName: ImageToStl_com_adolf_hitler6:RightHandMiddle2
+      position: {x: 0.000015938816, y: 0.065526456, z: -0.0000000029258578}
+      rotation: {x: 0.039613124, y: -0.000016484593, z: -0.00032909145, w: 0.9992151}
+      scale: {x: 1, y: 1, z: 1.0000004}
+    - name: ImageToStl_com_adolf_hitler6:RightHandMiddle4
+      parentName: ImageToStl_com_adolf_hitler6:RightHandMiddle3
+      position: {x: -0.00005858883, y: 0.05544494, z: 9.944037e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:RightHandRing1
+      parentName: ImageToStl_com_adolf_hitler6:RightHand
+      position: {x: 0.026951132, y: 0.20353016, z: -0.0010829712}
+      rotation: {x: -0.006707612, y: 0.0009461236, z: -0.027009483, w: 0.9996122}
+      scale: {x: 0.99999994, y: 0.9999996, z: 1.0000007}
+    - name: ImageToStl_com_adolf_hitler6:RightHandRing2
+      parentName: ImageToStl_com_adolf_hitler6:RightHandRing1
+      position: {x: -0.0000029613732, y: 0.062433288, z: 3.2370018e-10}
+      rotation: {x: 0.041212026, y: 0.00000013230598, z: 0.000009885916, w: 0.9991505}
+      scale: {x: 1.0000004, y: 1.0000008, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:RightHandRing3
+      parentName: ImageToStl_com_adolf_hitler6:RightHandRing2
+      position: {x: 0.0000055317846, y: 0.061480865, z: 0.000000004732502}
+      rotation: {x: -0.041398387, y: -0.00000007211345, z: -0.0000045943066, w: 0.9991427}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:RightHandRing4
+      parentName: ImageToStl_com_adolf_hitler6:RightHandRing3
+      position: {x: -0.0000025667136, y: 0.052697293, z: -0.0000000014228969}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:Neck
+      parentName: ImageToStl_com_adolf_hitler6:Spine2
+      position: {x: -0, y: 0.34762698, z: -0.000000009109435}
+      rotation: {x: 0.046892285, y: -0, z: -0, w: 0.9989}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:Head
+      parentName: ImageToStl_com_adolf_hitler6:Neck
+      position: {x: -0, y: 0.14529061, z: 0.048636764}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:HeadTop_End
+      parentName: ImageToStl_com_adolf_hitler6:Head
+      position: {x: -0, y: 0.42352486, z: 0.14177708}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:LeftShoulder
+      parentName: ImageToStl_com_adolf_hitler6:Spine2
+      position: {x: -0.15216282, y: 0.28796464, z: -0.0053306236}
+      rotation: {x: 0.5659048, y: -0.417166, z: 0.58431727, w: 0.4053366}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000002}
+    - name: ImageToStl_com_adolf_hitler6:LeftArm
+      parentName: ImageToStl_com_adolf_hitler6:LeftShoulder
+      position: {x: -4.8019477e-11, y: 0.3254236, z: 5.7948e-10}
+      rotation: {x: -0.135399, y: 0.0016870943, z: -0.014024911, w: 0.99069047}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000004}
+    - name: ImageToStl_com_adolf_hitler6:LeftForeArm
+      parentName: ImageToStl_com_adolf_hitler6:LeftArm
+      position: {x: 6.426139e-10, y: 0.49022663, z: -0.000000005747675}
+      rotation: {x: -0.036917463, y: 0.0007409352, z: -0.020052701, w: 0.9991169}
+      scale: {x: 1.0000002, y: 1, z: 0.99999994}
+    - name: ImageToStl_com_adolf_hitler6:LeftHand
+      parentName: ImageToStl_com_adolf_hitler6:LeftForeArm
+      position: {x: -0.0000000012509763, y: 0.57058156, z: 0.000000013992917}
+      rotation: {x: 0.007108149, y: 0.009058878, z: 0.04660689, w: 0.99884695}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000002}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandThumb1
+      parentName: ImageToStl_com_adolf_hitler6:LeftHand
+      position: {x: 0.054560505, y: 0.05211335, z: 0.026147945}
+      rotation: {x: 0.11633413, y: -0.029840272, z: -0.34375155, w: 0.9313489}
+      scale: {x: 0.99999994, y: 1.0000005, z: 1.0000004}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandThumb2
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandThumb1
+      position: {x: 0.008476852, y: 0.06331667, z: -8.736256e-10}
+      rotation: {x: 0.0065140985, y: 0.00030192902, z: -0.028392486, w: 0.99957556}
+      scale: {x: 1.0000001, y: 0.99999946, z: 0.9999996}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandThumb3
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandThumb2
+      position: {x: -0.00021922654, y: 0.072360896, z: -0.0000000025156082}
+      rotation: {x: -0.030073725, y: 0.002953306, z: -0.037487198, w: 0.99884015}
+      scale: {x: 0.9999998, y: 1.0000001, z: 0.99999994}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandThumb4
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandThumb3
+      position: {x: -0.008257632, y: 0.064374335, z: 0.000000003907277}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandIndex1
+      parentName: ImageToStl_com_adolf_hitler6:LeftHand
+      position: {x: 0.07242112, y: 0.19475129, z: 0.0026737244}
+      rotation: {x: -0.00083451736, y: 0.00012800278, z: -0.14218222, w: 0.9898401}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandIndex2
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandIndex1
+      position: {x: -0.000048995284, y: 0.0618669, z: 0.00000000278914}
+      rotation: {x: 0.040371027, y: 0.000053614564, z: 0.0011274323, w: 0.99918413}
+      scale: {x: 1, y: 1.0000005, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandIndex3
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandIndex2
+      position: {x: 0.00031500988, y: 0.059548113, z: -0.0000000033567846}
+      rotation: {x: -0.037977725, y: 0.0000022036688, z: -0.003514619, w: 0.9992724}
+      scale: {x: 1, y: 1, z: 1.0000002}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandIndex4
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandIndex3
+      position: {x: -0.00026601568, y: 0.049696196, z: -0.0000000013652262}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandMiddle1
+      parentName: ImageToStl_com_adolf_hitler6:LeftHand
+      position: {x: 0.024656858, y: 0.20194326, z: -0.0017751766}
+      rotation: {x: -0.009009055, y: 0.00031102812, z: -0.0345064, w: 0.9993638}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000006}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandMiddle2
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandMiddle1
+      position: {x: -0.00015321506, y: 0.06959719, z: -2.861551e-10}
+      rotation: {x: 0.04139093, y: -0.000002120796, z: 0.00009014589, w: 0.99914306}
+      scale: {x: 1, y: 1.0000002, z: 0.99999994}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandMiddle3
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandMiddle2
+      position: {x: 0.000046193887, y: 0.06768206, z: 0.0000000033575107}
+      rotation: {x: 0.017768994, y: 0.00000009365906, z: 0.00000011230269, w: 0.99984217}
+      scale: {x: 1.0000001, y: 0.9999998, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandMiddle4
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandMiddle3
+      position: {x: 0.00010702148, y: 0.0581736, z: -5.222187e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandRing1
+      parentName: ImageToStl_com_adolf_hitler6:LeftHand
+      position: {x: -0.024909077, y: 0.21010333, z: -0.0030956063}
+      rotation: {x: 0.0103385495, y: 0.002240327, z: 0.017562391, w: 0.99978983}
+      scale: {x: 1, y: 1.0000002, z: 1.0000005}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandRing2
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandRing1
+      position: {x: -0.000049230322, y: 0.063039735, z: 0.000000006624372}
+      rotation: {x: 0.021593641, y: -0.00000014260877, z: -0.000000047781214, w: 0.9997669}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandRing3
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandRing2
+      position: {x: 0.0000015549222, y: 0.058330256, z: -0.000000006810802}
+      rotation: {x: 0.026988337, y: 0.000000049906337, z: 0.000000042920146, w: 0.9996358}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandRing4
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandRing3
+      position: {x: 0.00004767728, y: 0.05049597, z: 0.000000001238289}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandPinky1
+      parentName: ImageToStl_com_adolf_hitler6:LeftHand
+      position: {x: -0.0721689, y: 0.19109003, z: -0.0013735883}
+      rotation: {x: 0.022333393, y: 0.016905222, z: 0.009165108, w: 0.99956566}
+      scale: {x: 1, y: 0.99999994, z: 1.0000002}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandPinky2
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandPinky1
+      position: {x: -0.000035953395, y: 0.05615356, z: -2.7670533e-10}
+      rotation: {x: 0.015829055, y: 0.000000073574476, z: -0.0000000066356725, w: 0.9998748}
+      scale: {x: 0.9999998, y: 1, z: 0.99999946}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandPinky3
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandPinky2
+      position: {x: 0.000010356424, y: 0.046167634, z: 0.000000002971782}
+      rotation: {x: -0.040939767, y: -0.0000056602075, z: 0.00005144533, w: 0.9991616}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000005}
+    - name: ImageToStl_com_adolf_hitler6:LeftHandPinky4
+      parentName: ImageToStl_com_adolf_hitler6:LeftHandPinky3
+      position: {x: 0.000025594041, y: 0.03888427, z: 0.0000000025627163}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:RightUpLeg
+      parentName: ImageToStl_com_adolf_hitler6:Hips
+      position: {x: 0.19476673, y: -0.12809467, z: -0.043377645}
+      rotation: {x: 0.0012781959, y: 0.021830939, z: 0.99805164, w: -0.058435682}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:RightLeg
+      parentName: ImageToStl_com_adolf_hitler6:RightUpLeg
+      position: {x: -0.000000005829661, y: 0.9000963, z: 0.0000000023130085}
+      rotation: {x: -0.04995346, y: 0.00012183434, z: -0.0024359094, w: 0.9987486}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:RightFoot
+      parentName: ImageToStl_com_adolf_hitler6:RightLeg
+      position: {x: 0.000000003361313, y: 0.767089, z: 0.0000000015055331}
+      rotation: {x: 0.46571136, y: 0.0042371084, z: -0.0022298675, w: 0.8849237}
+      scale: {x: 1.0000006, y: 1.0000005, z: 1.0000007}
+    - name: ImageToStl_com_adolf_hitler6:RightToeBase
+      parentName: ImageToStl_com_adolf_hitler6:RightFoot
+      position: {x: 0.0000000018332776, y: 0.36281222, z: -0.000000007707906}
+      rotation: {x: 0.3345935, y: -0.0773189, z: 0.027557436, w: 0.9387809}
+      scale: {x: 0.9999998, y: 1, z: 0.9999997}
+    - name: ImageToStl_com_adolf_hitler6:RightToe_End
+      parentName: ImageToStl_com_adolf_hitler6:RightToeBase
+      position: {x: -4.810366e-10, y: 0.14600138, z: 3.3381797e-11}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:LeftUpLeg
+      parentName: ImageToStl_com_adolf_hitler6:Hips
+      position: {x: -0.19476673, y: -0.12809467, z: -0.043281518}
+      rotation: {x: -0.0012793776, y: 0.021851163, z: 0.9980512, w: 0.05843555}
+      scale: {x: 1.0000002, y: 1, z: 1.0000001}
+    - name: ImageToStl_com_adolf_hitler6:LeftLeg
+      parentName: ImageToStl_com_adolf_hitler6:LeftUpLeg
+      position: {x: 0.0000000043106376, y: 0.9000979, z: 9.388073e-10}
+      rotation: {x: -0.04947201, y: -0.000120764715, z: 0.0024380782, w: 0.9987726}
+      scale: {x: 1.0000001, y: 1.0000005, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:LeftFoot
+      parentName: ImageToStl_com_adolf_hitler6:LeftLeg
+      position: {x: -0.0000000013044859, y: 0.76704663, z: 0.0000000016400303}
+      rotation: {x: 0.4639718, y: -0.004256789, z: 0.0022295653, w: 0.88583696}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:LeftToeBase
+      parentName: ImageToStl_com_adolf_hitler6:LeftFoot
+      position: {x: -0.0000000015046135, y: 0.3614423, z: -0.00000000886297}
+      rotation: {x: 0.33597434, y: 0.077104956, z: -0.027608639, w: 0.9383037}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1}
+    - name: ImageToStl_com_adolf_hitler6:LeftToe_End
+      parentName: ImageToStl_com_adolf_hitler6:LeftToeBase
+      position: {x: -5.529752e-10, y: 0.1458405, z: -4.4457216e-11}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 100
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

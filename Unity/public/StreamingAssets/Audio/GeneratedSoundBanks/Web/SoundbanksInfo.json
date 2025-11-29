@@ -1,0 +1,3390 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Web",
+  "BasePlatform": "Web",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "RootPaths": {
+   "ProjectRoot": "../..",
+   "SourceFilesRoot": "../../.cache",
+   "SoundBanksRoot": ".",
+   "ExternalSourcesInputFile": "",
+   "ExternalSourcesOutputRoot": "."
+  },
+  "DialogueEvents": [],
+  "SoundBanks": [
+   {
+    "Id": "1355168291",
+    "Type": "User",
+    "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
+    "Language": "SFX",
+    "Hash": "{930045E0-28B4-7023-E677-4123C5E2C9A6}",
+    "ObjectPath": "Init",
+    "ShortName": "Init",
+    "Path": "Init.bnk",
+    "Plugins": {
+     "AudioDevices": [
+      {
+       "Id": "2317455096",
+       "Name": "No_Output",
+       "ObjectPath": "\\Audio Devices\\Default Work Unit\\No_Output",
+       "GUID": "{0878A844-4798-4AE3-977B-D2402CA57EB0}",
+       "LibName": "No Output",
+       "LibId": "11862023"
+      },
+      {
+       "Id": "3859886410",
+       "Name": "System",
+       "ObjectPath": "\\Audio Devices\\Default Work Unit\\System",
+       "GUID": "{C84F3A51-82B8-44EF-92B0-98E03A4BF668}",
+       "LibName": "System",
+       "LibId": "11403271"
+      }
+     ]
+    },
+    "Busses": [
+     {
+      "Id": "35023722",
+      "Name": "Track_6_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_6_Bus",
+      "GUID": "{80BB4711-E775-4145-B41B-66021CDFC421}",
+      "Color": "23"
+     },
+     {
+      "Id": "56284143",
+      "Name": "Track_27_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_27_Bus",
+      "GUID": "{D4129F34-F6EF-4F04-A672-44543A4202CB}",
+      "Color": "23"
+     },
+     {
+      "Id": "126663026",
+      "Name": "Track_48_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_48_Bus",
+      "GUID": "{4C6D682E-81B5-4C7E-A290-9507FCE03458}",
+      "Color": "23"
+     },
+     {
+      "Id": "160469236",
+      "Name": "Track_59_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_59_Bus",
+      "GUID": "{0433A1DF-0AC9-4C9B-8A50-D615C7862636}",
+      "Color": "23"
+     },
+     {
+      "Id": "211467169",
+      "Name": "Track_9_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_9_Bus",
+      "GUID": "{0E150C78-0546-4840-8897-0C1F09E2752C}",
+      "Color": "23"
+     },
+     {
+      "Id": "225544032",
+      "Name": "Track_55_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_55_Bus",
+      "GUID": "{9C07B0BC-8187-49A0-9D3B-5BAD409A7732}",
+      "Color": "23"
+     },
+     {
+      "Id": "296584140",
+      "Name": "Track_33_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_33_Bus",
+      "GUID": "{BC4589E7-BA8F-49AD-9049-B49FC1AF39C2}",
+      "Color": "23"
+     },
+     {
+      "Id": "329716760",
+      "Name": "Typewriter",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Typewriter",
+      "GUID": "{1657837C-D0B9-45DB-9296-53411F66F104}",
+      "Color": "10"
+     },
+     {
+      "Id": "332221932",
+      "Name": "Track_15_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_15_Bus",
+      "GUID": "{D71827FD-AB68-4BA0-93CF-8FB516665ABE}",
+      "Color": "23"
+     },
+     {
+      "Id": "393239870",
+      "Name": "SFX",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX",
+      "GUID": "{07B0FB57-3DAF-4C55-9AC9-92213FDF42BA}",
+      "Color": "10"
+     },
+     {
+      "Id": "424074294",
+      "Name": "Track_44_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_44_Bus",
+      "GUID": "{5DDA4D38-6D05-4156-A4CE-73DCFB64BF5A}",
+      "Color": "23"
+     },
+     {
+      "Id": "429217063",
+      "Name": "Track_63_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_63_Bus",
+      "GUID": "{C8519049-9810-4EE3-8193-3BDD024575D2}",
+      "Color": "23"
+     },
+     {
+      "Id": "600747412",
+      "Name": "Track_28_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_28_Bus",
+      "GUID": "{BC66B774-9EF6-47C3-93CD-418E2E9A908F}",
+      "Color": "23"
+     },
+     {
+      "Id": "624852100",
+      "Name": "Message_Teleport",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Message_Teleport",
+      "GUID": "{44272B2E-C4BA-40A1-BA66-D994EB650EC2}",
+      "Color": "10"
+     },
+     {
+      "Id": "837725597",
+      "Name": "Track_43_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_43_Bus",
+      "GUID": "{D90B897B-C2D7-476C-8CC4-1BBE53E29C4F}",
+      "Color": "23"
+     },
+     {
+      "Id": "839652809",
+      "Name": "Track_50_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_50_Bus",
+      "GUID": "{26FD9EA7-750A-4F9D-A499-45FEA5F6056A}",
+      "Color": "23"
+     },
+     {
+      "Id": "864352726",
+      "Name": "Track_17_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_17_Bus",
+      "GUID": "{9104566F-9D46-4409-A5F7-C4FD9D90596B}",
+      "Color": "23"
+     },
+     {
+      "Id": "943851947",
+      "Name": "Track_30_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_30_Bus",
+      "GUID": "{60D844DB-E0A3-4590-8ADF-11BE08A2C290}",
+      "Color": "23"
+     },
+     {
+      "Id": "946414381",
+      "Name": "Track_25_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_25_Bus",
+      "GUID": "{A636101D-D0F7-4C5B-B2B3-971F5D01FFF8}",
+      "Color": "23"
+     },
+     {
+      "Id": "1036942005",
+      "Name": "Track_72_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_72_Bus",
+      "GUID": "{E3EA2ECD-74A7-496A-9F4C-CB57F3FD47BB}",
+      "Color": "23"
+     },
+     {
+      "Id": "1117531639",
+      "Name": "Amb",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Amb",
+      "GUID": "{B80B8B9C-07B0-4FE4-A4B1-3FBAFA345578}",
+      "Color": "10"
+     },
+     {
+      "Id": "1206431643",
+      "Name": "Track_52_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_52_Bus",
+      "GUID": "{203F89E5-3E94-4B32-95F9-09FCC376B02B}",
+      "Color": "23"
+     },
+     {
+      "Id": "1279931241",
+      "Name": "Track_21_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_21_Bus",
+      "GUID": "{F3A01D59-70CD-4813-81B7-CDBFFE2C7745}",
+      "Color": "23"
+     },
+     {
+      "Id": "1328882161",
+      "Name": "Track_76_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_76_Bus",
+      "GUID": "{26711F5F-5930-497B-842E-2A8E4AA7A4A1}",
+      "Color": "23"
+     },
+     {
+      "Id": "1330892821",
+      "Name": "Track_18_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_18_Bus",
+      "GUID": "{9718DFCB-5BF2-4843-812E-AC0D14B14574}",
+      "Color": "23"
+     },
+     {
+      "Id": "1332820033",
+      "Name": "Track_29_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_29_Bus",
+      "GUID": "{78593BB9-445C-47B7-9902-8E572CF6869A}",
+      "Color": "23"
+     },
+     {
+      "Id": "1414649716",
+      "Name": "Track_8_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_8_Bus",
+      "GUID": "{09FC3AEE-F2A6-4203-8194-563121247CC4}",
+      "Color": "23"
+     },
+     {
+      "Id": "1479724512",
+      "Name": "Track_4_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_4_Bus",
+      "GUID": "{3A8D4E63-7662-41C1-B2BC-E7052FF618C4}",
+      "Color": "23"
+     },
+     {
+      "Id": "1503379258",
+      "Name": "Track_40_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_40_Bus",
+      "GUID": "{6C9A2B32-0933-4298-9A5E-7D8F7FAC0804}",
+      "Color": "23"
+     },
+     {
+      "Id": "1529309506",
+      "Name": "Track_62_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_62_Bus",
+      "GUID": "{FD991A2E-96F0-423B-A0FC-3B5A7315F453}",
+      "Color": "23"
+     },
+     {
+      "Id": "1535258480",
+      "Name": "Track_42_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_42_Bus",
+      "GUID": "{58E01836-C348-44BB-A9C5-ED0BA0E8E16D}",
+      "Color": "23"
+     },
+     {
+      "Id": "1661613847",
+      "Name": "Track_70_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_70_Bus",
+      "GUID": "{2049E4E9-3F4F-4646-887C-F1CBAD369B6C}",
+      "Color": "23"
+     },
+     {
+      "Id": "1713138399",
+      "Name": "Track_34_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_34_Bus",
+      "GUID": "{C3B24F3C-5D5F-4AF8-A056-63528725AFE2}",
+      "Color": "23"
+     },
+     {
+      "Id": "1746901831",
+      "Name": "Blood_Splatter",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Blood_Splatter",
+      "GUID": "{522B2F1E-8AB4-4983-BF19-78F2EAAD23E6}",
+      "Color": "10"
+     },
+     {
+      "Id": "1811710862",
+      "Name": "Track_39_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_39_Bus",
+      "GUID": "{7340B7A2-A02E-491E-9DDB-2BBEF3C0D321}",
+      "Color": "23"
+     },
+     {
+      "Id": "1821352606",
+      "Name": "Track_66_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_66_Bus",
+      "GUID": "{7093DC75-C188-40A9-B2E6-F4FA00D34649}",
+      "Color": "23"
+     },
+     {
+      "Id": "1868775116",
+      "Name": "Track_46_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_46_Bus",
+      "GUID": "{E539B298-4EF1-479E-A45A-49FCD65E9621}",
+      "Color": "23"
+     },
+     {
+      "Id": "1902080986",
+      "Name": "Track_13_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_13_Bus",
+      "GUID": "{C814FCFB-C4A8-4744-99A4-10A3B9C99ED1}",
+      "Color": "23"
+     },
+     {
+      "Id": "1935887196",
+      "Name": "Track_20_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_20_Bus",
+      "GUID": "{4824CAC3-0907-4FF0-88AE-4681AC078097}",
+      "Color": "23"
+     },
+     {
+      "Id": "1939847127",
+      "Name": "Track_49_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_49_Bus",
+      "GUID": "{1A934D3F-3B8F-4AF9-86F1-C0556C4F2C41}",
+      "Color": "23"
+     },
+     {
+      "Id": "1975536656",
+      "Name": "Track_11_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_11_Bus",
+      "GUID": "{8827C193-C605-46A4-826D-580F8F19415C}",
+      "Color": "23"
+     },
+     {
+      "Id": "2017294799",
+      "Name": "Track_56_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_56_Bus",
+      "GUID": "{97CCC84E-795C-4E45-9BE7-A9A28909E905}",
+      "Color": "23"
+     },
+     {
+      "Id": "2093833289",
+      "Name": "Track_1_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_1_Bus",
+      "GUID": "{625603B4-2D1B-48A3-93F3-41455775750E}",
+      "Color": "23"
+     },
+     {
+      "Id": "2198795629",
+      "Name": "Track_69_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_69_Bus",
+      "GUID": "{8309EBDA-069D-4AF1-81C6-DE974CEDED2F}",
+      "Color": "23"
+     },
+     {
+      "Id": "2319162836",
+      "Name": "Track_64_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_64_Bus",
+      "GUID": "{D2A67B18-CC72-435A-B129-0BB51D7922F2}",
+      "Color": "23"
+     },
+     {
+      "Id": "2367985859",
+      "Name": "Track_38_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_38_Bus",
+      "GUID": "{0751FF79-0A43-4E9D-AB1E-F3BDC51279FA}",
+      "Color": "23"
+     },
+     {
+      "Id": "2441390861",
+      "Name": "Track_54_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_54_Bus",
+      "GUID": "{FBA7A25C-7BE0-4482-A80E-FE0DEA84599B}",
+      "Color": "23"
+     },
+     {
+      "Id": "2460612123",
+      "Name": "Track_3_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_3_Bus",
+      "GUID": "{F1E2C453-A294-4B0D-937D-8CE6E900733D}",
+      "Color": "23"
+     },
+     {
+      "Id": "2462539750",
+      "Name": "Track_53_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_53_Bus",
+      "GUID": "{AD29373E-9BD9-4471-8A8C-F810F70C6817}",
+      "Color": "23"
+     },
+     {
+      "Id": "2481196953",
+      "Name": "Track_32_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_32_Bus",
+      "GUID": "{62E66180-9219-4F79-BA30-A6944FC2F39A}",
+      "Color": "23"
+     },
+     {
+      "Id": "2516042923",
+      "Name": "Track_45_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_45_Bus",
+      "GUID": "{E086E79A-3B11-4B17-B517-42147350A677}",
+      "Color": "23"
+     },
+     {
+      "Id": "2551562082",
+      "Name": "Bird Phrases",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases",
+      "GUID": "{2C5AF936-D1EB-4476-AA3C-FD4A5CD35C2B}",
+      "Color": "23"
+     },
+     {
+      "Id": "2558411449",
+      "Name": "Track_14_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_14_Bus",
+      "GUID": "{2C37AE58-AD46-4945-B7DF-FF209C61BE24}",
+      "Color": "23"
+     },
+     {
+      "Id": "2861241222",
+      "Name": "Track_22_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_22_Bus",
+      "GUID": "{DF16F3D9-DAA9-4B75-B466-6ED15CE368F6}",
+      "Color": "23"
+     },
+     {
+      "Id": "2914744651",
+      "Name": "Track_16_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_16_Bus",
+      "GUID": "{ED851113-945E-4463-9B27-AF28B3C0420B}",
+      "Color": "23"
+     },
+     {
+      "Id": "2932433624",
+      "Name": "Track_60_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_60_Bus",
+      "GUID": "{81388792-6EDE-427C-80C8-06B6BDDC1F37}",
+      "Color": "23"
+     },
+     {
+      "Id": "3009658497",
+      "Name": "Track_65_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_65_Bus",
+      "GUID": "{37289C90-84B2-4426-8851-0E7B3DCCE0E2}",
+      "Color": "23"
+     },
+     {
+      "Id": "3025534592",
+      "Name": "Track_24_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_24_Bus",
+      "GUID": "{40A0B337-1E61-4013-81A9-FBD297E3E3BC}",
+      "Color": "23"
+     },
+     {
+      "Id": "3075810538",
+      "Name": "Track_57_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_57_Bus",
+      "GUID": "{7630E365-D1AF-4077-871A-3D5D04413773}",
+      "Color": "23"
+     },
+     {
+      "Id": "3146850614",
+      "Name": "Track_31_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_31_Bus",
+      "GUID": "{026F0A0B-5364-4E95-B527-0AFD5A0F59DD}",
+      "Color": "23"
+     },
+     {
+      "Id": "3213258941",
+      "Name": "Track_10_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_10_Bus",
+      "GUID": "{6968CA74-793C-4D79-BF4C-00A6B7E6C7DF}",
+      "Color": "23"
+     },
+     {
+      "Id": "3252253985",
+      "Name": "Track_58_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_58_Bus",
+      "GUID": "{83F21E83-18A3-499E-8D32-434A1B38BCA7}",
+      "Color": "23"
+     },
+     {
+      "Id": "3271475279",
+      "Name": "Track_7_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_7_Bus",
+      "GUID": "{E83801C9-0D1F-4DCF-A89E-7D58936D09CB}",
+      "Color": "23"
+     },
+     {
+      "Id": "3285329375",
+      "Name": "Track_41_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_41_Bus",
+      "GUID": "{B1E0F646-A612-44EA-874A-92A686979733}",
+      "Color": "23"
+     },
+     {
+      "Id": "3376437587",
+      "Name": "Track_67_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_67_Bus",
+      "GUID": "{9C6CB61F-CEDB-484A-8746-2AA8A8FB47B4}",
+      "Color": "23"
+     },
+     {
+      "Id": "3488652750",
+      "Name": "Track_75_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_75_Bus",
+      "GUID": "{41F78F83-9E00-444D-B470-383065E7E7F3}",
+      "Color": "23"
+     },
+     {
+      "Id": "3516088714",
+      "Name": "Track_26_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_26_Bus",
+      "GUID": "{52633F06-F706-41EF-A610-6F708E9DA0D3}",
+      "Color": "23"
+     },
+     {
+      "Id": "3560501917",
+      "Name": "Track_36_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_36_Bus",
+      "GUID": "{7D864314-C3ED-40BD-9821-411ACC7E71D5}",
+      "Color": "23"
+     },
+     {
+      "Id": "3642603400",
+      "Name": "Track_73_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_73_Bus",
+      "GUID": "{97756F91-0829-4615-AACF-CD4B896243FE}",
+      "Color": "23"
+     },
+     {
+      "Id": "3674951877",
+      "Name": "Track_61_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_61_Bus",
+      "GUID": "{434D0FBF-31FF-42C2-A05A-C44737179B83}",
+      "Color": "23"
+     },
+     {
+      "Id": "3695571341",
+      "Name": "Track_5_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_5_Bus",
+      "GUID": "{0134FACE-8B44-4DFF-8A15-41DC9B00A99B}",
+      "Color": "23"
+     },
+     {
+      "Id": "3716720230",
+      "Name": "Track_2_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_2_Bus",
+      "GUID": "{1BBF37B1-B9D6-41EE-92D4-028051A62B5F}",
+      "Color": "23"
+     },
+     {
+      "Id": "3725607807",
+      "Name": "Track_12_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_12_Bus",
+      "GUID": "{8BAC750F-A342-4BC0-AED0-3F5BD005E693}",
+      "Color": "23"
+     },
+     {
+      "Id": "3803692087",
+      "Name": "Master Audio Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus",
+      "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}",
+      "Color": "10"
+     },
+     {
+      "Id": "3896897852",
+      "Name": "Track_51_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_51_Bus",
+      "GUID": "{8C6AFBDD-FBA7-4289-A442-543D9B47252A}",
+      "Color": "23"
+     },
+     {
+      "Id": "3930136735",
+      "Name": "Dialogue",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Dialogue",
+      "GUID": "{18526DC7-12A0-42B8-8379-C2C42098DC57}",
+      "Color": "5"
+     },
+     {
+      "Id": "3936554472",
+      "Name": "Track_19_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_19_Bus",
+      "GUID": "{F1F94B8A-FFA7-4999-9F14-0CF88F03546D}",
+      "Color": "23"
+     },
+     {
+      "Id": "3991942870",
+      "Name": "Music",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Music",
+      "GUID": "{70457B6E-7244-447F-9050-E327FD6788B7}",
+      "Color": "19"
+     },
+     {
+      "Id": "4006319291",
+      "Name": "Track_23_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_23_Bus",
+      "GUID": "{961F270A-7F3C-49BC-94A0-CFBDC1683423}",
+      "Color": "23"
+     },
+     {
+      "Id": "4053387929",
+      "Name": "Track_47_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_47_Bus",
+      "GUID": "{3EFD8DF3-55B3-4960-A5B8-23C337581605}",
+      "Color": "23"
+     },
+     {
+      "Id": "4086504195",
+      "Name": "Track_74_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_74_Bus",
+      "GUID": "{375C08A1-AB6D-402D-A902-A2BD9FDF7CC0}",
+      "Color": "23"
+     },
+     {
+      "Id": "4143500210",
+      "Name": "Track_71_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_71_Bus",
+      "GUID": "{DD91F9C5-114E-494D-90B0-6BF89A797976}",
+      "Color": "23"
+     },
+     {
+      "Id": "4226155578",
+      "Name": "Track_35_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_35_Bus",
+      "GUID": "{B8DB7AAF-D127-46A5-9558-2C89647AD6EE}",
+      "Color": "23"
+     },
+     {
+      "Id": "4258034800",
+      "Name": "Track_37_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_37_Bus",
+      "GUID": "{8CF318DF-7E76-4AF2-9D2C-E6412BA3B9CB}",
+      "Color": "23"
+     },
+     {
+      "Id": "4278019008",
+      "Name": "Track_68_Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Bird Phrases\\Track_68_Bus",
+      "GUID": "{DFB783B5-A245-44F8-A3C2-13E03B290C1A}",
+      "Color": "23"
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "9610783",
+      "Name": "Bus_46_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_46_Volume",
+      "GUID": "{90D62AF0-D756-411F-A245-6A314AB9E625}"
+     },
+     {
+      "Id": "136941583",
+      "Name": "Bus_55_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_55_Volume",
+      "GUID": "{614D48D9-D82E-4F63-B331-238B64083D8F}"
+     },
+     {
+      "Id": "155373920",
+      "Name": "Bus_14_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_14_Volume",
+      "GUID": "{BB04B821-2EF5-4783-AFDB-1BE417116DE8}"
+     },
+     {
+      "Id": "293935900",
+      "Name": "Bus_76_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_76_Volume",
+      "GUID": "{19442A97-9B2B-4694-8497-1F8A506E6F32}"
+     },
+     {
+      "Id": "438286648",
+      "Name": "Bus_50_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_50_Volume",
+      "GUID": "{D7060AF1-1A68-41B4-8A8F-E658C70F588C}"
+     },
+     {
+      "Id": "512751147",
+      "Name": "Bus_59_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_59_Volume",
+      "GUID": "{5179C7C8-D7EF-479A-BB71-4A26558282DE}"
+     },
+     {
+      "Id": "520197484",
+      "Name": "Bus_3_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_3_Volume",
+      "GUID": "{74EC4EC3-1DA3-44BE-8DBC-7F1286D13072}"
+     },
+     {
+      "Id": "666069120",
+      "Name": "rainVolumeRTPC",
+      "ObjectPath": "\\Game Parameters\\New Work Unit\\rainVolumeRTPC",
+      "GUID": "{B61BCE3C-A0A0-4470-9858-0A770DAD5BC1}"
+     },
+     {
+      "Id": "671062077",
+      "Name": "Bus_26_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_26_Volume",
+      "GUID": "{72B10178-58B0-4E0B-B8A7-F1173F930FD0}"
+     },
+     {
+      "Id": "762292204",
+      "Name": "Bus_61_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_61_Volume",
+      "GUID": "{7E400236-8E7F-4866-904E-8638878361F1}"
+     },
+     {
+      "Id": "794936523",
+      "Name": "Bus_6_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_6_Volume",
+      "GUID": "{F1DA60E7-091C-4EB3-A461-A094CCD313D7}"
+     },
+     {
+      "Id": "852621953",
+      "Name": "Bus_17_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_17_Volume",
+      "GUID": "{004B125C-374B-48C2-9C5A-D079B2024758}"
+     },
+     {
+      "Id": "1030479804",
+      "Name": "Bus_25_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_25_Volume",
+      "GUID": "{F1FEFA23-0BCA-4E3B-B9F3-97BE65A42BE7}"
+     },
+     {
+      "Id": "1031244523",
+      "Name": "Bus_15_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_15_Volume",
+      "GUID": "{2B1AD406-E3BD-4C13-9036-BB3475A193EF}"
+     },
+     {
+      "Id": "1037031243",
+      "Name": "Bus_64_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_64_Volume",
+      "GUID": "{7374CBC7-A592-4A0A-801E-C6446FC73B8D}"
+     },
+     {
+      "Id": "1040874849",
+      "Name": "Bus_4_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_4_Volume",
+      "GUID": "{C3AA8D96-1956-4F9F-A50A-24C70568C4AF}"
+     },
+     {
+      "Id": "1074275212",
+      "Name": "Bus_10_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_10_Volume",
+      "GUID": "{3E71FC18-6928-4280-A67B-42EA6ACEFA4E}"
+     },
+     {
+      "Id": "1135744517",
+      "Name": "Bus_31_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_31_Volume",
+      "GUID": "{FC0E86EA-7C7C-41EC-B5A6-B9A2E7959B80}"
+     },
+     {
+      "Id": "1163917846",
+      "Name": "Bus_5_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_5_Volume",
+      "GUID": "{20253AC8-47F5-4655-95E0-E6A3AFEE234F}"
+     },
+     {
+      "Id": "1282969569",
+      "Name": "Bus_66_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_66_Volume",
+      "GUID": "{1B3F6963-FEAB-4CD7-A4F0-17B7921C8F66}"
+     },
+     {
+      "Id": "1350737657",
+      "Name": "Bus_53_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_53_Volume",
+      "GUID": "{CAF37740-5653-423A-B5EC-0F6C57DACEA1}"
+     },
+     {
+      "Id": "1406012566",
+      "Name": "Bus_67_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_67_Volume",
+      "GUID": "{5664DAF6-B981-4959-95C0-4D4D8E80AC27}"
+     },
+     {
+      "Id": "1407829320",
+      "Name": "Bus_43_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_43_Volume",
+      "GUID": "{9F5EC2AF-3E1F-4139-BF32-FCE19AEE8091}"
+     },
+     {
+      "Id": "1421399222",
+      "Name": "Bus_16_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_16_Volume",
+      "GUID": "{334BFE05-0DD8-4ED4-8660-E33D442CC782}"
+     },
+     {
+      "Id": "1423283061",
+      "Name": "Bus_44_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_44_Volume",
+      "GUID": "{B06F1C5F-A52C-4B61-B479-2A9982FA294A}"
+     },
+     {
+      "Id": "1455320175",
+      "Name": "Bus_33_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_33_Volume",
+      "GUID": "{F1280DDB-8AEA-46CD-9662-61BFBD344FF0}"
+     },
+     {
+      "Id": "1497036404",
+      "Name": "Bus_47_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_47_Volume",
+      "GUID": "{EF02B3C9-4456-448C-B66D-94AC802FEDB6}"
+     },
+     {
+      "Id": "1642734948",
+      "Name": "Bus_54_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_54_Volume",
+      "GUID": "{4DF3D69E-F37A-4F46-BB8D-291BF926FB08}"
+     },
+     {
+      "Id": "1789696913",
+      "Name": "Bus_48_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_48_Volume",
+      "GUID": "{017523EC-2FA5-4FD2-9278-2B7D2E73F72D}"
+     },
+     {
+      "Id": "1822463517",
+      "Name": "Bus_75_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_75_Volume",
+      "GUID": "{436E732B-57D6-43EE-821F-BF2ED8D53D9B}"
+     },
+     {
+      "Id": "1876801348",
+      "Name": "Bus_32_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_32_Volume",
+      "GUID": "{00DC5F5D-A9CF-4BB5-91B7-414134B193D7}"
+     },
+     {
+      "Id": "1906382041",
+      "Name": "Bus_35_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_35_Volume",
+      "GUID": "{8CE74CB3-D6B3-4C34-BACB-E11DB0958C34}"
+     },
+     {
+      "Id": "1973184250",
+      "Name": "Bus_56_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_56_Volume",
+      "GUID": "{01CC3B9B-4D54-41A0-8D24-97747E7F7A2D}"
+     },
+     {
+      "Id": "2017082826",
+      "Name": "Bus_45_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_45_Volume",
+      "GUID": "{C5EB14B2-2B37-4109-99D6-3C3E846BFAB2}"
+     },
+     {
+      "Id": "2070191035",
+      "Name": "Bus_73_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_73_Volume",
+      "GUID": "{16A4813D-9895-45A5-98E2-87B695973819}"
+     },
+     {
+      "Id": "2073601874",
+      "Name": "Bus_74_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_74_Volume",
+      "GUID": "{52711D05-B224-4700-8A9B-810291B15BA9}"
+     },
+     {
+      "Id": "2103536175",
+      "Name": "Bus_68_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_68_Volume",
+      "GUID": "{A6CCAF30-4330-4681-AD12-EA5424234863}"
+     },
+     {
+      "Id": "2103922736",
+      "Name": "Bus_72_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_72_Volume",
+      "GUID": "{46F7955C-A80C-43C0-A94F-E4214EB205D6}"
+     },
+     {
+      "Id": "2136437879",
+      "Name": "Bus_11_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_11_Volume",
+      "GUID": "{9BE0EC86-335F-45F7-8BCF-C75819A2B641}"
+     },
+     {
+      "Id": "2166071302",
+      "Name": "Bus_49_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_49_Volume",
+      "GUID": "{46DBE6D1-349E-4875-8EB1-2C3CF4C7EC4B}"
+     },
+     {
+      "Id": "2217524258",
+      "Name": "Bus_38_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_38_Volume",
+      "GUID": "{99D00B9F-1A5B-4A24-962B-09A75694A8EE}"
+     },
+     {
+      "Id": "2219102126",
+      "Name": "Bus_52_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_52_Volume",
+      "GUID": "{36FBFD25-7223-477E-A3DB-A5AC6B07C164}"
+     },
+     {
+      "Id": "2265964837",
+      "Name": "Bus_57_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_57_Volume",
+      "GUID": "{651038AA-F98C-4126-A652-8540B67FE544}"
+     },
+     {
+      "Id": "2275409133",
+      "Name": "Bus_62_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_62_Volume",
+      "GUID": "{0D956B01-4251-4D69-9489-24703F1A34BD}"
+     },
+     {
+      "Id": "2382174299",
+      "Name": "Bus_20_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_20_Volume",
+      "GUID": "{BF60E8D2-E79E-4839-AAC1-A638813543E5}"
+     },
+     {
+      "Id": "2393009960",
+      "Name": "Bus_29_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_29_Volume",
+      "GUID": "{9BDF622D-FCB3-4824-A1BD-719DD40D4136}"
+     },
+     {
+      "Id": "2431891982",
+      "Name": "Bus_34_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_34_Volume",
+      "GUID": "{BB8202C5-9E0D-4145-81B8-94A7DD8C9BC4}"
+     },
+     {
+      "Id": "2435881670",
+      "Name": "Bus_70_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_70_Volume",
+      "GUID": "{0EB378E4-CE31-4302-BDF2-8825ABDEC6D1}"
+     },
+     {
+      "Id": "2437524516",
+      "Name": "Bus_18_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_18_Volume",
+      "GUID": "{250A717E-62A0-4858-954A-CA81E02DF150}"
+     },
+     {
+      "Id": "2525644625",
+      "Name": "Bus_71_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_71_Volume",
+      "GUID": "{0BE59D34-2AEB-44E4-B4C1-5DFB0DA5A6A6}"
+     },
+     {
+      "Id": "2711274082",
+      "Name": "Bus_1_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_1_Volume",
+      "GUID": "{49502D9C-A967-401A-8464-0E8822BC246A}"
+     },
+     {
+      "Id": "2846595332",
+      "Name": "Bus_69_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_69_Volume",
+      "GUID": "{082514CA-1EBD-4A5A-BF61-2B4346C6076B}"
+     },
+     {
+      "Id": "2953368802",
+      "Name": "Bus_63_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_63_Volume",
+      "GUID": "{F6E408E8-AE49-470E-9FFD-B4B63F7B391B}"
+     },
+     {
+      "Id": "2976526618",
+      "Name": "Bus_9_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_9_Volume",
+      "GUID": "{59C9FA61-D924-4758-9232-9E3B0DA50092}"
+     },
+     {
+      "Id": "3037303678",
+      "Name": "Bus_41_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_41_Volume",
+      "GUID": "{23EACC0C-188D-4533-AD70-816F4439816A}"
+     },
+     {
+      "Id": "3111423602",
+      "Name": "Bus_27_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_27_Volume",
+      "GUID": "{D5129E3F-07B3-4FD9-AA5B-F71F3A491BD3}"
+     },
+     {
+      "Id": "3215097993",
+      "Name": "Bus_40_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_40_Volume",
+      "GUID": "{598BBE83-BEDD-4C82-B630-8207D66F8E79}"
+     },
+     {
+      "Id": "3231197088",
+      "Name": "Bus_58_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_58_Volume",
+      "GUID": "{DF81DD74-E016-44D2-830E-D4799EC25E6F}"
+     },
+     {
+      "Id": "3269307461",
+      "Name": "Bus_8_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_8_Volume",
+      "GUID": "{873213FB-5BFB-4E49-9E65-B634872C05C7}"
+     },
+     {
+      "Id": "3331626983",
+      "Name": "Bus_24_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_24_Volume",
+      "GUID": "{2A49B685-0932-4376-A575-9CA82824DC83}"
+     },
+     {
+      "Id": "3467297299",
+      "Name": "Bus_28_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_28_Volume",
+      "GUID": "{464F4E14-86F9-4F3D-AAF3-C0D96D666648}"
+     },
+     {
+      "Id": "3469125350",
+      "Name": "Bus_23_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_23_Volume",
+      "GUID": "{0F39172E-1B6B-4AD9-88A3-91A64BC9847F}"
+     },
+     {
+      "Id": "3471805760",
+      "Name": "Bus_7_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_7_Volume",
+      "GUID": "{0141A530-145E-4200-A091-7C5FB6753D45}"
+     },
+     {
+      "Id": "3558785137",
+      "Name": "Bus_22_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_22_Volume",
+      "GUID": "{B6F4A1A1-A8BD-4411-BF2C-7F80356B5FE5}"
+     },
+     {
+      "Id": "3607675472",
+      "Name": "Bus_21_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_21_Volume",
+      "GUID": "{68E094CB-29FC-449A-B048-1C1307B9D97E}"
+     },
+     {
+      "Id": "3644610328",
+      "Name": "Bus_36_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_36_Volume",
+      "GUID": "{FAE832F5-09EB-4B08-ADB8-B77154466F15}"
+     },
+     {
+      "Id": "3667597527",
+      "Name": "Bus_2_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_2_Volume",
+      "GUID": "{6E16BCF4-073A-48D8-B986-D0555F4E743E}"
+     },
+     {
+      "Id": "3713900480",
+      "Name": "Bus_65_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_65_Volume",
+      "GUID": "{605001D8-8B89-4931-B1DB-B1AC59A0ED91}"
+     },
+     {
+      "Id": "3904091855",
+      "Name": "Bus_19_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_19_Volume",
+      "GUID": "{1656C557-2CBB-4E66-A229-87F2816076C1}"
+     },
+     {
+      "Id": "3909692247",
+      "Name": "Bus_60_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_60_Volume",
+      "GUID": "{5EB1B24F-D2A0-450E-BE12-12D1688502E3}"
+     },
+     {
+      "Id": "3945035522",
+      "Name": "Bus_12_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_12_Volume",
+      "GUID": "{58898D88-74E4-479A-AA64-E49D68EC7EFE}"
+     },
+     {
+      "Id": "3956077027",
+      "Name": "Bus_51_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_51_Volume",
+      "GUID": "{FB445268-8A9D-4C92-83D7-ED9A50644C06}"
+     },
+     {
+      "Id": "3970482739",
+      "Name": "Bus_42_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_42_Volume",
+      "GUID": "{A5A84633-E814-47AF-94C5-268DFB16FFD3}"
+     },
+     {
+      "Id": "3971143130",
+      "Name": "Bus_30_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_30_Volume",
+      "GUID": "{3CED2297-DACF-493F-A866-83D59C9EF0BF}"
+     },
+     {
+      "Id": "4075964557",
+      "Name": "Bus_13_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_13_Volume",
+      "GUID": "{CCB5F6B0-B829-4B79-B8FF-7676CE6F2AF4}"
+     },
+     {
+      "Id": "4168866883",
+      "Name": "Bus_37_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_37_Volume",
+      "GUID": "{C898EA5B-A95E-46DF-A199-C89C589C52C0}"
+     },
+     {
+      "Id": "4236295469",
+      "Name": "Bus_39_Volume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Bus_39_Volume",
+      "GUID": "{42C211A9-FA1D-41DC-A883-1006149FE8FC}"
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "1382476432",
+      "Name": "state",
+      "ObjectPath": "\\States\\Default Work Unit\\state",
+      "GUID": "{10FFE8B7-FD4B-4E08-B68E-0BA795BE60DB}",
+      "States": [
+       {
+        "Id": "579523862",
+        "Name": "Explore",
+        "ObjectPath": "\\States\\Default Work Unit\\state\\Explore",
+        "GUID": "{F67E3DDC-B714-42DD-A0E1-A35227108750}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\state\\None",
+        "GUID": "{C33DCFC5-5CCA-45C7-BB64-E92427B85933}"
+       },
+       {
+        "Id": "2764240573",
+        "Name": "Combat",
+        "ObjectPath": "\\States\\Default Work Unit\\state\\Combat",
+        "GUID": "{7DDCDBF0-43D5-4758-8604-C3B7C2E8BE76}"
+       }
+      ]
+     },
+     {
+      "Id": "3991942870",
+      "Name": "music",
+      "ObjectPath": "\\States\\Default Work Unit\\music",
+      "GUID": "{D8A21634-151A-47D6-AE6B-94FAC3CE7FD5}",
+      "States": [
+       {
+        "Id": "508837812",
+        "Name": "Music_3",
+        "ObjectPath": "\\States\\Default Work Unit\\music\\Music_3",
+        "GUID": "{861D267D-2B4B-4B0B-90B4-E2AD4BDDEE13}"
+       },
+       {
+        "Id": "508837813",
+        "Name": "Music_2",
+        "ObjectPath": "\\States\\Default Work Unit\\music\\Music_2",
+        "GUID": "{4C46E9CC-0F13-4BE8-97CD-49000F876979}"
+       },
+       {
+        "Id": "508837814",
+        "Name": "Music_1",
+        "ObjectPath": "\\States\\Default Work Unit\\music\\Music_1",
+        "GUID": "{EE9FAC44-BF85-4534-9B80-43D57A78272C}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\music\\None",
+        "GUID": "{C86F5FB1-7227-4E7E-A0C1-A4196DBB599D}"
+       }
+      ]
+     }
+    ],
+    "AcousticTextures": [
+     {
+      "Id": "504532776",
+      "Name": "Brick",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Brick",
+      "GUID": "{B086A5A9-F204-4C53-A838-BDB18B18F6D6}",
+      "Color": "8",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "12"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "18"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "23"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "35"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "513139656",
+      "Name": "Mountain",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Mountain",
+      "GUID": "{C5933731-001A-4AB4-98DD-9B033A8C8EAB}",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "841620460",
+      "Name": "Concrete",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Concrete",
+      "GUID": "{5CF81C00-2896-4AE0-AF7C-3080BDABA682}",
+      "Color": "27",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "6"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "6"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "6"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "14"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "1755085759",
+      "Name": "Wood_Deep",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Wood_Deep",
+      "GUID": "{5246478E-C5DA-4E0C-A0DE-C98D1479529A}",
+      "Color": "9",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "1"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "8"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "20"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "35"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "1873957695",
+      "Name": "Anechoic",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Anechoic",
+      "GUID": "{8B0AC232-02E2-4EDE-BEAC-FDD1A900E3ED}",
+      "Color": "13",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "1970351858",
+      "Name": "Fabric",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Fabric",
+      "GUID": "{8381D532-DB6E-4EED-A7A3-BC7B0A0B8BA8}",
+      "Color": "4",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "3"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "13"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "48"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "72"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "2058049674",
+      "Name": "Wood",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Wood",
+      "GUID": "{1FFFBC96-6FE7-489E-BA6C-7C14A71391AE}",
+      "Color": "7",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "32"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "25"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "20"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "35"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "2412606308",
+      "Name": "Carpet",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Carpet",
+      "GUID": "{34227589-DC56-4260-96C4-B9F4B669092B}",
+      "Color": "17",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "46"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "45"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "76"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "2637588553",
+      "Name": "Tile",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Tile",
+      "GUID": "{A882DAC4-132A-47B7-BA9D-B9907BA29CC0}",
+      "Color": "16",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "67"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "41"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "12"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "2928161104",
+      "Name": "Curtains",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Curtains",
+      "GUID": "{F8E69E33-5C97-4968-B508-A1535F2D66E8}",
+      "Color": "3",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "7"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "60"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "84"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "3195498748",
+      "Name": "Cork_Tiles",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Cork_Tiles",
+      "GUID": "{30D2C919-925F-4143-8906-3DBB3C4AE5E2}",
+      "Color": "19",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "14"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "30"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "73"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "3670307564",
+      "Name": "Drywall",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Drywall",
+      "GUID": "{68A4E3F4-4C0B-4687-A8B8-A84DB93DBC8F}",
+      "Color": "15",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "2"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "2"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "2"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "2"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "4168643977",
+      "Name": "Acoustic_Banner",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Acoustic_Banner",
+      "GUID": "{2F2D53F2-DACC-408E-8B88-98B1B52A26D6}",
+      "Color": "10",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "37"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "4262522749",
+      "Name": "Wood_Bright",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Wood_Bright",
+      "GUID": "{7B85D1E5-C1A2-4E63-9A13-CEC54B641ADC}",
+      "Color": "20",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "32"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "25"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "10"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "9"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "Id": "1661994096",
+    "Type": "User",
+    "GUID": "{DE7E1EC0-AB42-4BDF-A686-E2F7A6474AD2}",
+    "Language": "English(US)",
+    "Hash": "{A5082E7D-5A9C-57BB-D777-C8FB682696AD}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\soundBank",
+    "ShortName": "soundBank",
+    "Path": "English(US)/soundBank.bnk",
+    "Media": [
+     {
+      "Id": "22346837",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 49.wav",
+      "CachePath": "A2/{A20D185B-F90E-21A0-5C18-72F4D3850120}.wem"
+     },
+     {
+      "Id": "35191884",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 59.wav",
+      "CachePath": "C2/{C2A3CC04-F0D8-4ABD-B467-2AB313BA8B87}.wem"
+     },
+     {
+      "Id": "37495027",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 6.wav",
+      "CachePath": "86/{866F082E-4ED5-A314-27F1-3A4CA59F139B}.wem"
+     },
+     {
+      "Id": "47186934",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "utomp3.com - Thunder Sound Effect  No Copyright.wav",
+      "CachePath": "46/{46109A36-AC67-347F-BCC8-227B7C4887C7}.wem"
+     },
+     {
+      "Id": "54980216",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 4.wav",
+      "CachePath": "A7/{A74521AC-2118-0242-4170-0E253EEE338F}.wem"
+     },
+     {
+      "Id": "56607945",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav",
+      "CachePath": "66/{661A12BC-9257-59F8-CC02-1B0DA8F799B3}.wem"
+     },
+     {
+      "Id": "66226636",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 22.wav",
+      "CachePath": "7F/{7FC69C26-BB0D-4223-0436-F6A09FBAA523}.wem"
+     },
+     {
+      "Id": "71192034",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ESM_Ambient_Game_Puzzle_Portal_Close_1_Teleportation_Magic_Wizard_Technology.wav",
+      "CachePath": "47/{47F0556E-5642-90A2-B3F6-B0089AB9C4B8}.wem"
+     },
+     {
+      "Id": "118535926",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 5.wav",
+      "CachePath": "CF/{CFEA0F9A-6C1B-DC00-063F-06F3DE618525}.wem"
+     },
+     {
+      "Id": "133734550",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 76.wav",
+      "CachePath": "B7/{B7EC0457-2D4F-0AAB-2FD1-D4C191158B95}.wem"
+     },
+     {
+      "Id": "143634463",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 26.wav",
+      "CachePath": "11/{11B07EE0-9635-F073-A5FC-CEFB31FB637B}.wem"
+     },
+     {
+      "Id": "154135215",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 71.wav",
+      "CachePath": "FF/{FFF2BA46-20BE-4FA2-A801-D453B8B1788C}.wem"
+     },
+     {
+      "Id": "154688603",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 41.wav",
+      "CachePath": "CE/{CE579855-DE0C-E6F3-D65F-D45417E68098}.wem"
+     },
+     {
+      "Id": "192954643",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 16.wav",
+      "CachePath": "EA/{EA7683D7-6419-2A6E-1F06-7F551B526B17}.wem"
+     },
+     {
+      "Id": "205604419",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 19.wav",
+      "CachePath": "BB/{BBD15B54-10FF-1F7C-F67A-81D3B066D5EA}.wem"
+     },
+     {
+      "Id": "212494067",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 28.wav",
+      "CachePath": "CE/{CE1233F4-4304-2E81-4A9B-B1B66A92E82A}.wem"
+     },
+     {
+      "Id": "214543322",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 38.wav",
+      "CachePath": "0E/{0E037D1A-414E-787D-711D-447D8165C213}.wem"
+     },
+     {
+      "Id": "233823941",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 42.wav",
+      "CachePath": "4F/{4FBC5F77-1BC7-8AFB-9C23-07E0CCB25002}.wem"
+     },
+     {
+      "Id": "239473399",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 68.wav",
+      "CachePath": "B1/{B1895D44-4E74-EC52-D85B-962B0F774C06}.wem"
+     },
+     {
+      "Id": "258954097",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "distance_1_wagner_loop_a.wav",
+      "CachePath": "5E/{5E0779A2-0077-2F66-7393-E520168A9339}.wem"
+     },
+     {
+      "Id": "268506748",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 74.wav",
+      "CachePath": "99/{9986C5FC-1CBF-39F1-73E7-C040AC92F243}.wem"
+     },
+     {
+      "Id": "268524849",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 27.wav",
+      "CachePath": "73/{7349AB97-D73F-21EC-F103-E053A34A8B2C}.wem"
+     },
+     {
+      "Id": "273685971",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 23.wav",
+      "CachePath": "62/{62749C00-857D-D2DD-A72A-5B534042AABF}.wem"
+     },
+     {
+      "Id": "277043735",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 47.wav",
+      "CachePath": "7C/{7CF7BFFA-7240-4F43-F179-512737AACFA1}.wem"
+     },
+     {
+      "Id": "280749937",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav",
+      "CachePath": "CB/{CBA24088-9562-30F2-68AC-8BB214FB0AB0}.wem"
+     },
+     {
+      "Id": "291647875",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "distance_2_wagner_prefix.wav",
+      "CachePath": "3B/{3B138A9D-859F-E593-BFA0-699F14C6E64F}.wem"
+     },
+     {
+      "Id": "309692959",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 64.wav",
+      "CachePath": "98/{98F56A16-5977-C4AE-95A4-B4DB42AF9F71}.wem"
+     },
+     {
+      "Id": "309772700",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 57.wav",
+      "CachePath": "E3/{E3C0DE16-547D-0C77-94A3-CEA45EF12C3A}.wem"
+     },
+     {
+      "Id": "323286368",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 10.wav",
+      "CachePath": "5D/{5DD6F592-1D83-578A-29F8-AC1DD441101C}.wem"
+     },
+     {
+      "Id": "337128268",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 39.wav",
+      "CachePath": "C5/{C5A4158F-98B9-507C-CEE0-594556548211}.wem"
+     },
+     {
+      "Id": "338526012",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 37.wav",
+      "CachePath": "EF/{EF40D693-E0A3-FC51-D893-70205CE2C909}.wem"
+     },
+     {
+      "Id": "341991944",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 67.wav",
+      "CachePath": "37/{370A96C4-B70C-E387-A0A4-9E93FC814333}.wem"
+     },
+     {
+      "Id": "361670423",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 46.wav",
+      "CachePath": "50/{50E892D3-45BA-5CD1-AD13-8649F01348FF}.wem"
+     },
+     {
+      "Id": "386302538",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 58.wav",
+      "CachePath": "A1/{A1142C20-926C-BCB8-F552-7DC353DE887B}.wem"
+     },
+     {
+      "Id": "386720360",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 69.wav",
+      "CachePath": "ED/{ED0D8295-A6AD-A93F-A3DD-66E684C1BDA0}.wem"
+     },
+     {
+      "Id": "396928159",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 51.wav",
+      "CachePath": "A9/{A9D3653A-158A-7B0A-FD2C-4B8721019B92}.wem"
+     },
+     {
+      "Id": "399385158",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 17.wav",
+      "CachePath": "85/{850999DB-C602-F9C4-1912-762CE61E6813}.wem"
+     },
+     {
+      "Id": "400094833",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 50.wav",
+      "CachePath": "F1/{F1FDED9F-1862-041A-1160-379380B8EC86}.wem"
+     },
+     {
+      "Id": "423785650",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 65.wav",
+      "CachePath": "5F/{5FF61DBC-9AFA-97F9-588D-01964E58CD60}.wem"
+     },
+     {
+      "Id": "431402020",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "typewriter-typing-68696.wav",
+      "CachePath": "06/{0691D021-CB2C-BA5E-3B17-B37CEBD9253A}.wem"
+     },
+     {
+      "Id": "446501376",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "typewriter-typing-68696.wav",
+      "CachePath": "97/{97F87C54-E3D9-28C3-F891-FDD0E15323BE}.wem"
+     },
+     {
+      "Id": "457765721",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 75.wav",
+      "CachePath": "8D/{8D6CDE94-3FE8-3ECF-0F69-B7AFEE4F9DF0}.wem"
+     },
+     {
+      "Id": "460974417",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 62.wav",
+      "CachePath": "94/{942E7593-35FC-4CB2-321B-D1A6B9C9D47C}.wem"
+     },
+     {
+      "Id": "473833351",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 63.wav",
+      "CachePath": "9D/{9D300121-9CFA-FC85-F7B5-3892DFCCF83E}.wem"
+     },
+     {
+      "Id": "484360974",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "utomp3.com - Thunder Sound Effect  No Copyright.wav",
+      "CachePath": "50/{5026037A-C47C-2993-79BA-DAA4C11B65E7}.wem"
+     },
+     {
+      "Id": "485391971",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 1.wav",
+      "CachePath": "C1/{C17E38F3-7E4F-D385-352B-1D7E916F9DD5}.wem"
+     },
+     {
+      "Id": "486547153",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 52.wav",
+      "CachePath": "60/{60CE88D6-82F4-5758-0416-207CC6FDF6A6}.wem"
+     },
+     {
+      "Id": "488014913",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 61.wav",
+      "CachePath": "53/{5343B5A1-84FC-6609-BE7C-3C78AF7698E4}.wem"
+     },
+     {
+      "Id": "505241735",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 2.wav",
+      "CachePath": "86/{8631BEED-56FA-D1A5-4B5E-1200CA66A2AB}.wem"
+     },
+     {
+      "Id": "507296198",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 73.wav",
+      "CachePath": "8D/{8D86DAB0-57C1-B3C1-5ADA-14092F2DCC7A}.wem"
+     },
+     {
+      "Id": "534330047",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 20.wav",
+      "CachePath": "8C/{8CDC447A-FC6C-22E0-8501-0750326F2A62}.wem"
+     },
+     {
+      "Id": "540170466",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 56.wav",
+      "CachePath": "4C/{4CC0A24E-E42C-713E-A251-581B0A4CE5A8}.wem"
+     },
+     {
+      "Id": "545970147",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 53.wav",
+      "CachePath": "6F/{6F6A42BE-5A19-33C8-6AC2-A7ECBD92746C}.wem"
+     },
+     {
+      "Id": "552953546",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 35.wav",
+      "CachePath": "E3/{E30D331C-FA2A-4E2D-0744-1BA5EB15079D}.wem"
+     },
+     {
+      "Id": "556597389",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "combat_bird.wav",
+      "CachePath": "1A/{1A967A78-D8C2-A2AC-BE80-F3634F82A303}.wem"
+     },
+     {
+      "Id": "560684185",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "typewriter-typing-68696.wav",
+      "CachePath": "E3/{E3496664-B314-DDB4-3800-1F8E594C3CD9}.wem"
+     },
+     {
+      "Id": "561249773",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 25.wav",
+      "CachePath": "B9/{B90677FA-64B0-FAB3-7FB2-9B5EAF73AC70}.wem"
+     },
+     {
+      "Id": "578769306",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 54.wav",
+      "CachePath": "F7/{F7990DD8-70E7-6C79-2016-A54A2010DC7A}.wem"
+     },
+     {
+      "Id": "593795747",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "STORM_Storm Rain Rumble Thunder Heavy Rain_PSE_GEN5_Hs5h8.wav",
+      "CachePath": "84/{84BFC6D2-B577-9F18-6260-27AEC33C2441}.wem"
+     },
+     {
+      "Id": "605366633",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 8.wav",
+      "CachePath": "64/{64CDD7BC-6132-EB7F-A6BD-C0F342980086}.wem"
+     },
+     {
+      "Id": "630020797",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 7.wav",
+      "CachePath": "4D/{4D4727B3-8046-6A9F-0AB4-7C82EAFA91C1}.wem"
+     },
+     {
+      "Id": "639004212",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 43.wav",
+      "CachePath": "B8/{B8C7C49F-9E6A-FB04-0490-980FE705ADCE}.wem"
+     },
+     {
+      "Id": "648446359",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 13.wav",
+      "CachePath": "61/{619EDE84-376E-0335-A8B5-57E9FFC4E619}.wem"
+     },
+     {
+      "Id": "674002588",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "typewriter-typing-68696.wav",
+      "CachePath": "B9/{B94E1A46-F0AD-706A-1C72-BEEF47EF7599}.wem"
+     },
+     {
+      "Id": "674607276",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "distance_3_wagner_prefix.wav",
+      "CachePath": "6C/{6C67B99C-8D60-DBBC-AF9B-36FD94FB1AEB}.wem"
+     },
+     {
+      "Id": "682216236",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "distance_2_wagner_loop_c.wav",
+      "CachePath": "D3/{D351CD78-B7D1-D942-9D1D-45C09A6A5BD0}.wem"
+     },
+     {
+      "Id": "692124070",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 44.wav",
+      "CachePath": "93/{93F316B7-C3D7-3278-E437-A1E06FFE9ABF}.wem"
+     },
+     {
+      "Id": "700937064",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "combat_wagner_loop.wav",
+      "CachePath": "C6/{C6A43391-3AAB-8A7B-C85C-796972C3CEFE}.wem"
+     },
+     {
+      "Id": "702385980",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 3.wav",
+      "CachePath": "9C/{9C47B7FA-EA39-1E2E-FC83-F99F676512C6}.wem"
+     },
+     {
+      "Id": "702614960",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bird_phrase_3.wav",
+      "CachePath": "8A/{8A67D490-D78E-E918-0B6F-B8D1E061C332}.wem"
+     },
+     {
+      "Id": "732562117",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 21.wav",
+      "CachePath": "53/{533B23DF-20CB-0703-C2F9-0CE320459CED}.wem"
+     },
+     {
+      "Id": "741443757",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 34.wav",
+      "CachePath": "07/{07725EBD-6451-0127-1D36-4049C3390CBC}.wem"
+     },
+     {
+      "Id": "743896593",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 31.wav",
+      "CachePath": "1F/{1FB688A3-EF27-0328-11C9-97FEDEF7C5AD}.wem"
+     },
+     {
+      "Id": "746253068",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bird_phrase_2.wav",
+      "CachePath": "9A/{9A1AC225-17DE-6188-21CB-794204DD4559}.wem"
+     },
+     {
+      "Id": "750306237",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ Vocal-1.wav",
+      "CachePath": "E2/{E2E15630-028A-FD27-2AEB-70BE53DE200D}.wem"
+     },
+     {
+      "Id": "755903951",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 33.wav",
+      "CachePath": "11/{114ACEEA-9E7D-BF7D-E14A-AF423388D0B8}.wem"
+     },
+     {
+      "Id": "765638860",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 14.wav",
+      "CachePath": "F8/{F8AEAC42-E2F5-C5C5-C27B-AD526A60DB1D}.wem"
+     },
+     {
+      "Id": "781371576",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 48.wav",
+      "CachePath": "8D/{8D6E84D5-737D-5787-9055-C26261DC9CCC}.wem"
+     },
+     {
+      "Id": "796255668",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 32.wav",
+      "CachePath": "C1/{C1FE8CFD-1FF3-2FBC-E453-F9FD60981ED5}.wem"
+     },
+     {
+      "Id": "799503860",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 40.wav",
+      "CachePath": "D6/{D6E62F63-7678-C26F-2123-1CE13862652B}.wem"
+     },
+     {
+      "Id": "803838190",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 70.wav",
+      "CachePath": "F8/{F815DF95-A02F-87BF-2879-B2E07CA2FB52}.wem"
+     },
+     {
+      "Id": "822966481",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "utomp3.com - Thunder Sound Effect  No Copyright.wav",
+      "CachePath": "35/{35A8A0C8-5478-271C-4E55-8C3BB14E480B}.wem"
+     },
+     {
+      "Id": "833347506",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "typewriter-typing-68696.wav",
+      "CachePath": "D4/{D4BBAAEA-E75B-12E6-D41E-44A554727981}.wem"
+     },
+     {
+      "Id": "849894880",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ Vocal-1-1.wav",
+      "CachePath": "AE/{AE54E99B-3DA9-EFE5-A98B-B214FAE3AEAD}.wem"
+     },
+     {
+      "Id": "849913621",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 9.wav",
+      "CachePath": "88/{889C9758-8DEF-8ADA-CF55-50D352E2CA33}.wem"
+     },
+     {
+      "Id": "854910676",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav",
+      "CachePath": "16/{16554267-556A-BF29-3806-EF93E585DEBD}.wem"
+     },
+     {
+      "Id": "870786481",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 36.wav",
+      "CachePath": "99/{993C96C5-1F95-3207-770D-0B90262E8ECF}.wem"
+     },
+     {
+      "Id": "878106521",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 29.wav",
+      "CachePath": "F5/{F52DE673-A362-A946-A635-59877950FDDA}.wem"
+     },
+     {
+      "Id": "878282797",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 30.wav",
+      "CachePath": "36/{367DDD58-18B1-E78F-3F32-F67E4B29BDCA}.wem"
+     },
+     {
+      "Id": "882959976",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "distance_3_wagner_loop.wav",
+      "CachePath": "B8/{B8F3CB45-D076-717E-33F0-452644EAFBE0}.wem"
+     },
+     {
+      "Id": "886456289",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 72.wav",
+      "CachePath": "74/{74A9E531-B934-84A5-668D-9CCCD53032DE}.wem"
+     },
+     {
+      "Id": "908266650",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "distance_2_wagner_loop_b.wav",
+      "CachePath": "55/{55CA97CE-3CA1-A179-9876-246757BD8DEC}.wem"
+     },
+     {
+      "Id": "909556530",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "combat_wagner_loop_first_time.wav",
+      "CachePath": "2B/{2B7014A2-C873-8EF9-F0C6-1A23562862AD}.wem"
+     },
+     {
+      "Id": "914687342",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 11.wav",
+      "CachePath": "EA/{EAFD1F33-4E00-1464-7075-12C442E9869F}.wem"
+     },
+     {
+      "Id": "925917747",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 66.wav",
+      "CachePath": "CE/{CE41BB7A-9FD2-718A-8EEC-A8DF7EF3CFBB}.wem"
+     },
+     {
+      "Id": "933504730",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 12.wav",
+      "CachePath": "2C/{2CAAC588-CA94-4DCC-3A2D-B398DAD18D68}.wem"
+     },
+     {
+      "Id": "940034233",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav",
+      "CachePath": "CC/{CCD48D4E-625F-9B77-DDE6-9EDA0D00668A}.wem"
+     },
+     {
+      "Id": "955975184",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 24.wav",
+      "CachePath": "B3/{B3A19580-C714-7C36-6573-31B113117BB8}.wem"
+     },
+     {
+      "Id": "971150650",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "distance_1_wagner_prefix.wav",
+      "CachePath": "F2/{F2BFB940-70F3-CAD2-404F-DA80BEEBDC52}.wem"
+     },
+     {
+      "Id": "978655686",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 18.wav",
+      "CachePath": "79/{79621C2B-699E-0CA4-C18D-DE0B4BC76208}.wem"
+     },
+     {
+      "Id": "982516367",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "typewriter-typing-68696.wav",
+      "CachePath": "A7/{A71F9FB9-A485-3EC4-B96C-06C03E5FAB15}.wem"
+     },
+     {
+      "Id": "1001123364",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 60.wav",
+      "CachePath": "E4/{E4899CD0-D1E3-D9ED-FC36-D012E081ACB4}.wem"
+     },
+     {
+      "Id": "1027935976",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 55.wav",
+      "CachePath": "03/{03A535A4-F5E6-F6B9-5FE6-1FC0A069CB03}.wem"
+     },
+     {
+      "Id": "1030520938",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 45.wav",
+      "CachePath": "4D/{4D4E7A9D-CB37-36CA-B1CF-467F7C6564DA}.wem"
+     },
+     {
+      "Id": "1035179750",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "_ 15.wav",
+      "CachePath": "7A/{7A79176F-FC4C-AD72-9054-1E1F3F11F30B}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "210625850",
+      "Name": "Amb_Fade_In",
+      "ObjectPath": "\\Events\\Environment Events\\Amb_Fade_In",
+      "GUID": "{F50B1740-B1DA-4B5E-A779-5A412D392B42}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "4166735157",
+      "Name": "Amb_Fade_Out",
+      "ObjectPath": "\\Events\\Environment Events\\Amb_Fade_Out",
+      "GUID": "{0BA2D3ED-8420-4C28-86D9-267DB1EAD630}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "1922962549",
+      "Name": "Bird_shoots_phrase_1",
+      "ObjectPath": "\\Events\\Default Work Unit\\Bird_shoots_phrase_1",
+      "GUID": "{5024AD77-8A34-43E6-9726-91980FE2CC0F}",
+      "Color": "19",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionSetState": [
+       {
+        "GroupId": "3991942870",
+        "Id": "508837813",
+        "Name": "Music_2",
+        "ObjectPath": "\\States\\Default Work Unit\\music\\Music_2",
+        "GUID": "{4C46E9CC-0F13-4BE8-97CD-49000F876979}"
+       }
+      ]
+     },
+     {
+      "Id": "1922962550",
+      "Name": "Bird_shoots_phrase_2",
+      "ObjectPath": "\\Events\\Default Work Unit\\Bird_shoots_phrase_2",
+      "GUID": "{D935B2F1-94A5-4D52-879E-23A0FA7F8F42}",
+      "Color": "19",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionSetState": [
+       {
+        "GroupId": "3991942870",
+        "Id": "508837812",
+        "Name": "Music_3",
+        "ObjectPath": "\\States\\Default Work Unit\\music\\Music_3",
+        "GUID": "{861D267D-2B4B-4B0B-90B4-E2AD4BDDEE13}"
+       }
+      ]
+     },
+     {
+      "Id": "2764240573",
+      "Name": "Combat",
+      "ObjectPath": "\\Events\\Default Work Unit\\Combat",
+      "GUID": "{E7CEC887-840E-4AC4-B2AC-D02E65B042BB}",
+      "Color": "23",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "22346837"
+       },
+       {
+        "Id": "35191884"
+       },
+       {
+        "Id": "37495027"
+       },
+       {
+        "Id": "54980216"
+       },
+       {
+        "Id": "66226636"
+       },
+       {
+        "Id": "118535926"
+       },
+       {
+        "Id": "133734550"
+       },
+       {
+        "Id": "143634463"
+       },
+       {
+        "Id": "154135215"
+       },
+       {
+        "Id": "154688603"
+       },
+       {
+        "Id": "192954643"
+       },
+       {
+        "Id": "205604419"
+       },
+       {
+        "Id": "212494067"
+       },
+       {
+        "Id": "214543322"
+       },
+       {
+        "Id": "233823941"
+       },
+       {
+        "Id": "239473399"
+       },
+       {
+        "Id": "268506748"
+       },
+       {
+        "Id": "268524849"
+       },
+       {
+        "Id": "273685971"
+       },
+       {
+        "Id": "277043735"
+       },
+       {
+        "Id": "309692959"
+       },
+       {
+        "Id": "309772700"
+       },
+       {
+        "Id": "323286368"
+       },
+       {
+        "Id": "337128268"
+       },
+       {
+        "Id": "338526012"
+       },
+       {
+        "Id": "341991944"
+       },
+       {
+        "Id": "361670423"
+       },
+       {
+        "Id": "386302538"
+       },
+       {
+        "Id": "386720360"
+       },
+       {
+        "Id": "396928159"
+       },
+       {
+        "Id": "399385158"
+       },
+       {
+        "Id": "400094833"
+       },
+       {
+        "Id": "423785650"
+       },
+       {
+        "Id": "457765721"
+       },
+       {
+        "Id": "460974417"
+       },
+       {
+        "Id": "473833351"
+       },
+       {
+        "Id": "485391971"
+       },
+       {
+        "Id": "486547153"
+       },
+       {
+        "Id": "488014913"
+       },
+       {
+        "Id": "505241735"
+       },
+       {
+        "Id": "507296198"
+       },
+       {
+        "Id": "534330047"
+       },
+       {
+        "Id": "540170466"
+       },
+       {
+        "Id": "545970147"
+       },
+       {
+        "Id": "552953546"
+       },
+       {
+        "Id": "556597389"
+       },
+       {
+        "Id": "561249773"
+       },
+       {
+        "Id": "578769306"
+       },
+       {
+        "Id": "605366633"
+       },
+       {
+        "Id": "630020797"
+       },
+       {
+        "Id": "639004212"
+       },
+       {
+        "Id": "648446359"
+       },
+       {
+        "Id": "692124070"
+       },
+       {
+        "Id": "700937064"
+       },
+       {
+        "Id": "702385980"
+       },
+       {
+        "Id": "732562117"
+       },
+       {
+        "Id": "741443757"
+       },
+       {
+        "Id": "743896593"
+       },
+       {
+        "Id": "755903951"
+       },
+       {
+        "Id": "765638860"
+       },
+       {
+        "Id": "781371576"
+       },
+       {
+        "Id": "796255668"
+       },
+       {
+        "Id": "799503860"
+       },
+       {
+        "Id": "803838190"
+       },
+       {
+        "Id": "849913621"
+       },
+       {
+        "Id": "870786481"
+       },
+       {
+        "Id": "878106521"
+       },
+       {
+        "Id": "878282797"
+       },
+       {
+        "Id": "886456289"
+       },
+       {
+        "Id": "909556530"
+       },
+       {
+        "Id": "914687342"
+       },
+       {
+        "Id": "925917747"
+       },
+       {
+        "Id": "933504730"
+       },
+       {
+        "Id": "955975184"
+       },
+       {
+        "Id": "978655686"
+       },
+       {
+        "Id": "1001123364"
+       },
+       {
+        "Id": "1027935976"
+       },
+       {
+        "Id": "1030520938"
+       },
+       {
+        "Id": "1035179750"
+       }
+      ],
+      "ActionSetState": [
+       {
+        "GroupId": "1382476432",
+        "Id": "2764240573",
+        "Name": "Combat",
+        "ObjectPath": "\\States\\Default Work Unit\\state\\Combat",
+        "GUID": "{7DDCDBF0-43D5-4758-8604-C3B7C2E8BE76}"
+       }
+      ]
+     },
+     {
+      "Id": "36774260",
+      "Name": "Play_Blood_Splatter",
+      "ObjectPath": "\\Events\\SFX\\Play_Blood_Splatter",
+      "GUID": "{A6FEED48-932D-4127-B2BF-090BCF0A4F2D}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.8373554",
+      "DurationMax": "3.3983235",
+      "MediaRefs": [
+       {
+        "Id": "56607945"
+       },
+       {
+        "Id": "280749937"
+       },
+       {
+        "Id": "854910676"
+       },
+       {
+        "Id": "940034233"
+       }
+      ]
+     },
+     {
+      "Id": "841434715",
+      "Name": "Play_Message_Teleport",
+      "ObjectPath": "\\Events\\SFX\\Play_Message_Teleport",
+      "GUID": "{8489F44F-5AD1-4B0E-9CC3-FE5F3DC9ADB3}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.4243942",
+      "DurationMax": "1.4243942",
+      "MediaRefs": [
+       {
+        "Id": "71192034"
+       }
+      ]
+     },
+     {
+      "Id": "2838936948",
+      "Name": "Play_Rain",
+      "ObjectPath": "\\Events\\Environment Events\\Play_Rain",
+      "GUID": "{F4C10434-A2AE-4B15-9441-92A06FCE64B6}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "593795747"
+       }
+      ]
+     },
+     {
+      "Id": "3870462868",
+      "Name": "Play_Thunder",
+      "ObjectPath": "\\Events\\Environment Events\\Play_Thunder",
+      "GUID": "{77F63D95-0DCD-44E1-8E07-96C162B0D386}",
+      "DurationType": "OneShot",
+      "DurationMin": "8.119654",
+      "DurationMax": "11.099458",
+      "MediaRefs": [
+       {
+        "Id": "47186934"
+       },
+       {
+        "Id": "484360974"
+       },
+       {
+        "Id": "822966481"
+       }
+      ]
+     },
+     {
+      "Id": "900263987",
+      "Name": "Play_Typewriter_Sound",
+      "ObjectPath": "\\Events\\SFX\\Play_Typewriter_Sound",
+      "GUID": "{C194B4F6-AF44-4203-8AD4-BDB6BE6D2A53}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.04547896",
+      "DurationMax": "0.19665729",
+      "MediaRefs": [
+       {
+        "Id": "431402020"
+       },
+       {
+        "Id": "446501376"
+       },
+       {
+        "Id": "560684185"
+       },
+       {
+        "Id": "674002588"
+       },
+       {
+        "Id": "833347506"
+       },
+       {
+        "Id": "982516367"
+       }
+      ]
+     },
+     {
+      "Id": "2417245399",
+      "Name": "shout_phrase_2",
+      "ObjectPath": "\\Events\\Dialogue Events\\shout_phrase_2",
+      "GUID": "{C46A9FA6-445D-4618-808A-7C0C6AE9D79F}",
+      "MaxAttenuation": "100",
+      "DurationType": "OneShot",
+      "DurationMin": "5.11195",
+      "DurationMax": "5.11195",
+      "MediaRefs": [
+       {
+        "Id": "750306237"
+       }
+      ]
+     },
+     {
+      "Id": "2417245398",
+      "Name": "shout_phrase_3",
+      "ObjectPath": "\\Events\\Dialogue Events\\shout_phrase_3",
+      "GUID": "{E5311AE8-9F65-46E2-B441-F07105A34E07}",
+      "MaxAttenuation": "100",
+      "DurationType": "OneShot",
+      "DurationMin": "5.11195",
+      "DurationMax": "5.11195",
+      "MediaRefs": [
+       {
+        "Id": "849894880"
+       }
+      ]
+     },
+     {
+      "Id": "1114964412",
+      "Name": "Start_Game",
+      "ObjectPath": "\\Events\\Default Work Unit\\Start_Game",
+      "GUID": "{AA5AE4B8-37B0-4802-9F2B-AFF832C17C4B}",
+      "Color": "4",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "593795747"
+       }
+      ],
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "1382476432",
+         "Id": "579523862",
+         "GUID": "{F67E3DDC-B714-42DD-A0E1-A35227108750}"
+        },
+        "Children": [
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "3991942870",
+           "Id": "508837812",
+           "GUID": "{861D267D-2B4B-4B0B-90B4-E2AD4BDDEE13}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "674607276"
+           },
+           {
+            "Id": "702614960"
+           },
+           {
+            "Id": "882959976"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "3991942870",
+           "Id": "508837813",
+           "GUID": "{4C46E9CC-0F13-4BE8-97CD-49000F876979}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "291647875"
+           },
+           {
+            "Id": "682216236"
+           },
+           {
+            "Id": "746253068"
+           },
+           {
+            "Id": "908266650"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "3991942870",
+           "Id": "508837814",
+           "GUID": "{EE9FAC44-BF85-4534-9B80-43D57A78272C}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "258954097"
+           },
+           {
+            "Id": "971150650"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "1382476432",
+         "Id": "2764240573",
+         "GUID": "{7DDCDBF0-43D5-4758-8604-C3B7C2E8BE76}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "22346837"
+         },
+         {
+          "Id": "35191884"
+         },
+         {
+          "Id": "37495027"
+         },
+         {
+          "Id": "54980216"
+         },
+         {
+          "Id": "66226636"
+         },
+         {
+          "Id": "118535926"
+         },
+         {
+          "Id": "133734550"
+         },
+         {
+          "Id": "143634463"
+         },
+         {
+          "Id": "154135215"
+         },
+         {
+          "Id": "154688603"
+         },
+         {
+          "Id": "192954643"
+         },
+         {
+          "Id": "205604419"
+         },
+         {
+          "Id": "212494067"
+         },
+         {
+          "Id": "214543322"
+         },
+         {
+          "Id": "233823941"
+         },
+         {
+          "Id": "239473399"
+         },
+         {
+          "Id": "268506748"
+         },
+         {
+          "Id": "268524849"
+         },
+         {
+          "Id": "273685971"
+         },
+         {
+          "Id": "277043735"
+         },
+         {
+          "Id": "309692959"
+         },
+         {
+          "Id": "309772700"
+         },
+         {
+          "Id": "323286368"
+         },
+         {
+          "Id": "337128268"
+         },
+         {
+          "Id": "338526012"
+         },
+         {
+          "Id": "341991944"
+         },
+         {
+          "Id": "361670423"
+         },
+         {
+          "Id": "386302538"
+         },
+         {
+          "Id": "386720360"
+         },
+         {
+          "Id": "396928159"
+         },
+         {
+          "Id": "399385158"
+         },
+         {
+          "Id": "400094833"
+         },
+         {
+          "Id": "423785650"
+         },
+         {
+          "Id": "457765721"
+         },
+         {
+          "Id": "460974417"
+         },
+         {
+          "Id": "473833351"
+         },
+         {
+          "Id": "485391971"
+         },
+         {
+          "Id": "486547153"
+         },
+         {
+          "Id": "488014913"
+         },
+         {
+          "Id": "505241735"
+         },
+         {
+          "Id": "507296198"
+         },
+         {
+          "Id": "534330047"
+         },
+         {
+          "Id": "540170466"
+         },
+         {
+          "Id": "545970147"
+         },
+         {
+          "Id": "552953546"
+         },
+         {
+          "Id": "556597389"
+         },
+         {
+          "Id": "561249773"
+         },
+         {
+          "Id": "578769306"
+         },
+         {
+          "Id": "605366633"
+         },
+         {
+          "Id": "630020797"
+         },
+         {
+          "Id": "639004212"
+         },
+         {
+          "Id": "648446359"
+         },
+         {
+          "Id": "692124070"
+         },
+         {
+          "Id": "700937064"
+         },
+         {
+          "Id": "702385980"
+         },
+         {
+          "Id": "732562117"
+         },
+         {
+          "Id": "741443757"
+         },
+         {
+          "Id": "743896593"
+         },
+         {
+          "Id": "755903951"
+         },
+         {
+          "Id": "765638860"
+         },
+         {
+          "Id": "781371576"
+         },
+         {
+          "Id": "796255668"
+         },
+         {
+          "Id": "799503860"
+         },
+         {
+          "Id": "803838190"
+         },
+         {
+          "Id": "849913621"
+         },
+         {
+          "Id": "870786481"
+         },
+         {
+          "Id": "878106521"
+         },
+         {
+          "Id": "878282797"
+         },
+         {
+          "Id": "886456289"
+         },
+         {
+          "Id": "909556530"
+         },
+         {
+          "Id": "914687342"
+         },
+         {
+          "Id": "925917747"
+         },
+         {
+          "Id": "933504730"
+         },
+         {
+          "Id": "955975184"
+         },
+         {
+          "Id": "978655686"
+         },
+         {
+          "Id": "1001123364"
+         },
+         {
+          "Id": "1027935976"
+         },
+         {
+          "Id": "1030520938"
+         },
+         {
+          "Id": "1035179750"
+         }
+        ]
+       }
+      ],
+      "ActionSetState": [
+       {
+        "GroupId": "3991942870",
+        "Id": "508837814",
+        "Name": "Music_1",
+        "ObjectPath": "\\States\\Default Work Unit\\music\\Music_1",
+        "GUID": "{EE9FAC44-BF85-4534-9B80-43D57A78272C}"
+       },
+       {
+        "GroupId": "1382476432",
+        "Id": "579523862",
+        "Name": "Explore",
+        "ObjectPath": "\\States\\Default Work Unit\\state\\Explore",
+        "GUID": "{F67E3DDC-B714-42DD-A0E1-A35227108750}"
+       }
+      ]
+     },
+     {
+      "Id": "452547817",
+      "Name": "Stop_All",
+      "ObjectPath": "\\Events\\Default Work Unit\\Stop_All",
+      "GUID": "{A688DA3E-BA64-45B0-B758-5A7186C02697}",
+      "Color": "10",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2612030947",
+      "Name": "Stop_Everything",
+      "ObjectPath": "\\Events\\Default Work Unit\\Stop_Everything",
+      "GUID": "{D1015216-4F50-496E-BE71-B7089F30B818}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "3044455584",
+      "Name": "Stop_Exploring",
+      "ObjectPath": "\\Events\\Default Work Unit\\Stop_Exploring",
+      "GUID": "{01D4AF55-C4EA-4AA4-B43B-CC061A0E8855}",
+      "Color": "10",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "1382476432",
+      "Name": "state",
+      "ObjectPath": "\\States\\Default Work Unit\\state",
+      "GUID": "{10FFE8B7-FD4B-4E08-B68E-0BA795BE60DB}",
+      "States": [
+       {
+        "Id": "579523862",
+        "Name": "Explore",
+        "ObjectPath": "\\States\\Default Work Unit\\state\\Explore",
+        "GUID": "{F67E3DDC-B714-42DD-A0E1-A35227108750}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\state\\None",
+        "GUID": "{C33DCFC5-5CCA-45C7-BB64-E92427B85933}"
+       },
+       {
+        "Id": "2764240573",
+        "Name": "Combat",
+        "ObjectPath": "\\States\\Default Work Unit\\state\\Combat",
+        "GUID": "{7DDCDBF0-43D5-4758-8604-C3B7C2E8BE76}"
+       }
+      ]
+     },
+     {
+      "Id": "3991942870",
+      "Name": "music",
+      "ObjectPath": "\\States\\Default Work Unit\\music",
+      "GUID": "{D8A21634-151A-47D6-AE6B-94FAC3CE7FD5}",
+      "States": [
+       {
+        "Id": "508837812",
+        "Name": "Music_3",
+        "ObjectPath": "\\States\\Default Work Unit\\music\\Music_3",
+        "GUID": "{861D267D-2B4B-4B0B-90B4-E2AD4BDDEE13}"
+       },
+       {
+        "Id": "508837813",
+        "Name": "Music_2",
+        "ObjectPath": "\\States\\Default Work Unit\\music\\Music_2",
+        "GUID": "{4C46E9CC-0F13-4BE8-97CD-49000F876979}"
+       },
+       {
+        "Id": "508837814",
+        "Name": "Music_1",
+        "ObjectPath": "\\States\\Default Work Unit\\music\\Music_1",
+        "GUID": "{EE9FAC44-BF85-4534-9B80-43D57A78272C}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\music\\None",
+        "GUID": "{C86F5FB1-7227-4E7E-A0C1-A4196DBB599D}"
+       }
+      ]
+     }
+    ],
+    "Triggers": [
+     {
+      "Id": "905047157",
+      "Name": "phrase_strings_1",
+      "ObjectPath": "\\Triggers\\Default Work Unit\\phrase_strings_1",
+      "GUID": "{3CA5F646-6493-476B-873F-C0E18E945A9B}"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{911D87F7-E667-120E-E0AC-026DD3180ED6}"
+ }
+}

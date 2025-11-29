@@ -1,0 +1,1062 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Web" BasePlatform="Web" SchemaVersion="16" SoundBankVersion="154">
+	<RootPaths>
+		<ProjectRoot>../..</ProjectRoot>
+		<SourceFilesRoot>../../.cache</SourceFilesRoot>
+		<SoundBanksRoot>.</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>.</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<SoundBanks>
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{930045E0-28B4-7023-E677-4123C5E2C9A6}">
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+			<Plugins>
+				<AudioDevices>
+					<Plugin Id="2317455096" Name="No_Output" LibName="No Output" LibId="11862023"/>
+					<Plugin Id="3859886410" Name="System" LibName="System" LibId="11403271"/>
+				</AudioDevices>
+			</Plugins>
+			<Busses>
+				<Bus Id="35023722" Name="Track_6_Bus" Color="23"/>
+				<Bus Id="56284143" Name="Track_27_Bus" Color="23"/>
+				<Bus Id="126663026" Name="Track_48_Bus" Color="23"/>
+				<Bus Id="160469236" Name="Track_59_Bus" Color="23"/>
+				<Bus Id="211467169" Name="Track_9_Bus" Color="23"/>
+				<Bus Id="225544032" Name="Track_55_Bus" Color="23"/>
+				<Bus Id="296584140" Name="Track_33_Bus" Color="23"/>
+				<Bus Id="329716760" Name="Typewriter" Color="10"/>
+				<Bus Id="332221932" Name="Track_15_Bus" Color="23"/>
+				<Bus Id="393239870" Name="SFX" Color="10"/>
+				<Bus Id="424074294" Name="Track_44_Bus" Color="23"/>
+				<Bus Id="429217063" Name="Track_63_Bus" Color="23"/>
+				<Bus Id="600747412" Name="Track_28_Bus" Color="23"/>
+				<Bus Id="624852100" Name="Message_Teleport" Color="10"/>
+				<Bus Id="837725597" Name="Track_43_Bus" Color="23"/>
+				<Bus Id="839652809" Name="Track_50_Bus" Color="23"/>
+				<Bus Id="864352726" Name="Track_17_Bus" Color="23"/>
+				<Bus Id="943851947" Name="Track_30_Bus" Color="23"/>
+				<Bus Id="946414381" Name="Track_25_Bus" Color="23"/>
+				<Bus Id="1036942005" Name="Track_72_Bus" Color="23"/>
+				<Bus Id="1117531639" Name="Amb" Color="10"/>
+				<Bus Id="1206431643" Name="Track_52_Bus" Color="23"/>
+				<Bus Id="1279931241" Name="Track_21_Bus" Color="23"/>
+				<Bus Id="1328882161" Name="Track_76_Bus" Color="23"/>
+				<Bus Id="1330892821" Name="Track_18_Bus" Color="23"/>
+				<Bus Id="1332820033" Name="Track_29_Bus" Color="23"/>
+				<Bus Id="1414649716" Name="Track_8_Bus" Color="23"/>
+				<Bus Id="1479724512" Name="Track_4_Bus" Color="23"/>
+				<Bus Id="1503379258" Name="Track_40_Bus" Color="23"/>
+				<Bus Id="1529309506" Name="Track_62_Bus" Color="23"/>
+				<Bus Id="1535258480" Name="Track_42_Bus" Color="23"/>
+				<Bus Id="1661613847" Name="Track_70_Bus" Color="23"/>
+				<Bus Id="1713138399" Name="Track_34_Bus" Color="23"/>
+				<Bus Id="1746901831" Name="Blood_Splatter" Color="10"/>
+				<Bus Id="1811710862" Name="Track_39_Bus" Color="23"/>
+				<Bus Id="1821352606" Name="Track_66_Bus" Color="23"/>
+				<Bus Id="1868775116" Name="Track_46_Bus" Color="23"/>
+				<Bus Id="1902080986" Name="Track_13_Bus" Color="23"/>
+				<Bus Id="1935887196" Name="Track_20_Bus" Color="23"/>
+				<Bus Id="1939847127" Name="Track_49_Bus" Color="23"/>
+				<Bus Id="1975536656" Name="Track_11_Bus" Color="23"/>
+				<Bus Id="2017294799" Name="Track_56_Bus" Color="23"/>
+				<Bus Id="2093833289" Name="Track_1_Bus" Color="23"/>
+				<Bus Id="2198795629" Name="Track_69_Bus" Color="23"/>
+				<Bus Id="2319162836" Name="Track_64_Bus" Color="23"/>
+				<Bus Id="2367985859" Name="Track_38_Bus" Color="23"/>
+				<Bus Id="2441390861" Name="Track_54_Bus" Color="23"/>
+				<Bus Id="2460612123" Name="Track_3_Bus" Color="23"/>
+				<Bus Id="2462539750" Name="Track_53_Bus" Color="23"/>
+				<Bus Id="2481196953" Name="Track_32_Bus" Color="23"/>
+				<Bus Id="2516042923" Name="Track_45_Bus" Color="23"/>
+				<Bus Id="2551562082" Name="Bird Phrases" Color="23"/>
+				<Bus Id="2558411449" Name="Track_14_Bus" Color="23"/>
+				<Bus Id="2861241222" Name="Track_22_Bus" Color="23"/>
+				<Bus Id="2914744651" Name="Track_16_Bus" Color="23"/>
+				<Bus Id="2932433624" Name="Track_60_Bus" Color="23"/>
+				<Bus Id="3009658497" Name="Track_65_Bus" Color="23"/>
+				<Bus Id="3025534592" Name="Track_24_Bus" Color="23"/>
+				<Bus Id="3075810538" Name="Track_57_Bus" Color="23"/>
+				<Bus Id="3146850614" Name="Track_31_Bus" Color="23"/>
+				<Bus Id="3213258941" Name="Track_10_Bus" Color="23"/>
+				<Bus Id="3252253985" Name="Track_58_Bus" Color="23"/>
+				<Bus Id="3271475279" Name="Track_7_Bus" Color="23"/>
+				<Bus Id="3285329375" Name="Track_41_Bus" Color="23"/>
+				<Bus Id="3376437587" Name="Track_67_Bus" Color="23"/>
+				<Bus Id="3488652750" Name="Track_75_Bus" Color="23"/>
+				<Bus Id="3516088714" Name="Track_26_Bus" Color="23"/>
+				<Bus Id="3560501917" Name="Track_36_Bus" Color="23"/>
+				<Bus Id="3642603400" Name="Track_73_Bus" Color="23"/>
+				<Bus Id="3674951877" Name="Track_61_Bus" Color="23"/>
+				<Bus Id="3695571341" Name="Track_5_Bus" Color="23"/>
+				<Bus Id="3716720230" Name="Track_2_Bus" Color="23"/>
+				<Bus Id="3725607807" Name="Track_12_Bus" Color="23"/>
+				<Bus Id="3803692087" Name="Master Audio Bus" Color="10"/>
+				<Bus Id="3896897852" Name="Track_51_Bus" Color="23"/>
+				<Bus Id="3930136735" Name="Dialogue" Color="5"/>
+				<Bus Id="3936554472" Name="Track_19_Bus" Color="23"/>
+				<Bus Id="3991942870" Name="Music" Color="19"/>
+				<Bus Id="4006319291" Name="Track_23_Bus" Color="23"/>
+				<Bus Id="4053387929" Name="Track_47_Bus" Color="23"/>
+				<Bus Id="4086504195" Name="Track_74_Bus" Color="23"/>
+				<Bus Id="4143500210" Name="Track_71_Bus" Color="23"/>
+				<Bus Id="4226155578" Name="Track_35_Bus" Color="23"/>
+				<Bus Id="4258034800" Name="Track_37_Bus" Color="23"/>
+				<Bus Id="4278019008" Name="Track_68_Bus" Color="23"/>
+			</Busses>
+			<GameParameters>
+				<GameParameter Id="9610783" Name="Bus_46_Volume"/>
+				<GameParameter Id="136941583" Name="Bus_55_Volume"/>
+				<GameParameter Id="155373920" Name="Bus_14_Volume"/>
+				<GameParameter Id="293935900" Name="Bus_76_Volume"/>
+				<GameParameter Id="438286648" Name="Bus_50_Volume"/>
+				<GameParameter Id="512751147" Name="Bus_59_Volume"/>
+				<GameParameter Id="520197484" Name="Bus_3_Volume"/>
+				<GameParameter Id="666069120" Name="rainVolumeRTPC"/>
+				<GameParameter Id="671062077" Name="Bus_26_Volume"/>
+				<GameParameter Id="762292204" Name="Bus_61_Volume"/>
+				<GameParameter Id="794936523" Name="Bus_6_Volume"/>
+				<GameParameter Id="852621953" Name="Bus_17_Volume"/>
+				<GameParameter Id="1030479804" Name="Bus_25_Volume"/>
+				<GameParameter Id="1031244523" Name="Bus_15_Volume"/>
+				<GameParameter Id="1037031243" Name="Bus_64_Volume"/>
+				<GameParameter Id="1040874849" Name="Bus_4_Volume"/>
+				<GameParameter Id="1074275212" Name="Bus_10_Volume"/>
+				<GameParameter Id="1135744517" Name="Bus_31_Volume"/>
+				<GameParameter Id="1163917846" Name="Bus_5_Volume"/>
+				<GameParameter Id="1282969569" Name="Bus_66_Volume"/>
+				<GameParameter Id="1350737657" Name="Bus_53_Volume"/>
+				<GameParameter Id="1406012566" Name="Bus_67_Volume"/>
+				<GameParameter Id="1407829320" Name="Bus_43_Volume"/>
+				<GameParameter Id="1421399222" Name="Bus_16_Volume"/>
+				<GameParameter Id="1423283061" Name="Bus_44_Volume"/>
+				<GameParameter Id="1455320175" Name="Bus_33_Volume"/>
+				<GameParameter Id="1497036404" Name="Bus_47_Volume"/>
+				<GameParameter Id="1642734948" Name="Bus_54_Volume"/>
+				<GameParameter Id="1789696913" Name="Bus_48_Volume"/>
+				<GameParameter Id="1822463517" Name="Bus_75_Volume"/>
+				<GameParameter Id="1876801348" Name="Bus_32_Volume"/>
+				<GameParameter Id="1906382041" Name="Bus_35_Volume"/>
+				<GameParameter Id="1973184250" Name="Bus_56_Volume"/>
+				<GameParameter Id="2017082826" Name="Bus_45_Volume"/>
+				<GameParameter Id="2070191035" Name="Bus_73_Volume"/>
+				<GameParameter Id="2073601874" Name="Bus_74_Volume"/>
+				<GameParameter Id="2103536175" Name="Bus_68_Volume"/>
+				<GameParameter Id="2103922736" Name="Bus_72_Volume"/>
+				<GameParameter Id="2136437879" Name="Bus_11_Volume"/>
+				<GameParameter Id="2166071302" Name="Bus_49_Volume"/>
+				<GameParameter Id="2217524258" Name="Bus_38_Volume"/>
+				<GameParameter Id="2219102126" Name="Bus_52_Volume"/>
+				<GameParameter Id="2265964837" Name="Bus_57_Volume"/>
+				<GameParameter Id="2275409133" Name="Bus_62_Volume"/>
+				<GameParameter Id="2382174299" Name="Bus_20_Volume"/>
+				<GameParameter Id="2393009960" Name="Bus_29_Volume"/>
+				<GameParameter Id="2431891982" Name="Bus_34_Volume"/>
+				<GameParameter Id="2435881670" Name="Bus_70_Volume"/>
+				<GameParameter Id="2437524516" Name="Bus_18_Volume"/>
+				<GameParameter Id="2525644625" Name="Bus_71_Volume"/>
+				<GameParameter Id="2711274082" Name="Bus_1_Volume"/>
+				<GameParameter Id="2846595332" Name="Bus_69_Volume"/>
+				<GameParameter Id="2953368802" Name="Bus_63_Volume"/>
+				<GameParameter Id="2976526618" Name="Bus_9_Volume"/>
+				<GameParameter Id="3037303678" Name="Bus_41_Volume"/>
+				<GameParameter Id="3111423602" Name="Bus_27_Volume"/>
+				<GameParameter Id="3215097993" Name="Bus_40_Volume"/>
+				<GameParameter Id="3231197088" Name="Bus_58_Volume"/>
+				<GameParameter Id="3269307461" Name="Bus_8_Volume"/>
+				<GameParameter Id="3331626983" Name="Bus_24_Volume"/>
+				<GameParameter Id="3467297299" Name="Bus_28_Volume"/>
+				<GameParameter Id="3469125350" Name="Bus_23_Volume"/>
+				<GameParameter Id="3471805760" Name="Bus_7_Volume"/>
+				<GameParameter Id="3558785137" Name="Bus_22_Volume"/>
+				<GameParameter Id="3607675472" Name="Bus_21_Volume"/>
+				<GameParameter Id="3644610328" Name="Bus_36_Volume"/>
+				<GameParameter Id="3667597527" Name="Bus_2_Volume"/>
+				<GameParameter Id="3713900480" Name="Bus_65_Volume"/>
+				<GameParameter Id="3904091855" Name="Bus_19_Volume"/>
+				<GameParameter Id="3909692247" Name="Bus_60_Volume"/>
+				<GameParameter Id="3945035522" Name="Bus_12_Volume"/>
+				<GameParameter Id="3956077027" Name="Bus_51_Volume"/>
+				<GameParameter Id="3970482739" Name="Bus_42_Volume"/>
+				<GameParameter Id="3971143130" Name="Bus_30_Volume"/>
+				<GameParameter Id="4075964557" Name="Bus_13_Volume"/>
+				<GameParameter Id="4168866883" Name="Bus_37_Volume"/>
+				<GameParameter Id="4236295469" Name="Bus_39_Volume"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="1382476432" Name="state">
+					<States>
+						<State Id="579523862" Name="Explore"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="2764240573" Name="Combat"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="3991942870" Name="music">
+					<States>
+						<State Id="508837812" Name="Music_3"/>
+						<State Id="508837813" Name="Music_2"/>
+						<State Id="508837814" Name="Music_1"/>
+						<State Id="748895195" Name="None"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+			<AcousticTextures>
+				<AcousticTexture Id="504532776" Name="Brick" Color="8">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="12"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="18"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="23"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="35"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="513139656" Name="Mountain">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="0"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="0"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="0"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="0"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="841620460" Name="Concrete" Color="27">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="6"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="6"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="6"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="14"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="1755085759" Name="Wood_Deep" Color="9">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="1"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="8"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="20"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="35"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="1873957695" Name="Anechoic" Color="13">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="100"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="100"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="100"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="100"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="1970351858" Name="Fabric" Color="4">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="3"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="13"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="48"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="72"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="2058049674" Name="Wood" Color="7">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="32"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="25"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="20"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="35"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="2412606308" Name="Carpet" Color="17">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="46"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="45"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="76"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="100"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="2637588553" Name="Tile" Color="16">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="67"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="41"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="12"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="0"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="2928161104" Name="Curtains" Color="3">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="7"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="60"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="0"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="84"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="3195498748" Name="Cork_Tiles" Color="19">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="14"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="30"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="73"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="100"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="3670307564" Name="Drywall" Color="15">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="2"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="2"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="2"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="2"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="4168643977" Name="Acoustic_Banner" Color="10">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="37"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="100"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="100"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="100"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+				<AcousticTexture Id="4262522749" Name="Wood_Bright" Color="20">
+					<Properties>
+						<Property Name="AbsorptionLow" Type="Real32" Value="32"/>
+						<Property Name="AbsorptionMidLow" Type="Real32" Value="25"/>
+						<Property Name="AbsorptionMidHigh" Type="Real32" Value="10"/>
+						<Property Name="AbsorptionHigh" Type="Real32" Value="9"/>
+						<Property Name="Scattering" Type="Real32" Value="0"/>
+					</Properties>
+				</AcousticTexture>
+			</AcousticTextures>
+		</SoundBank>
+		<SoundBank Id="1661994096" Type="User" Language="English(US)" Hash="{77171DEB-C6DF-A695-87D8-46663D50171B}">
+			<ShortName>soundBank</ShortName>
+			<Path>English(US)/soundBank.bnk</Path>
+			<Media>
+				<File Id="22346837" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 49.wav</ShortName>
+					<CachePath>A2/{A20D185B-F90E-21A0-5C18-72F4D3850120}.wem</CachePath>
+				</File>
+				<File Id="35191884" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 59.wav</ShortName>
+					<CachePath>C2/{C2A3CC04-F0D8-4ABD-B467-2AB313BA8B87}.wem</CachePath>
+				</File>
+				<File Id="37495027" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 6.wav</ShortName>
+					<CachePath>86/{866F082E-4ED5-A314-27F1-3A4CA59F139B}.wem</CachePath>
+				</File>
+				<File Id="47186934" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>utomp3.com - Thunder Sound Effect  No Copyright.wav</ShortName>
+					<CachePath>46/{46109A36-AC67-347F-BCC8-227B7C4887C7}.wem</CachePath>
+				</File>
+				<File Id="54980216" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 4.wav</ShortName>
+					<CachePath>A7/{A74521AC-2118-0242-4170-0E253EEE338F}.wem</CachePath>
+				</File>
+				<File Id="56607945" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav</ShortName>
+					<CachePath>66/{661A12BC-9257-59F8-CC02-1B0DA8F799B3}.wem</CachePath>
+				</File>
+				<File Id="66226636" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 22.wav</ShortName>
+					<CachePath>7F/{7FC69C26-BB0D-4223-0436-F6A09FBAA523}.wem</CachePath>
+				</File>
+				<File Id="71192034" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>ESM_Ambient_Game_Puzzle_Portal_Close_1_Teleportation_Magic_Wizard_Technology.wav</ShortName>
+					<CachePath>47/{47F0556E-5642-90A2-B3F6-B0089AB9C4B8}.wem</CachePath>
+				</File>
+				<File Id="118535926" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 5.wav</ShortName>
+					<CachePath>CF/{CFEA0F9A-6C1B-DC00-063F-06F3DE618525}.wem</CachePath>
+				</File>
+				<File Id="133734550" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 76.wav</ShortName>
+					<CachePath>B7/{B7EC0457-2D4F-0AAB-2FD1-D4C191158B95}.wem</CachePath>
+				</File>
+				<File Id="143634463" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 26.wav</ShortName>
+					<CachePath>11/{11B07EE0-9635-F073-A5FC-CEFB31FB637B}.wem</CachePath>
+				</File>
+				<File Id="154135215" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 71.wav</ShortName>
+					<CachePath>FF/{FFF2BA46-20BE-4FA2-A801-D453B8B1788C}.wem</CachePath>
+				</File>
+				<File Id="154688603" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 41.wav</ShortName>
+					<CachePath>CE/{CE579855-DE0C-E6F3-D65F-D45417E68098}.wem</CachePath>
+				</File>
+				<File Id="192954643" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 16.wav</ShortName>
+					<CachePath>EA/{EA7683D7-6419-2A6E-1F06-7F551B526B17}.wem</CachePath>
+				</File>
+				<File Id="205604419" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 19.wav</ShortName>
+					<CachePath>BB/{BBD15B54-10FF-1F7C-F67A-81D3B066D5EA}.wem</CachePath>
+				</File>
+				<File Id="212494067" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 28.wav</ShortName>
+					<CachePath>CE/{CE1233F4-4304-2E81-4A9B-B1B66A92E82A}.wem</CachePath>
+				</File>
+				<File Id="214543322" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 38.wav</ShortName>
+					<CachePath>0E/{0E037D1A-414E-787D-711D-447D8165C213}.wem</CachePath>
+				</File>
+				<File Id="233823941" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 42.wav</ShortName>
+					<CachePath>4F/{4FBC5F77-1BC7-8AFB-9C23-07E0CCB25002}.wem</CachePath>
+				</File>
+				<File Id="239473399" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 68.wav</ShortName>
+					<CachePath>B1/{B1895D44-4E74-EC52-D85B-962B0F774C06}.wem</CachePath>
+				</File>
+				<File Id="258954097" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>distance_1_wagner_loop_a.wav</ShortName>
+					<CachePath>5E/{5E0779A2-0077-2F66-7393-E520168A9339}.wem</CachePath>
+				</File>
+				<File Id="268506748" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 74.wav</ShortName>
+					<CachePath>99/{9986C5FC-1CBF-39F1-73E7-C040AC92F243}.wem</CachePath>
+				</File>
+				<File Id="268524849" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 27.wav</ShortName>
+					<CachePath>73/{7349AB97-D73F-21EC-F103-E053A34A8B2C}.wem</CachePath>
+				</File>
+				<File Id="273685971" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 23.wav</ShortName>
+					<CachePath>62/{62749C00-857D-D2DD-A72A-5B534042AABF}.wem</CachePath>
+				</File>
+				<File Id="277043735" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 47.wav</ShortName>
+					<CachePath>7C/{7CF7BFFA-7240-4F43-F179-512737AACFA1}.wem</CachePath>
+				</File>
+				<File Id="280749937" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav</ShortName>
+					<CachePath>CB/{CBA24088-9562-30F2-68AC-8BB214FB0AB0}.wem</CachePath>
+				</File>
+				<File Id="291647875" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>distance_2_wagner_prefix.wav</ShortName>
+					<CachePath>3B/{3B138A9D-859F-E593-BFA0-699F14C6E64F}.wem</CachePath>
+				</File>
+				<File Id="309692959" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 64.wav</ShortName>
+					<CachePath>98/{98F56A16-5977-C4AE-95A4-B4DB42AF9F71}.wem</CachePath>
+				</File>
+				<File Id="309772700" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 57.wav</ShortName>
+					<CachePath>E3/{E3C0DE16-547D-0C77-94A3-CEA45EF12C3A}.wem</CachePath>
+				</File>
+				<File Id="323286368" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 10.wav</ShortName>
+					<CachePath>5D/{5DD6F592-1D83-578A-29F8-AC1DD441101C}.wem</CachePath>
+				</File>
+				<File Id="337128268" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 39.wav</ShortName>
+					<CachePath>C5/{C5A4158F-98B9-507C-CEE0-594556548211}.wem</CachePath>
+				</File>
+				<File Id="338526012" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 37.wav</ShortName>
+					<CachePath>EF/{EF40D693-E0A3-FC51-D893-70205CE2C909}.wem</CachePath>
+				</File>
+				<File Id="341991944" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 67.wav</ShortName>
+					<CachePath>37/{370A96C4-B70C-E387-A0A4-9E93FC814333}.wem</CachePath>
+				</File>
+				<File Id="361670423" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 46.wav</ShortName>
+					<CachePath>50/{50E892D3-45BA-5CD1-AD13-8649F01348FF}.wem</CachePath>
+				</File>
+				<File Id="386302538" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 58.wav</ShortName>
+					<CachePath>A1/{A1142C20-926C-BCB8-F552-7DC353DE887B}.wem</CachePath>
+				</File>
+				<File Id="386720360" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 69.wav</ShortName>
+					<CachePath>ED/{ED0D8295-A6AD-A93F-A3DD-66E684C1BDA0}.wem</CachePath>
+				</File>
+				<File Id="396928159" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 51.wav</ShortName>
+					<CachePath>A9/{A9D3653A-158A-7B0A-FD2C-4B8721019B92}.wem</CachePath>
+				</File>
+				<File Id="399385158" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 17.wav</ShortName>
+					<CachePath>85/{850999DB-C602-F9C4-1912-762CE61E6813}.wem</CachePath>
+				</File>
+				<File Id="400094833" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 50.wav</ShortName>
+					<CachePath>F1/{F1FDED9F-1862-041A-1160-379380B8EC86}.wem</CachePath>
+				</File>
+				<File Id="423785650" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 65.wav</ShortName>
+					<CachePath>5F/{5FF61DBC-9AFA-97F9-588D-01964E58CD60}.wem</CachePath>
+				</File>
+				<File Id="431402020" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>typewriter-typing-68696.wav</ShortName>
+					<CachePath>06/{0691D021-CB2C-BA5E-3B17-B37CEBD9253A}.wem</CachePath>
+				</File>
+				<File Id="446501376" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>typewriter-typing-68696.wav</ShortName>
+					<CachePath>97/{97F87C54-E3D9-28C3-F891-FDD0E15323BE}.wem</CachePath>
+				</File>
+				<File Id="457765721" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 75.wav</ShortName>
+					<CachePath>8D/{8D6CDE94-3FE8-3ECF-0F69-B7AFEE4F9DF0}.wem</CachePath>
+				</File>
+				<File Id="460974417" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 62.wav</ShortName>
+					<CachePath>94/{942E7593-35FC-4CB2-321B-D1A6B9C9D47C}.wem</CachePath>
+				</File>
+				<File Id="473833351" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 63.wav</ShortName>
+					<CachePath>9D/{9D300121-9CFA-FC85-F7B5-3892DFCCF83E}.wem</CachePath>
+				</File>
+				<File Id="484360974" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>utomp3.com - Thunder Sound Effect  No Copyright.wav</ShortName>
+					<CachePath>50/{5026037A-C47C-2993-79BA-DAA4C11B65E7}.wem</CachePath>
+				</File>
+				<File Id="485391971" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 1.wav</ShortName>
+					<CachePath>C1/{C17E38F3-7E4F-D385-352B-1D7E916F9DD5}.wem</CachePath>
+				</File>
+				<File Id="486547153" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 52.wav</ShortName>
+					<CachePath>60/{60CE88D6-82F4-5758-0416-207CC6FDF6A6}.wem</CachePath>
+				</File>
+				<File Id="488014913" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 61.wav</ShortName>
+					<CachePath>53/{5343B5A1-84FC-6609-BE7C-3C78AF7698E4}.wem</CachePath>
+				</File>
+				<File Id="505241735" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 2.wav</ShortName>
+					<CachePath>86/{8631BEED-56FA-D1A5-4B5E-1200CA66A2AB}.wem</CachePath>
+				</File>
+				<File Id="507296198" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 73.wav</ShortName>
+					<CachePath>8D/{8D86DAB0-57C1-B3C1-5ADA-14092F2DCC7A}.wem</CachePath>
+				</File>
+				<File Id="534330047" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 20.wav</ShortName>
+					<CachePath>8C/{8CDC447A-FC6C-22E0-8501-0750326F2A62}.wem</CachePath>
+				</File>
+				<File Id="540170466" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 56.wav</ShortName>
+					<CachePath>4C/{4CC0A24E-E42C-713E-A251-581B0A4CE5A8}.wem</CachePath>
+				</File>
+				<File Id="545970147" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 53.wav</ShortName>
+					<CachePath>6F/{6F6A42BE-5A19-33C8-6AC2-A7ECBD92746C}.wem</CachePath>
+				</File>
+				<File Id="552953546" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 35.wav</ShortName>
+					<CachePath>E3/{E30D331C-FA2A-4E2D-0744-1BA5EB15079D}.wem</CachePath>
+				</File>
+				<File Id="556597389" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>combat_bird.wav</ShortName>
+					<CachePath>1A/{1A967A78-D8C2-A2AC-BE80-F3634F82A303}.wem</CachePath>
+				</File>
+				<File Id="560684185" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>typewriter-typing-68696.wav</ShortName>
+					<CachePath>E3/{E3496664-B314-DDB4-3800-1F8E594C3CD9}.wem</CachePath>
+				</File>
+				<File Id="561249773" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 25.wav</ShortName>
+					<CachePath>B9/{B90677FA-64B0-FAB3-7FB2-9B5EAF73AC70}.wem</CachePath>
+				</File>
+				<File Id="578769306" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 54.wav</ShortName>
+					<CachePath>F7/{F7990DD8-70E7-6C79-2016-A54A2010DC7A}.wem</CachePath>
+				</File>
+				<File Id="593795747" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>STORM_Storm Rain Rumble Thunder Heavy Rain_PSE_GEN5_Hs5h8.wav</ShortName>
+					<CachePath>84/{84BFC6D2-B577-9F18-6260-27AEC33C2441}.wem</CachePath>
+				</File>
+				<File Id="605366633" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 8.wav</ShortName>
+					<CachePath>64/{64CDD7BC-6132-EB7F-A6BD-C0F342980086}.wem</CachePath>
+				</File>
+				<File Id="630020797" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 7.wav</ShortName>
+					<CachePath>4D/{4D4727B3-8046-6A9F-0AB4-7C82EAFA91C1}.wem</CachePath>
+				</File>
+				<File Id="639004212" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 43.wav</ShortName>
+					<CachePath>B8/{B8C7C49F-9E6A-FB04-0490-980FE705ADCE}.wem</CachePath>
+				</File>
+				<File Id="648446359" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 13.wav</ShortName>
+					<CachePath>61/{619EDE84-376E-0335-A8B5-57E9FFC4E619}.wem</CachePath>
+				</File>
+				<File Id="674002588" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>typewriter-typing-68696.wav</ShortName>
+					<CachePath>B9/{B94E1A46-F0AD-706A-1C72-BEEF47EF7599}.wem</CachePath>
+				</File>
+				<File Id="674607276" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>distance_3_wagner_prefix.wav</ShortName>
+					<CachePath>6C/{6C67B99C-8D60-DBBC-AF9B-36FD94FB1AEB}.wem</CachePath>
+				</File>
+				<File Id="682216236" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>distance_2_wagner_loop_c.wav</ShortName>
+					<CachePath>D3/{D351CD78-B7D1-D942-9D1D-45C09A6A5BD0}.wem</CachePath>
+				</File>
+				<File Id="692124070" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 44.wav</ShortName>
+					<CachePath>93/{93F316B7-C3D7-3278-E437-A1E06FFE9ABF}.wem</CachePath>
+				</File>
+				<File Id="696808037" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>GunshotMachineGun_BW.56657.wav</ShortName>
+					<CachePath>56/{567CAD40-25CF-1F37-1222-4FD0DF3682A6}.wem</CachePath>
+				</File>
+				<File Id="700937064" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>combat_wagner_loop.wav</ShortName>
+					<CachePath>C6/{C6A43391-3AAB-8A7B-C85C-796972C3CEFE}.wem</CachePath>
+				</File>
+				<File Id="702385980" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 3.wav</ShortName>
+					<CachePath>9C/{9C47B7FA-EA39-1E2E-FC83-F99F676512C6}.wem</CachePath>
+				</File>
+				<File Id="702614960" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>bird_phrase_3.wav</ShortName>
+					<CachePath>8A/{8A67D490-D78E-E918-0B6F-B8D1E061C332}.wem</CachePath>
+				</File>
+				<File Id="732562117" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 21.wav</ShortName>
+					<CachePath>53/{533B23DF-20CB-0703-C2F9-0CE320459CED}.wem</CachePath>
+				</File>
+				<File Id="741443757" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 34.wav</ShortName>
+					<CachePath>07/{07725EBD-6451-0127-1D36-4049C3390CBC}.wem</CachePath>
+				</File>
+				<File Id="743896593" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 31.wav</ShortName>
+					<CachePath>1F/{1FB688A3-EF27-0328-11C9-97FEDEF7C5AD}.wem</CachePath>
+				</File>
+				<File Id="746253068" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>bird_phrase_2.wav</ShortName>
+					<CachePath>9A/{9A1AC225-17DE-6188-21CB-794204DD4559}.wem</CachePath>
+				</File>
+				<File Id="750306237" Language="English(US)" Streaming="false" Location="Memory">
+					<ShortName>_ Vocal-1.wav</ShortName>
+					<CachePath>E2/{E2E15630-028A-FD27-2AEB-70BE53DE200D}.wem</CachePath>
+				</File>
+				<File Id="755903951" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 33.wav</ShortName>
+					<CachePath>11/{114ACEEA-9E7D-BF7D-E14A-AF423388D0B8}.wem</CachePath>
+				</File>
+				<File Id="765638860" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 14.wav</ShortName>
+					<CachePath>F8/{F8AEAC42-E2F5-C5C5-C27B-AD526A60DB1D}.wem</CachePath>
+				</File>
+				<File Id="781371576" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 48.wav</ShortName>
+					<CachePath>8D/{8D6E84D5-737D-5787-9055-C26261DC9CCC}.wem</CachePath>
+				</File>
+				<File Id="796255668" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 32.wav</ShortName>
+					<CachePath>C1/{C1FE8CFD-1FF3-2FBC-E453-F9FD60981ED5}.wem</CachePath>
+				</File>
+				<File Id="799503860" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 40.wav</ShortName>
+					<CachePath>D6/{D6E62F63-7678-C26F-2123-1CE13862652B}.wem</CachePath>
+				</File>
+				<File Id="803838190" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 70.wav</ShortName>
+					<CachePath>F8/{F815DF95-A02F-87BF-2879-B2E07CA2FB52}.wem</CachePath>
+				</File>
+				<File Id="822966481" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>utomp3.com - Thunder Sound Effect  No Copyright.wav</ShortName>
+					<CachePath>35/{35A8A0C8-5478-271C-4E55-8C3BB14E480B}.wem</CachePath>
+				</File>
+				<File Id="833347506" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>typewriter-typing-68696.wav</ShortName>
+					<CachePath>D4/{D4BBAAEA-E75B-12E6-D41E-44A554727981}.wem</CachePath>
+				</File>
+				<File Id="849894880" Language="English(US)" Streaming="false" Location="Memory">
+					<ShortName>_ Vocal-1-1.wav</ShortName>
+					<CachePath>AE/{AE54E99B-3DA9-EFE5-A98B-B214FAE3AEAD}.wem</CachePath>
+				</File>
+				<File Id="849913621" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 9.wav</ShortName>
+					<CachePath>88/{889C9758-8DEF-8ADA-CF55-50D352E2CA33}.wem</CachePath>
+				</File>
+				<File Id="854910676" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav</ShortName>
+					<CachePath>16/{16554267-556A-BF29-3806-EF93E585DEBD}.wem</CachePath>
+				</File>
+				<File Id="870786481" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 36.wav</ShortName>
+					<CachePath>99/{993C96C5-1F95-3207-770D-0B90262E8ECF}.wem</CachePath>
+				</File>
+				<File Id="878106521" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 29.wav</ShortName>
+					<CachePath>F5/{F52DE673-A362-A946-A635-59877950FDDA}.wem</CachePath>
+				</File>
+				<File Id="878282797" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 30.wav</ShortName>
+					<CachePath>36/{367DDD58-18B1-E78F-3F32-F67E4B29BDCA}.wem</CachePath>
+				</File>
+				<File Id="882959976" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>distance_3_wagner_loop.wav</ShortName>
+					<CachePath>B8/{B8F3CB45-D076-717E-33F0-452644EAFBE0}.wem</CachePath>
+				</File>
+				<File Id="886456289" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 72.wav</ShortName>
+					<CachePath>74/{74A9E531-B934-84A5-668D-9CCCD53032DE}.wem</CachePath>
+				</File>
+				<File Id="908266650" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>distance_2_wagner_loop_b.wav</ShortName>
+					<CachePath>55/{55CA97CE-3CA1-A179-9876-246757BD8DEC}.wem</CachePath>
+				</File>
+				<File Id="909556530" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>combat_wagner_loop_first_time.wav</ShortName>
+					<CachePath>2B/{2B7014A2-C873-8EF9-F0C6-1A23562862AD}.wem</CachePath>
+				</File>
+				<File Id="914687342" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 11.wav</ShortName>
+					<CachePath>EA/{EAFD1F33-4E00-1464-7075-12C442E9869F}.wem</CachePath>
+				</File>
+				<File Id="925917747" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 66.wav</ShortName>
+					<CachePath>CE/{CE41BB7A-9FD2-718A-8EEC-A8DF7EF3CFBB}.wem</CachePath>
+				</File>
+				<File Id="933504730" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 12.wav</ShortName>
+					<CachePath>2C/{2CAAC588-CA94-4DCC-3A2D-B398DAD18D68}.wem</CachePath>
+				</File>
+				<File Id="940034233" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav</ShortName>
+					<CachePath>CC/{CCD48D4E-625F-9B77-DDE6-9EDA0D00668A}.wem</CachePath>
+				</File>
+				<File Id="955975184" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 24.wav</ShortName>
+					<CachePath>B3/{B3A19580-C714-7C36-6573-31B113117BB8}.wem</CachePath>
+				</File>
+				<File Id="971150650" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>distance_1_wagner_prefix.wav</ShortName>
+					<CachePath>F2/{F2BFB940-70F3-CAD2-404F-DA80BEEBDC52}.wem</CachePath>
+				</File>
+				<File Id="978655686" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 18.wav</ShortName>
+					<CachePath>79/{79621C2B-699E-0CA4-C18D-DE0B4BC76208}.wem</CachePath>
+				</File>
+				<File Id="982516367" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>typewriter-typing-68696.wav</ShortName>
+					<CachePath>A7/{A71F9FB9-A485-3EC4-B96C-06C03E5FAB15}.wem</CachePath>
+				</File>
+				<File Id="1001123364" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 60.wav</ShortName>
+					<CachePath>E4/{E4899CD0-D1E3-D9ED-FC36-D012E081ACB4}.wem</CachePath>
+				</File>
+				<File Id="1027935976" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 55.wav</ShortName>
+					<CachePath>03/{03A535A4-F5E6-F6B9-5FE6-1FC0A069CB03}.wem</CachePath>
+				</File>
+				<File Id="1030520938" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 45.wav</ShortName>
+					<CachePath>4D/{4D4E7A9D-CB37-36CA-B1CF-467F7C6564DA}.wem</CachePath>
+				</File>
+				<File Id="1035179750" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>_ 15.wav</ShortName>
+					<CachePath>7A/{7A79176F-FC4C-AD72-9054-1E1F3F11F30B}.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="210625850" Name="Amb_Fade_In" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="4166735157" Name="Amb_Fade_Out" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="1922962549" Name="Bird_shoots_phrase_1" Color="19" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="3991942870" Id="508837813" Name="Music_2"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="1922962550" Name="Bird_shoots_phrase_2" Color="19" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="3991942870" Id="508837812" Name="Music_3"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="2764240573" Name="Combat" Color="23" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="22346837"/>
+						<MediaRef Id="35191884"/>
+						<MediaRef Id="37495027"/>
+						<MediaRef Id="54980216"/>
+						<MediaRef Id="66226636"/>
+						<MediaRef Id="118535926"/>
+						<MediaRef Id="133734550"/>
+						<MediaRef Id="143634463"/>
+						<MediaRef Id="154135215"/>
+						<MediaRef Id="154688603"/>
+						<MediaRef Id="192954643"/>
+						<MediaRef Id="205604419"/>
+						<MediaRef Id="212494067"/>
+						<MediaRef Id="214543322"/>
+						<MediaRef Id="233823941"/>
+						<MediaRef Id="239473399"/>
+						<MediaRef Id="268506748"/>
+						<MediaRef Id="268524849"/>
+						<MediaRef Id="273685971"/>
+						<MediaRef Id="277043735"/>
+						<MediaRef Id="309692959"/>
+						<MediaRef Id="309772700"/>
+						<MediaRef Id="323286368"/>
+						<MediaRef Id="337128268"/>
+						<MediaRef Id="338526012"/>
+						<MediaRef Id="341991944"/>
+						<MediaRef Id="361670423"/>
+						<MediaRef Id="386302538"/>
+						<MediaRef Id="386720360"/>
+						<MediaRef Id="396928159"/>
+						<MediaRef Id="399385158"/>
+						<MediaRef Id="400094833"/>
+						<MediaRef Id="423785650"/>
+						<MediaRef Id="457765721"/>
+						<MediaRef Id="460974417"/>
+						<MediaRef Id="473833351"/>
+						<MediaRef Id="485391971"/>
+						<MediaRef Id="486547153"/>
+						<MediaRef Id="488014913"/>
+						<MediaRef Id="505241735"/>
+						<MediaRef Id="507296198"/>
+						<MediaRef Id="534330047"/>
+						<MediaRef Id="540170466"/>
+						<MediaRef Id="545970147"/>
+						<MediaRef Id="552953546"/>
+						<MediaRef Id="556597389"/>
+						<MediaRef Id="561249773"/>
+						<MediaRef Id="578769306"/>
+						<MediaRef Id="605366633"/>
+						<MediaRef Id="630020797"/>
+						<MediaRef Id="639004212"/>
+						<MediaRef Id="648446359"/>
+						<MediaRef Id="692124070"/>
+						<MediaRef Id="700937064"/>
+						<MediaRef Id="702385980"/>
+						<MediaRef Id="732562117"/>
+						<MediaRef Id="741443757"/>
+						<MediaRef Id="743896593"/>
+						<MediaRef Id="755903951"/>
+						<MediaRef Id="765638860"/>
+						<MediaRef Id="781371576"/>
+						<MediaRef Id="796255668"/>
+						<MediaRef Id="799503860"/>
+						<MediaRef Id="803838190"/>
+						<MediaRef Id="849913621"/>
+						<MediaRef Id="870786481"/>
+						<MediaRef Id="878106521"/>
+						<MediaRef Id="878282797"/>
+						<MediaRef Id="886456289"/>
+						<MediaRef Id="909556530"/>
+						<MediaRef Id="914687342"/>
+						<MediaRef Id="925917747"/>
+						<MediaRef Id="933504730"/>
+						<MediaRef Id="955975184"/>
+						<MediaRef Id="978655686"/>
+						<MediaRef Id="1001123364"/>
+						<MediaRef Id="1027935976"/>
+						<MediaRef Id="1030520938"/>
+						<MediaRef Id="1035179750"/>
+					</MediaRefs>
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="1382476432" Id="2764240573" Name="Combat"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="36774260" Name="Play_Blood_Splatter" DurationType="OneShot" DurationMin="1.8373554" DurationMax="3.3983235">
+					<MediaRefs>
+						<MediaRef Id="56607945"/>
+						<MediaRef Id="280749937"/>
+						<MediaRef Id="854910676"/>
+						<MediaRef Id="940034233"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="841434715" Name="Play_Message_Teleport" DurationType="OneShot" DurationMin="1.4243942" DurationMax="1.4243942">
+					<MediaRefs>
+						<MediaRef Id="71192034"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2838936948" Name="Play_Rain" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="593795747"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1961972857" Name="Play_Sax_Shot" DurationType="OneShot" DurationMin="2.288" DurationMax="2.288">
+					<MediaRefs>
+						<MediaRef Id="696808037"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3870462868" Name="Play_Thunder" DurationType="OneShot" DurationMin="8.119654" DurationMax="11.099458">
+					<MediaRefs>
+						<MediaRef Id="47186934"/>
+						<MediaRef Id="484360974"/>
+						<MediaRef Id="822966481"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="900263987" Name="Play_Typewriter_Sound" DurationType="OneShot" DurationMin="0.04547896" DurationMax="0.19665729">
+					<MediaRefs>
+						<MediaRef Id="431402020"/>
+						<MediaRef Id="446501376"/>
+						<MediaRef Id="560684185"/>
+						<MediaRef Id="674002588"/>
+						<MediaRef Id="833347506"/>
+						<MediaRef Id="982516367"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2417245399" Name="shout_phrase_2" MaxAttenuation="100" DurationType="OneShot" DurationMin="5.11195" DurationMax="5.11195">
+					<MediaRefs>
+						<MediaRef Id="750306237"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2417245398" Name="shout_phrase_3" MaxAttenuation="100" DurationType="OneShot" DurationMin="5.11195" DurationMax="5.11195">
+					<MediaRefs>
+						<MediaRef Id="849894880"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1114964412" Name="Start_Game" Color="4" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="593795747"/>
+					</MediaRefs>
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="1382476432" Id="579523862"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="3991942870" Id="508837812"/>
+									<MediaRefs>
+										<MediaRef Id="674607276"/>
+										<MediaRef Id="702614960"/>
+										<MediaRef Id="882959976"/>
+									</MediaRefs>
+								</SwitchContainer>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="3991942870" Id="508837813"/>
+									<MediaRefs>
+										<MediaRef Id="291647875"/>
+										<MediaRef Id="682216236"/>
+										<MediaRef Id="746253068"/>
+										<MediaRef Id="908266650"/>
+									</MediaRefs>
+								</SwitchContainer>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="3991942870" Id="508837814"/>
+									<MediaRefs>
+										<MediaRef Id="258954097"/>
+										<MediaRef Id="971150650"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="1382476432" Id="2764240573"/>
+							<MediaRefs>
+								<MediaRef Id="22346837"/>
+								<MediaRef Id="35191884"/>
+								<MediaRef Id="37495027"/>
+								<MediaRef Id="54980216"/>
+								<MediaRef Id="66226636"/>
+								<MediaRef Id="118535926"/>
+								<MediaRef Id="133734550"/>
+								<MediaRef Id="143634463"/>
+								<MediaRef Id="154135215"/>
+								<MediaRef Id="154688603"/>
+								<MediaRef Id="192954643"/>
+								<MediaRef Id="205604419"/>
+								<MediaRef Id="212494067"/>
+								<MediaRef Id="214543322"/>
+								<MediaRef Id="233823941"/>
+								<MediaRef Id="239473399"/>
+								<MediaRef Id="268506748"/>
+								<MediaRef Id="268524849"/>
+								<MediaRef Id="273685971"/>
+								<MediaRef Id="277043735"/>
+								<MediaRef Id="309692959"/>
+								<MediaRef Id="309772700"/>
+								<MediaRef Id="323286368"/>
+								<MediaRef Id="337128268"/>
+								<MediaRef Id="338526012"/>
+								<MediaRef Id="341991944"/>
+								<MediaRef Id="361670423"/>
+								<MediaRef Id="386302538"/>
+								<MediaRef Id="386720360"/>
+								<MediaRef Id="396928159"/>
+								<MediaRef Id="399385158"/>
+								<MediaRef Id="400094833"/>
+								<MediaRef Id="423785650"/>
+								<MediaRef Id="457765721"/>
+								<MediaRef Id="460974417"/>
+								<MediaRef Id="473833351"/>
+								<MediaRef Id="485391971"/>
+								<MediaRef Id="486547153"/>
+								<MediaRef Id="488014913"/>
+								<MediaRef Id="505241735"/>
+								<MediaRef Id="507296198"/>
+								<MediaRef Id="534330047"/>
+								<MediaRef Id="540170466"/>
+								<MediaRef Id="545970147"/>
+								<MediaRef Id="552953546"/>
+								<MediaRef Id="556597389"/>
+								<MediaRef Id="561249773"/>
+								<MediaRef Id="578769306"/>
+								<MediaRef Id="605366633"/>
+								<MediaRef Id="630020797"/>
+								<MediaRef Id="639004212"/>
+								<MediaRef Id="648446359"/>
+								<MediaRef Id="692124070"/>
+								<MediaRef Id="700937064"/>
+								<MediaRef Id="702385980"/>
+								<MediaRef Id="732562117"/>
+								<MediaRef Id="741443757"/>
+								<MediaRef Id="743896593"/>
+								<MediaRef Id="755903951"/>
+								<MediaRef Id="765638860"/>
+								<MediaRef Id="781371576"/>
+								<MediaRef Id="796255668"/>
+								<MediaRef Id="799503860"/>
+								<MediaRef Id="803838190"/>
+								<MediaRef Id="849913621"/>
+								<MediaRef Id="870786481"/>
+								<MediaRef Id="878106521"/>
+								<MediaRef Id="878282797"/>
+								<MediaRef Id="886456289"/>
+								<MediaRef Id="909556530"/>
+								<MediaRef Id="914687342"/>
+								<MediaRef Id="925917747"/>
+								<MediaRef Id="933504730"/>
+								<MediaRef Id="955975184"/>
+								<MediaRef Id="978655686"/>
+								<MediaRef Id="1001123364"/>
+								<MediaRef Id="1027935976"/>
+								<MediaRef Id="1030520938"/>
+								<MediaRef Id="1035179750"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="3991942870" Id="508837814" Name="Music_1"/>
+						<ActionSetStateEntry GroupId="1382476432" Id="579523862" Name="Explore"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="452547817" Name="Stop_All" Color="10" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="2612030947" Name="Stop_Everything" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="3044455584" Name="Stop_Exploring" Color="10" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+			</Events>
+			<StateGroups>
+				<StateGroup Id="1382476432" Name="state">
+					<States>
+						<State Id="579523862" Name="Explore"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="2764240573" Name="Combat"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="3991942870" Name="music">
+					<States>
+						<State Id="508837812" Name="Music_3"/>
+						<State Id="508837813" Name="Music_2"/>
+						<State Id="508837814" Name="Music_1"/>
+						<State Id="748895195" Name="None"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+			<Triggers>
+				<Trigger Id="905047157" Name="phrase_strings_1"/>
+			</Triggers>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{75C61F45-FBA6-13D7-5EC9-7AE69AFF0011}</FileHash>
+</SoundBanksInfo>

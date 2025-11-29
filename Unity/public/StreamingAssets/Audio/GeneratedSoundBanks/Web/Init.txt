@@ -1,0 +1,196 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	1382476432	state			\Default Work Unit\state	
+	3991942870	music			\Default Work Unit\music	
+
+State	ID	Name	State Group			Notes
+	579523862	Explore	state			
+	748895195	None	state			
+	2764240573	Combat	state			
+	508837812	Music_3	music			
+	508837813	Music_2	music			
+	508837814	Music_1	music			
+	748895195	None	music			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	9610783	Bus_46_Volume			\Default Work Unit\Bus_46_Volume	
+	136941583	Bus_55_Volume			\Default Work Unit\Bus_55_Volume	
+	155373920	Bus_14_Volume			\Default Work Unit\Bus_14_Volume	
+	293935900	Bus_76_Volume			\Default Work Unit\Bus_76_Volume	
+	438286648	Bus_50_Volume			\Default Work Unit\Bus_50_Volume	
+	504532776	Brick			\Factory Acoustic Textures\Textures\Brick	
+	512751147	Bus_59_Volume			\Default Work Unit\Bus_59_Volume	
+	513139656	Mountain			\Factory Acoustic Textures\Textures\Mountain	
+	520197484	Bus_3_Volume			\Default Work Unit\Bus_3_Volume	
+	666069120	rainVolumeRTPC			\New Work Unit\rainVolumeRTPC	
+	671062077	Bus_26_Volume			\Default Work Unit\Bus_26_Volume	
+	762292204	Bus_61_Volume			\Default Work Unit\Bus_61_Volume	
+	794936523	Bus_6_Volume			\Default Work Unit\Bus_6_Volume	
+	841620460	Concrete			\Factory Acoustic Textures\Textures\Concrete	
+	1030479804	Bus_25_Volume			\Default Work Unit\Bus_25_Volume	
+	1031244523	Bus_15_Volume			\Default Work Unit\Bus_15_Volume	
+	1037031243	Bus_64_Volume			\Default Work Unit\Bus_64_Volume	
+	1040874849	Bus_4_Volume			\Default Work Unit\Bus_4_Volume	
+	1074275212	Bus_10_Volume			\Default Work Unit\Bus_10_Volume	
+	1135744517	Bus_31_Volume			\Default Work Unit\Bus_31_Volume	
+	1163917846	Bus_5_Volume			\Default Work Unit\Bus_5_Volume	
+	1282969569	Bus_66_Volume			\Default Work Unit\Bus_66_Volume	
+	1350737657	Bus_53_Volume			\Default Work Unit\Bus_53_Volume	
+	1406012566	Bus_67_Volume			\Default Work Unit\Bus_67_Volume	
+	1407829320	Bus_43_Volume			\Default Work Unit\Bus_43_Volume	
+	1421399222	Bus_16_Volume			\Default Work Unit\Bus_16_Volume	
+	1423283061	Bus_44_Volume			\Default Work Unit\Bus_44_Volume	
+	1455320175	Bus_33_Volume			\Default Work Unit\Bus_33_Volume	
+	1497036404	Bus_47_Volume			\Default Work Unit\Bus_47_Volume	
+	1642734948	Bus_54_Volume			\Default Work Unit\Bus_54_Volume	
+	1755085759	Wood_Deep			\Factory Acoustic Textures\Textures\Wood_Deep	
+	1789696913	Bus_48_Volume			\Default Work Unit\Bus_48_Volume	
+	1822463517	Bus_75_Volume			\Default Work Unit\Bus_75_Volume	
+	1873957695	Anechoic			\Factory Acoustic Textures\Textures\Anechoic	
+	1876801348	Bus_32_Volume			\Default Work Unit\Bus_32_Volume	
+	1906382041	Bus_35_Volume			\Default Work Unit\Bus_35_Volume	
+	1970351858	Fabric			\Factory Acoustic Textures\Textures\Fabric	
+	1973184250	Bus_56_Volume			\Default Work Unit\Bus_56_Volume	
+	2017082826	Bus_45_Volume			\Default Work Unit\Bus_45_Volume	
+	2058049674	Wood			\Factory Acoustic Textures\Textures\Wood	
+	2070191035	Bus_73_Volume			\Default Work Unit\Bus_73_Volume	
+	2073601874	Bus_74_Volume			\Default Work Unit\Bus_74_Volume	
+	2103536175	Bus_68_Volume			\Default Work Unit\Bus_68_Volume	
+	2103922736	Bus_72_Volume			\Default Work Unit\Bus_72_Volume	
+	2136437879	Bus_11_Volume			\Default Work Unit\Bus_11_Volume	
+	2166071302	Bus_49_Volume			\Default Work Unit\Bus_49_Volume	
+	2217524258	Bus_38_Volume			\Default Work Unit\Bus_38_Volume	
+	2219102126	Bus_52_Volume			\Default Work Unit\Bus_52_Volume	
+	2265964837	Bus_57_Volume			\Default Work Unit\Bus_57_Volume	
+	2275409133	Bus_62_Volume			\Default Work Unit\Bus_62_Volume	
+	2382174299	Bus_20_Volume			\Default Work Unit\Bus_20_Volume	
+	2393009960	Bus_29_Volume			\Default Work Unit\Bus_29_Volume	
+	2412606308	Carpet			\Factory Acoustic Textures\Textures\Carpet	
+	2431891982	Bus_34_Volume			\Default Work Unit\Bus_34_Volume	
+	2435881670	Bus_70_Volume			\Default Work Unit\Bus_70_Volume	
+	2437524516	Bus_18_Volume			\Default Work Unit\Bus_18_Volume	
+	2525644625	Bus_71_Volume			\Default Work Unit\Bus_71_Volume	
+	2637588553	Tile			\Factory Acoustic Textures\Textures\Tile	
+	2711274082	Bus_1_Volume			\Default Work Unit\Bus_1_Volume	
+	2846595332	Bus_69_Volume			\Default Work Unit\Bus_69_Volume	
+	2928161104	Curtains			\Factory Acoustic Textures\Textures\Curtains	
+	2953368802	Bus_63_Volume			\Default Work Unit\Bus_63_Volume	
+	2976526618	Bus_9_Volume			\Default Work Unit\Bus_9_Volume	
+	3037303678	Bus_41_Volume			\Default Work Unit\Bus_41_Volume	
+	3111423602	Bus_27_Volume			\Default Work Unit\Bus_27_Volume	
+	3195498748	Cork_Tiles			\Factory Acoustic Textures\Textures\Cork_Tiles	
+	3215097993	Bus_40_Volume			\Default Work Unit\Bus_40_Volume	
+	3231197088	Bus_58_Volume			\Default Work Unit\Bus_58_Volume	
+	3269307461	Bus_8_Volume			\Default Work Unit\Bus_8_Volume	
+	3331626983	Bus_24_Volume			\Default Work Unit\Bus_24_Volume	
+	3467297299	Bus_28_Volume			\Default Work Unit\Bus_28_Volume	
+	3469125350	Bus_23_Volume			\Default Work Unit\Bus_23_Volume	
+	3471805760	Bus_7_Volume			\Default Work Unit\Bus_7_Volume	
+	3558785137	Bus_22_Volume			\Default Work Unit\Bus_22_Volume	
+	3607675472	Bus_21_Volume			\Default Work Unit\Bus_21_Volume	
+	3644610328	Bus_36_Volume			\Default Work Unit\Bus_36_Volume	
+	3667597527	Bus_2_Volume			\Default Work Unit\Bus_2_Volume	
+	3670307564	Drywall			\Factory Acoustic Textures\Textures\Drywall	
+	3713900480	Bus_65_Volume			\Default Work Unit\Bus_65_Volume	
+	3904091855	Bus_19_Volume			\Default Work Unit\Bus_19_Volume	
+	3909692247	Bus_60_Volume			\Default Work Unit\Bus_60_Volume	
+	3945035522	Bus_12_Volume			\Default Work Unit\Bus_12_Volume	
+	3956077027	Bus_51_Volume			\Default Work Unit\Bus_51_Volume	
+	3970482739	Bus_42_Volume			\Default Work Unit\Bus_42_Volume	
+	3971143130	Bus_30_Volume			\Default Work Unit\Bus_30_Volume	
+	4075964557	Bus_13_Volume			\Default Work Unit\Bus_13_Volume	
+	4168643977	Acoustic_Banner			\Factory Acoustic Textures\Textures\Acoustic_Banner	
+	4168866883	Bus_37_Volume			\Default Work Unit\Bus_37_Volume	
+	4236295469	Bus_39_Volume			\Default Work Unit\Bus_39_Volume	
+	4262522749	Wood_Bright			\Factory Acoustic Textures\Textures\Wood_Bright	
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	35023722	Track_6_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_6_Bus	
+	56284143	Track_27_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_27_Bus	
+	126663026	Track_48_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_48_Bus	
+	160469236	Track_59_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_59_Bus	
+	211467169	Track_9_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_9_Bus	
+	225544032	Track_55_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_55_Bus	
+	296584140	Track_33_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_33_Bus	
+	329716760	Typewriter			\Default Work Unit\Master Audio Bus\SFX\Typewriter	
+	332221932	Track_15_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_15_Bus	
+	393239870	SFX			\Default Work Unit\Master Audio Bus\SFX	
+	424074294	Track_44_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_44_Bus	
+	429217063	Track_63_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_63_Bus	
+	600747412	Track_28_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_28_Bus	
+	624852100	Message_Teleport			\Default Work Unit\Master Audio Bus\SFX\Message_Teleport	
+	837725597	Track_43_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_43_Bus	
+	839652809	Track_50_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_50_Bus	
+	864352726	Track_17_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_17_Bus	
+	943851947	Track_30_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_30_Bus	
+	946414381	Track_25_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_25_Bus	
+	1036942005	Track_72_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_72_Bus	
+	1117531639	Amb			\Default Work Unit\Master Audio Bus\Amb	
+	1206431643	Track_52_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_52_Bus	
+	1279931241	Track_21_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_21_Bus	
+	1328882161	Track_76_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_76_Bus	
+	1330892821	Track_18_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_18_Bus	
+	1332820033	Track_29_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_29_Bus	
+	1414649716	Track_8_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_8_Bus	
+	1479724512	Track_4_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_4_Bus	
+	1503379258	Track_40_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_40_Bus	
+	1529309506	Track_62_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_62_Bus	
+	1535258480	Track_42_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_42_Bus	
+	1661613847	Track_70_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_70_Bus	
+	1713138399	Track_34_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_34_Bus	
+	1746901831	Blood_Splatter			\Default Work Unit\Master Audio Bus\SFX\Blood_Splatter	
+	1811710862	Track_39_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_39_Bus	
+	1821352606	Track_66_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_66_Bus	
+	1868775116	Track_46_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_46_Bus	
+	1902080986	Track_13_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_13_Bus	
+	1935887196	Track_20_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_20_Bus	
+	1939847127	Track_49_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_49_Bus	
+	1975536656	Track_11_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_11_Bus	
+	2017294799	Track_56_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_56_Bus	
+	2093833289	Track_1_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_1_Bus	
+	2198795629	Track_69_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_69_Bus	
+	2319162836	Track_64_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_64_Bus	
+	2367985859	Track_38_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_38_Bus	
+	2441390861	Track_54_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_54_Bus	
+	2460612123	Track_3_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_3_Bus	
+	2462539750	Track_53_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_53_Bus	
+	2481196953	Track_32_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_32_Bus	
+	2516042923	Track_45_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_45_Bus	
+	2551562082	Bird Phrases			\Default Work Unit\Master Audio Bus\Bird Phrases	
+	2558411449	Track_14_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_14_Bus	
+	2861241222	Track_22_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_22_Bus	
+	2914744651	Track_16_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_16_Bus	
+	2932433624	Track_60_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_60_Bus	
+	3009658497	Track_65_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_65_Bus	
+	3025534592	Track_24_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_24_Bus	
+	3075810538	Track_57_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_57_Bus	
+	3146850614	Track_31_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_31_Bus	
+	3213258941	Track_10_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_10_Bus	
+	3252253985	Track_58_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_58_Bus	
+	3271475279	Track_7_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_7_Bus	
+	3285329375	Track_41_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_41_Bus	
+	3376437587	Track_67_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_67_Bus	
+	3488652750	Track_75_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_75_Bus	
+	3516088714	Track_26_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_26_Bus	
+	3560501917	Track_36_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_36_Bus	
+	3642603400	Track_73_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_73_Bus	
+	3674951877	Track_61_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_61_Bus	
+	3695571341	Track_5_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_5_Bus	
+	3716720230	Track_2_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_2_Bus	
+	3725607807	Track_12_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_12_Bus	
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+	3896897852	Track_51_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_51_Bus	
+	3930136735	Dialogue			\Default Work Unit\Master Audio Bus\Dialogue	
+	3936554472	Track_19_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_19_Bus	
+	3991942870	Music			\Default Work Unit\Master Audio Bus\Music	
+	4006319291	Track_23_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_23_Bus	
+	4053387929	Track_47_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_47_Bus	
+	4086504195	Track_74_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_74_Bus	
+	4143500210	Track_71_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_71_Bus	
+	4226155578	Track_35_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_35_Bus	
+	4258034800	Track_37_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_37_Bus	
+	4278019008	Track_68_Bus			\Default Work Unit\Master Audio Bus\Bird Phrases\Track_68_Bus	
+
+Audio Devices	ID	Name	Type				Notes
+	2317455096	No_Output	No Output			
+	3859886410	System	System			
+

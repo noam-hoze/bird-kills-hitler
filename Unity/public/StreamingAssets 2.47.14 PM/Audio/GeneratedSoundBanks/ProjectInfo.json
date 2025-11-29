@@ -1,0 +1,43 @@
+{
+ "ProjectInfo": {
+  "Project": {
+   "Name": "Bird Kills Hitler",
+   "GUID": "{69E2F268-F502-426B-9E9B-C89AB1C56563}",
+   "Generator": "2024.1.2.8726"
+  },
+  "CacheRoot": "../../../../wwise project/.cache",
+  "Platforms": [
+   {
+    "Name": "Mac",
+    "GUID": "{02E5D0EE-5F15-4D36-9231-80FE279E4546}",
+    "BasePlatform": "Mac",
+    "BasePlatformGUID": "{9C6217D5-DD11-4795-87C1-6CE02853C540}",
+    "Path": "../../../../wwise project/GeneratedSoundBanks/Mac"
+   },
+   {
+    "Name": "Web",
+    "GUID": "{C2D0F881-D571-472C-A10C-D4809FEE2D7E}",
+    "BasePlatform": "Web",
+    "BasePlatformGUID": "{639AD233-23F2-4C0F-9127-79F44C15E1DA}",
+    "Path": "../../../../wwise project/GeneratedSoundBanks/Web"
+   },
+   {
+    "Name": "Windows",
+    "GUID": "{32F33A94-3DFC-4888-AE61-9AA2B9B2813C}",
+    "BasePlatform": "Windows",
+    "BasePlatformGUID": "{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}",
+    "Path": "../../../../wwise project/GeneratedSoundBanks/Windows"
+   }
+  ],
+  "Languages": [
+   {
+    "Name": "English(US)",
+    "Id": "684519430",
+    "GUID": "{7A637D11-432D-471D-A084-F4E94EFED9A2}",
+    "Default": "true",
+    "UseAsStandIn": "true"
+   }
+  ],
+  "FileHash": "{2ECCE7C0-2347-D93E-E92F-6EECA0B9CBA0}"
+ }
+}

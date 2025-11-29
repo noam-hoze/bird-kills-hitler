@@ -1,0 +1,792 @@
+fileFormatVersion: 2
+guid: 9f549d26916dcd14282c0d05cbe3b849
+ModelImporter:
+  serializedVersion: 21300
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 1
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 1
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Scene
+      takeName: Scene
+      internalID: -623603649343465320
+      firstFrame: 1
+      lastFrame: 309
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.L
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.L/DEF-thigh.L.001
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.L/DEF-thigh.L.001/DEF-shin.L
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.L/DEF-thigh.L.001/DEF-shin.L/DEF-shin.L.001
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.L/DEF-thigh.L.001/DEF-shin.L/DEF-shin.L.001/DEF-foot.L
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.L/DEF-thigh.L.001/DEF-shin.L/DEF-shin.L.001/DEF-foot.L/DEF-toe.L
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.R
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.R/DEF-thigh.R.001
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.R/DEF-thigh.R.001/DEF-shin.R
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.R/DEF-thigh.R.001/DEF-shin.R/DEF-shin.R.001
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.R/DEF-thigh.R.001/DEF-shin.R/DEF-shin.R.001/DEF-foot.R
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.R/DEF-thigh.R.001/DEF-shin.R/DEF-shin.R.001/DEF-foot.R/DEF-toe.R
+        weight: 1
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/ORG-pelvis
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/ORG-pelvis/DEF-pelvis
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/ORG-spine.004
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-shoulder.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-f_index.01.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-f_index.01.L/DEF-f_index.02.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-f_index.01.L/DEF-f_index.02.L/DEF-f_index.03.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-thumb.01.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-thumb.01.L/DEF-thumb.02.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-thumb.01.L/DEF-thumb.02.L/DEF-thumb.03.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.02.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.02.L/DEF-f_middle.01.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.02.L/DEF-f_middle.01.L/DEF-f_middle.02.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.02.L/DEF-f_middle.01.L/DEF-f_middle.02.L/DEF-f_middle.03.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.03.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.03.L/DEF-f_ring.01.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.03.L/DEF-f_ring.01.L/DEF-f_ring.02.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.03.L/DEF-f_ring.01.L/DEF-f_ring.02.L/DEF-f_ring.03.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.04.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.04.L/DEF-f_pinky.01.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.04.L/DEF-f_pinky.01.L/DEF-f_pinky.02.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.04.L/DEF-f_pinky.01.L/DEF-f_pinky.02.L/DEF-f_pinky.03.L
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-shoulder.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-f_index.01.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-f_index.01.R/DEF-f_index.02.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-f_index.01.R/DEF-f_index.02.R/DEF-f_index.03.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-thumb.01.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-thumb.01.R/DEF-thumb.02.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-thumb.01.R/DEF-thumb.02.R/DEF-thumb.03.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.02.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.02.R/DEF-f_middle.01.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.02.R/DEF-f_middle.01.R/DEF-f_middle.02.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.02.R/DEF-f_middle.01.R/DEF-f_middle.02.R/DEF-f_middle.03.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.03.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.03.R/DEF-f_ring.01.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.03.R/DEF-f_ring.01.R/DEF-f_ring.02.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.03.R/DEF-f_ring.01.R/DEF-f_ring.02.R/DEF-f_ring.03.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.04.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.04.R/DEF-f_pinky.01.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.04.R/DEF-f_pinky.01.R/DEF-f_pinky.02.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.04.R/DEF-f_pinky.01.R/DEF-f_pinky.02.R/DEF-f_pinky.03.R
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/root
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/root/DEF-spine
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/root/DEF-spine/DEF-spine.001
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/root/DEF-spine/DEF-spine.001/DEF-spine.002
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/root/DEF-spine/DEF-spine.001/DEF-spine.002/DEF-spine.003
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/root/DEF-spine/DEF-spine.001/DEF-spine.002/DEF-spine.003/DEF-spine.004
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/root/DEF-spine/DEF-spine.001/DEF-spine.002/DEF-spine.003/DEF-spine.004/DEF-spine.005
+        weight: 0
+      - path: Humano_Anim_064-4957-W1_01_LOD0-Skel/root/DEF-spine/DEF-spine.001/DEF-spine.002/DEF-spine.003/DEF-spine.004/DEF-spine.005/DEF-spine.006
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 1
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Humano_Anim_064-4957-W1_01_LOD0(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Humano_Anim_064-4957-W1_01_LOD0-Skel
+      parentName: Humano_Anim_064-4957-W1_01_LOD0(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071069, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: root
+      parentName: Humano_Anim_064-4957-W1_01_LOD0-Skel
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.000000029802322, y: -7.5875855e-18, z: 9.751343e-18, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: DEF-spine
+      parentName: root
+      position: {x: -0.00017633238, y: 0.0002392121, z: 0.009167492}
+      rotation: {x: 0.69365007, y: 0.001918407, z: -0.0010837787, w: 0.72030884}
+      scale: {x: 0.9999995, y: 1.0000007, z: 0.99999946}
+    - name: DEF-spine.001
+      parentName: DEF-spine
+      position: {x: 7.21775e-11, y: 0.000968733, z: 8.1490724e-11}
+      rotation: {x: 0.014664946, y: -0.00030350438, z: 0.000114655806, w: 0.9998924}
+      scale: {x: 1.000002, y: 0.99999595, z: 1.0000019}
+    - name: DEF-spine.002
+      parentName: DEF-spine.001
+      position: {x: 5.3551046e-11, y: 0.00048397, z: 4.0745362e-11}
+      rotation: {x: 0.0040843096, y: -0.00031321406, z: 0.0000016699341, w: 0.99999166}
+      scale: {x: 0.9999972, y: 1.0000056, z: 0.9999978}
+    - name: DEF-spine.003
+      parentName: DEF-spine.002
+      position: {x: -8.1490726e-12, y: 0.0012098168, z: -7.5669956e-11}
+      rotation: {x: -0.046237033, y: 0.0000066239436, z: -0.000004948025, w: 0.9989306}
+      scale: {x: 1.0000011, y: 0.99999774, z: 1.0000008}
+    - name: DEF-spine.004
+      parentName: DEF-spine.003
+      position: {x: 1.3969838e-11, y: 0.0026771869, z: 4.9476512e-12}
+      rotation: {x: 0.20096903, y: 0.00027758843, z: 0.001995859, w: 0.9795955}
+      scale: {x: 0.9999988, y: 1.0000007, z: 0.99999976}
+    - name: DEF-spine.005
+      parentName: DEF-spine.004
+      position: {x: 3.943569e-11, y: 0.00034486077, z: -0.0000000013702083}
+      rotation: {x: -0.0000007897614, y: 0.00000002983142, z: -0.000000016709233,
+        w: 1}
+      scale: {x: 1.0000018, y: 0.9999972, z: 1.000002}
+    - name: DEF-spine.006
+      parentName: DEF-spine.005
+      position: {x: 1.0695657e-11, y: 0.00034486587, z: 4.3175533e-10}
+      rotation: {x: -0.15535817, y: -0.000000027815968, z: -0.0000000031380678, w: 0.9878583}
+      scale: {x: 0.9999988, y: 1.0000019, z: 0.9999991}
+    - name: MCH-torso.parent
+      parentName: Humano_Anim_064-4957-W1_01_LOD0-Skel
+      position: {x: -0.000019426097, y: 0.000018262434, z: 0.009870795}
+      rotation: {x: -0.000000029802322, y: -7.5875855e-18, z: 9.751343e-18, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: torso
+      parentName: MCH-torso.parent
+      position: {x: -0.000045422636, y: 0.00023870455, z: -0.0002194103}
+      rotation: {x: -0, y: 1.0965343e-10, z: 7.997184e-11, w: 1}
+      scale: {x: 0.9999996, y: 0.99999964, z: 0.99999964}
+    - name: MCH-spine.001
+      parentName: torso
+      position: {x: 0.0000039907754, y: 0.000022312031, z: 0.0009679675}
+      rotation: {x: 1.363762e-20, y: 1.7053026e-10, z: -6.938894e-18, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: spine_fk.001
+      parentName: MCH-spine.001
+      position: {x: -7.21775e-11, y: -8.1490726e-12, z: -0.0000000017938145}
+      rotation: {x: 0.7041387, y: 0.0016041578, z: -0.0012397245, w: 0.71005964}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: MCH-spine
+      parentName: spine_fk.001
+      position: {x: -0, y: -0.00048397286, z: 5.0058586e-11}
+      rotation: {x: -0.70413864, y: -0.0016041574, z: 0.0012397242, w: 0.7100597}
+      scale: {x: 1, y: 1.0000002, z: 1.0000002}
+    - name: spine_fk
+      parentName: MCH-spine
+      position: {x: -1.4901161e-10, y: 9.6624715e-11, z: 0.000000004167341}
+      rotation: {x: 0.69365007, y: 0.0019184055, z: -0.0010837822, w: 0.7203087}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1.0000001}
+    - name: tweak_spine
+      parentName: spine_fk
+      position: {x: 2.561137e-11, y: -0.00096873706, z: 7.683411e-11}
+      rotation: {x: -0.000000089406946, y: 0.0000000029103824, z: 0.000000002444721,
+        w: 1}
+      scale: {x: 0.99999994, y: 0.9999997, z: 1.0000001}
+    - name: ORG-spine
+      parentName: tweak_spine
+      position: {x: -4.0745362e-11, y: -4.6391505e-10, z: -3.608875e-11}
+      rotation: {x: 0.000000089406946, y: -2.328308e-10, z: -2.3283035e-10, w: 1}
+      scale: {x: 0.99999994, y: 1.0000002, z: 0.99999994}
+    - name: ORG-pelvis
+      parentName: ORG-spine
+      position: {x: 2.7939677e-11, y: 0.0000000019164872, z: -0.0000000010966323}
+      rotation: {x: -0.0032948242, y: 0.511617, z: 0.00037571593, w: 0.8592072}
+      scale: {x: 1.0000002, y: 0.9999998, z: 0.9999999}
+    - name: DEF-pelvis
+      parentName: ORG-pelvis
+      position: {x: 5.5879353e-11, y: -8.800998e-10, z: -3.259629e-11}
+      rotation: {x: -0.000000030500814, y: -0.000000059604645, z: 0.00000005098991,
+        w: 1}
+      scale: {x: 0.9999999, y: 0.9999999, z: 1}
+    - name: DEF-thigh.L
+      parentName: ORG-spine
+      position: {x: -0.0010141424, y: -0.00104884, z: -0.000079044854}
+      rotation: {x: 0.99960434, y: 0.016104287, z: 0.000455376, w: 0.02305716}
+      scale: {x: 0.99878484, y: 1.002436, z: 0.9987856}
+    - name: DEF-thigh.L.001
+      parentName: DEF-thigh.L
+      position: {x: 6.519258e-11, y: 0.001923816, z: 3.7252902e-11}
+      rotation: {x: 0.000000029802319, y: 0.00000013795214, z: -0.00000014342366,
+        w: 1}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000008}
+    - name: DEF-shin.L
+      parentName: DEF-thigh.L.001
+      position: {x: -0, y: 0.0019238184, z: 1.6763806e-10}
+      rotation: {x: 0.092001595, y: 0.001854259, z: 0.006604514, w: 0.9957353}
+      scale: {x: 0.99989235, y: 1.0003377, z: 0.9997717}
+    - name: DEF-shin.L.001
+      parentName: DEF-shin.L
+      position: {x: 1.7229468e-10, y: 0.0017724977, z: -1.4901161e-10}
+      rotation: {x: -0.000000007450579, y: 0.000000065192566, z: -0.000000058891587,
+        w: 1}
+      scale: {x: 1.0000002, y: 1.0000004, z: 0.99999905}
+    - name: DEF-foot.L
+      parentName: DEF-shin.L.001
+      position: {x: -4.6566126e-11, y: 0.0017724965, z: 2.6775523e-11}
+      rotation: {x: -0.5504505, y: 0.023795638, z: 0.05380043, w: 0.83279264}
+      scale: {x: 1.0011501, y: 1.0005472, z: 0.9983038}
+    - name: DEF-toe.L
+      parentName: DEF-foot.L
+      position: {x: 4.877802e-10, y: 0.0014903387, z: 2.3283063e-11}
+      rotation: {x: 0.017435016, y: 0.9837653, z: -0.17685704, w: -0.024968449}
+      scale: {x: 1.0001755, y: 1.000985, z: 0.99883354}
+    - name: DEF-thigh.R
+      parentName: ORG-spine
+      position: {x: 0.0011566954, y: -0.0009820398, z: -0.00006953185}
+      rotation: {x: 0.9996458, y: -0.017460374, z: 0.0010406577, w: 0.020057151}
+      scale: {x: 0.99977934, y: 1.0004432, z: 0.99978}
+    - name: DEF-thigh.R.001
+      parentName: DEF-thigh.R
+      position: {x: 4.6566126e-11, y: 0.0019515967, z: 8.381903e-11}
+      rotation: {x: 0.0000000018626449, y: 0.000000050291412, z: -0.00000004656612,
+        w: 1}
+      scale: {x: 1.0000008, y: 1, z: 1.0000014}
+    - name: DEF-shin.R
+      parentName: DEF-thigh.R.001
+      position: {x: 4.6566126e-11, y: 0.0019516016, z: 6.984919e-11}
+      rotation: {x: 0.086989574, y: -0.0017653554, z: -0.018493546, w: 0.996036}
+      scale: {x: 0.99997544, y: 1.000067, z: 0.9999564}
+    - name: DEF-shin.R.001
+      parentName: DEF-shin.R
+      position: {x: 1.3969838e-10, y: 0.0017720482, z: 5.0291415e-10}
+      rotation: {x: -0, y: -0.000000045518384, z: 0.000000045154586, w: 1}
+      scale: {x: 1.0000002, y: 1, z: 1.0000001}
+    - name: DEF-foot.R
+      parentName: DEF-shin.R.001
+      position: {x: 2.3283063e-11, y: 0.0017720473, z: -1.9557773e-10}
+      rotation: {x: -0.5473131, y: -0.027420785, z: -0.0487407, w: 0.8350574}
+      scale: {x: 1.0002385, y: 1.0000516, z: 0.9997132}
+    - name: DEF-toe.R
+      parentName: DEF-foot.R
+      position: {x: 1.6298145e-11, y: 0.0014823345, z: -9.313225e-11}
+      rotation: {x: -0.017445022, y: 0.9837659, z: -0.17683482, w: 0.02509616}
+      scale: {x: 1.0000072, y: 1.0002209, z: 0.99977297}
+    - name: MCH-spine.002
+      parentName: torso
+      position: {x: 0.0000039907754, y: 0.000022312031, z: 0.0009679675}
+      rotation: {x: 1.363762e-20, y: 1.7053026e-10, z: -6.938894e-18, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: spine_fk.002
+      parentName: MCH-spine.002
+      position: {x: -5.820766e-11, y: -6.577466e-11, z: -0.000000004178837}
+      rotation: {x: 0.7070325, y: 0.0013755029, z: -0.001465641, w: 0.70717824}
+      scale: {x: 1.0000002, y: 1, z: 1.0000004}
+    - name: MCH-spine.003
+      parentName: spine_fk.002
+      position: {x: 2.7939677e-11, y: 0.0012098154, z: 2.7939677e-11}
+      rotation: {x: -0.7070325, y: -0.001375489, z: 0.0014656559, w: 0.70717824}
+      scale: {x: 0.9999994, y: 0.99999946, z: 0.99999946}
+    - name: spine_fk.003
+      parentName: MCH-spine.003
+      position: {x: -1.1874363e-10, y: 6.111804e-11, z: 0.0000000032373646}
+      rotation: {x: 0.6735785, y: 0.0014499701, z: -0.0013993015, w: 0.73911303}
+      scale: {x: 1, y: 1.0000001, z: 0.9999999}
+    - name: ORG-spine.004
+      parentName: spine_fk.003
+      position: {x: 2.3283064e-12, y: 0.0026771834, z: -2.3370375e-10}
+      rotation: {x: 0.20096913, y: 0.00027759062, z: 0.001995859, w: 0.97959554}
+      scale: {x: 0.9999994, y: 1.0000002, z: 0.9999994}
+    - name: tweak_spine.003
+      parentName: spine_fk.003
+      position: {x: 9.3132255e-12, y: 0.0000000010438816, z: 5.5297277e-11}
+      rotation: {x: -0.0000001490116, y: -0.0000000053551044, z: -0.0000000067520878,
+        w: 1}
+      scale: {x: 1.0000006, y: 0.9999998, z: 0.9999998}
+    - name: ORG-spine.003
+      parentName: tweak_spine.003
+      position: {x: -4.4237822e-11, y: 0.0000000031560192, z: 3.434252e-11}
+      rotation: {x: 0.0000001490116, y: 0.0000000069849184, z: 0.0000000064028423,
+        w: 1}
+      scale: {x: 0.99999976, y: 0.9999999, z: 1.0000005}
+    - name: ORG-shoulder.L
+      parentName: ORG-spine.003
+      position: {x: -0.0005649248, y: 0.00213211, z: -0.00008759272}
+      rotation: {x: 0.48036134, y: -0.47232756, z: -0.52353644, w: -0.5216027}
+      scale: {x: 0.9999993, y: 0.9999996, z: 0.9999997}
+    - name: DEF-shoulder.L
+      parentName: ORG-shoulder.L
+      position: {x: -2.8871e-10, y: 1.8859282e-10, z: 0.000000001124572}
+      rotation: {x: -0.000000029802312, y: -0.00000008940694, z: 0.000000029802312,
+        w: 1}
+      scale: {x: 1.0000007, y: 0.9999996, z: 1.0000001}
+    - name: DEF-upper_arm.L
+      parentName: ORG-shoulder.L
+      position: {x: -0.000000027958302, y: 0.0015218568, z: -0.000000014624092}
+      rotation: {x: -0.0028800957, y: 0.7428414, z: 0.001151379, w: -0.6694602}
+      scale: {x: 1.0000002, y: 0.99999976, z: 1.0000005}
+    - name: DEF-upper_arm.L.001
+      parentName: DEF-upper_arm.L
+      position: {x: -1.4610123e-10, y: 0.0013005731, z: -5.2386893e-11}
+      rotation: {x: -0.000000017811544, y: -0.00000035762787, z: -0.00000041839667,
+        w: 1}
+      scale: {x: 1.0000006, y: 0.99999946, z: 1.0000001}
+    - name: DEF-forearm.L
+      parentName: DEF-upper_arm.L.001
+      position: {x: -7.4505804e-11, y: 0.0013005733, z: 1.466833e-10}
+      rotation: {x: 0.0037708369, y: 0.09221402, z: -0.000044988916, w: 0.99573207}
+      scale: {x: 1, y: 1.0000004, z: 0.9999999}
+    - name: DEF-forearm.L.001
+      parentName: DEF-forearm.L
+      position: {x: -0.000000002477318, y: 0.0013521255, z: 3.72529e-10}
+      rotation: {x: -0.00000023865135, y: 0.0000031441443, z: 0.000003163382, w: 1}
+      scale: {x: 1.0000143, y: 0.9999706, z: 1.000014}
+    - name: DEF-hand.L
+      parentName: DEF-forearm.L.001
+      position: {x: -2.9802322e-10, y: 0.0013521274, z: 5.2154064e-10}
+      rotation: {x: -0.0022282205, y: -0.010664172, z: -0.00049444585, w: 0.9999405}
+      scale: {x: 0.9999858, y: 1.0000304, z: 0.99998575}
+    - name: ORG-palm.01.L
+      parentName: DEF-hand.L
+      position: {x: -0.000016138218, y: 0.00036887065, z: 0.00014397908}
+      rotation: {x: 0.14163484, y: -0.71641815, z: -0.12062284, w: 0.6724097}
+      scale: {x: 1.0000005, y: 1.0000006, z: 1.0000011}
+    - name: DEF-f_index.01.L
+      parentName: ORG-palm.01.L
+      position: {x: -9.313226e-10, y: 0.00073599146, z: -2.9802322e-10}
+      rotation: {x: -0.010063049, y: 0.0016163286, z: 0.18622296, w: 0.98245466}
+      scale: {x: 1.0000001, y: 0.9999992, z: 1}
+    - name: DEF-f_index.02.L
+      parentName: DEF-f_index.01.L
+      position: {x: -0.0000000014156103, y: 0.00034736894, z: 0.0000000010430813}
+      rotation: {x: 0.0011877692, y: 0.00000008393542, z: 0.00011358764, w: 0.99999934}
+      scale: {x: 1, y: 0.9999985, z: 1.0000004}
+    - name: DEF-f_index.03.L
+      parentName: DEF-f_index.02.L
+      position: {x: -0.0000000011920929, y: 0.00027202978, z: 4.4703483e-10}
+      rotation: {x: -0.0010124429, y: 0.000015262722, z: -0.00093798584, w: 0.99999905}
+      scale: {x: 1, y: 1.0000031, z: 1}
+    - name: DEF-thumb.01.L
+      parentName: ORG-palm.01.L
+      position: {x: 0.00025613938, y: 0.000061546154, z: 0.00018758379}
+      rotation: {x: 0.15096225, y: 0.695337, z: 0.12648398, w: -0.691172}
+      scale: {x: 0.9999996, y: 0.99999756, z: 1}
+    - name: DEF-thumb.02.L
+      parentName: DEF-thumb.01.L
+      position: {x: -7.0780515e-10, y: 0.00036224848, z: 0.000000001490116}
+      rotation: {x: 0.03135478, y: -0.000092565955, z: 0.00005459037, w: 0.9995083}
+      scale: {x: 0.9999998, y: 0.9999998, z: 1.0000008}
+    - name: DEF-thumb.03.L
+      parentName: DEF-thumb.02.L
+      position: {x: 0.0000000019371509, y: 0.00024274632, z: 0.0000000010244549}
+      rotation: {x: -0.00016483663, y: -0.00000003014429, z: -0.0007583199, w: 0.99999976}
+      scale: {x: 0.99999946, y: 1.0000005, z: 1}
+    - name: ORG-palm.02.L
+      parentName: DEF-hand.L
+      position: {x: 0.000010219849, y: 0.00037710517, z: 0.000052038282}
+      rotation: {x: 0.03724055, y: -0.725336, z: -0.05903547, w: 0.6848472}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000012}
+    - name: DEF-f_middle.01.L
+      parentName: ORG-palm.02.L
+      position: {x: -7.4505804e-11, y: 0.0007072295, z: 2.2351741e-10}
+      rotation: {x: -0.01737326, y: 0.0011942087, z: -0.06795314, w: -0.9975366}
+      scale: {x: 1.0000001, y: 1.0000004, z: 0.9999997}
+    - name: DEF-f_middle.02.L
+      parentName: DEF-f_middle.01.L
+      position: {x: -2.2351741e-10, y: 0.00039726734, z: 1.4901161e-10}
+      rotation: {x: -0.00001409277, y: -0.0000018283022, z: 0.00074561697, w: -0.99999976}
+      scale: {x: 0.9999998, y: 0.9999997, z: 0.99999976}
+    - name: DEF-f_middle.03.L
+      parentName: DEF-f_middle.02.L
+      position: {x: 5.587935e-10, y: 0.0003186744, z: 3.72529e-10}
+      rotation: {x: -0.00051802624, y: -0.000004296184, z: 0.0009409127, w: 0.9999994}
+      scale: {x: 1, y: 1.0000007, z: 0.9999996}
+    - name: ORG-palm.03.L
+      parentName: DEF-hand.L
+      position: {x: 0.000007659421, y: 0.0003708901, z: -0.000041983498}
+      rotation: {x: 0.046080653, y: 0.72699857, z: -0.033970386, w: -0.6842484}
+      scale: {x: 1.0000004, y: 1.0000011, z: 1.0000007}
+    - name: DEF-f_ring.01.L
+      parentName: ORG-palm.03.L
+      position: {x: 7.4505804e-11, y: 0.0006933434, z: 0}
+      rotation: {x: 0.006825917, y: 0.00038963548, z: -0.05658669, w: 0.9983743}
+      scale: {x: 1.0000005, y: 0.99999994, z: 1.0000008}
+    - name: DEF-f_ring.02.L
+      parentName: DEF-f_ring.01.L
+      position: {x: -6.705522e-10, y: 0.000351976, z: 1.4901161e-10}
+      rotation: {x: 0.00066142646, y: -0.000016287313, z: 0.0009671238, w: -0.99999934}
+      scale: {x: 0.9999996, y: 1.0000006, z: 1}
+    - name: DEF-f_ring.03.L
+      parentName: DEF-f_ring.02.L
+      position: {x: -9.685754e-10, y: 0.00029414854, z: -9.313226e-10}
+      rotation: {x: 0.0013232392, y: -0.000026329764, z: 0.00023032053, w: 0.99999917}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000002}
+    - name: ORG-palm.04.L
+      parentName: DEF-hand.L
+      position: {x: 0.000002067089, y: 0.00034160196, z: -0.00013127424}
+      rotation: {x: -0.12735592, y: -0.7147227, z: 0.130628, w: 0.6751951}
+      scale: {x: 1.0000006, y: 1.0000008, z: 1.0000008}
+    - name: DEF-f_pinky.01.L
+      parentName: ORG-palm.04.L
+      position: {x: -7.4505804e-11, y: 0.0006796447, z: 7.4505804e-11}
+      rotation: {x: -0.008312269, y: -0.001342833, z: -0.18368049, w: 0.98295003}
+      scale: {x: 0.99999994, y: 0.9999997, z: 0.9999995}
+    - name: DEF-f_pinky.02.L
+      parentName: DEF-f_pinky.01.L
+      position: {x: -0, y: 0.00023905888, z: 2.9802322e-10}
+      rotation: {x: 0.000178609, y: 0.0000012735832, z: 0.0014835177, w: 0.99999887}
+      scale: {x: 0.9999995, y: 1.0000011, z: 1.0000001}
+    - name: DEF-f_pinky.03.L
+      parentName: DEF-f_pinky.02.L
+      position: {x: -7.4505804e-11, y: 0.0002143827, z: 5.2154064e-10}
+      rotation: {x: -0.00031416546, y: -0.0000053555264, z: -0.00014736711, w: 1}
+      scale: {x: 1.0000002, y: 0.99999946, z: 0.99999994}
+    - name: ORG-shoulder.R
+      parentName: ORG-spine.003
+      position: {x: 0.00056933606, y: 0.0021366684, z: -0.00008729963}
+      rotation: {x: 0.47832224, y: 0.4743909, z: 0.5215588, w: -0.5235814}
+      scale: {x: 0.99999976, y: 0.99999946, z: 0.99999976}
+    - name: DEF-shoulder.R
+      parentName: ORG-shoulder.R
+      position: {x: -1.5948899e-10, y: 0.0000000010046642, z: 0.0000000024598557}
+      rotation: {x: -0.000000029802319, y: 0.00000020861623, z: -0.000000059604638,
+        w: 1}
+      scale: {x: 1.0000006, y: 1.0000008, z: 1.0000001}
+    - name: DEF-upper_arm.R
+      parentName: ORG-shoulder.R
+      position: {x: 0.000000027786008, y: 0.0015414384, z: -0.000000018598511}
+      rotation: {x: -0.003098756, y: -0.7430053, z: -0.0012855604, w: -0.66927725}
+      scale: {x: 1.0000002, y: 0.99999964, z: 1.0000002}
+    - name: DEF-upper_arm.R.001
+      parentName: DEF-upper_arm.R
+      position: {x: -1.466833e-10, y: 0.0013021893, z: -2.6309863e-10}
+      rotation: {x: 0.00000007427296, y: -0.000000089406946, z: -0.00000006752087,
+        w: 1}
+      scale: {x: 1.0000014, y: 1.0000012, z: 1.0000004}
+    - name: DEF-forearm.R
+      parentName: DEF-upper_arm.R.001
+      position: {x: 8.1490725e-10, y: 0.0013021895, z: 3.259629e-11}
+      rotation: {x: 0.0036864788, y: -0.09278249, z: 0.00004264524, w: 0.9956796}
+      scale: {x: 1.0000006, y: 1.0000005, z: 0.9999994}
+    - name: DEF-forearm.R.001
+      parentName: DEF-forearm.R
+      position: {x: 0.0000000013411044, y: 0.00141497, z: 4.1909514e-11}
+      rotation: {x: -0.000000037252896, y: -0.0000009089706, z: -0.00000083711325,
+        w: 1}
+      scale: {x: 1.0000173, y: 0.9999698, z: 1.0000165}
+    - name: DEF-hand.R
+      parentName: DEF-forearm.R.001
+      position: {x: -7.5669956e-11, y: 0.001414974, z: 2.3283063e-11}
+      rotation: {x: -0.0007492869, y: 0.010825644, z: 0.0022692082, w: 0.99993855}
+      scale: {x: 0.9999833, y: 1.0000312, z: 0.9999832}
+    - name: ORG-palm.01.R
+      parentName: DEF-hand.R
+      position: {x: 0.000008794516, y: 0.00034218412, z: 0.00013724192}
+      rotation: {x: 0.13884771, y: 0.7143438, z: 0.12956621, w: 0.67353314}
+      scale: {x: 1.0000001, y: 1, z: 1.0000002}
+    - name: DEF-f_index.01.R
+      parentName: ORG-palm.01.R
+      position: {x: -2.0489097e-10, y: 0.0006848872, z: 2.3283064e-10}
+      rotation: {x: 0.010404479, y: -0.0015422696, z: -0.19087385, w: 0.9815582}
+      scale: {x: 1.0000006, y: 0.9999995, z: 1.0000004}
+    - name: DEF-f_index.02.R
+      parentName: DEF-f_index.01.R
+      position: {x: 2.0489097e-10, y: 0.00034177, z: -2.0489097e-10}
+      rotation: {x: 0.00040554808, y: 0.000014782299, z: 0.00077193056, w: 0.99999964}
+      scale: {x: 1.0000004, y: 1.0000006, z: 0.99999994}
+    - name: DEF-f_index.03.R
+      parentName: DEF-f_index.02.R
+      position: {x: 1.2107193e-10, y: 0.000255054, z: 1.7229468e-10}
+      rotation: {x: 0.0015285776, y: -0.0000144303185, z: -0.0005803944, w: 0.9999987}
+      scale: {x: 1, y: 1.0000006, z: 1.0000004}
+    - name: DEF-thumb.01.R
+      parentName: ORG-palm.01.R
+      position: {x: -0.00015147353, y: 0.000030107094, z: 0.00021626602}
+      rotation: {x: -0.13454263, y: 0.69376713, z: 0.14138396, w: 0.69325024}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.9999992}
+    - name: DEF-thumb.02.R
+      parentName: DEF-thumb.01.R
+      position: {x: 4.6566126e-11, y: 0.0003480219, z: -2.0489097e-10}
+      rotation: {x: 0.026303608, y: -0.00021904704, z: 0.000043995675, w: 0.99965405}
+      scale: {x: 0.9999998, y: 1.0000015, z: 1.0000007}
+    - name: DEF-thumb.03.R
+      parentName: DEF-thumb.02.R
+      position: {x: 5.5879353e-11, y: 0.00024705054, z: -1.8626451e-11}
+      rotation: {x: -0.00026443592, y: 0.0000000090803915, z: -0.0012090385, w: 0.9999993}
+      scale: {x: 0.9999997, y: 0.9999986, z: 1.0000005}
+    - name: ORG-palm.02.R
+      parentName: DEF-hand.R
+      position: {x: -0.000011109346, y: 0.000364088, z: 0.00005482979}
+      rotation: {x: 0.04026839, y: 0.72471875, z: 0.06464248, w: 0.68482304}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000002}
+    - name: DEF-f_middle.01.R
+      parentName: ORG-palm.02.R
+      position: {x: -7.4505804e-11, y: 0.0006840985, z: 3.0733643e-10}
+      rotation: {x: 0.030720841, y: 0.00091707683, z: -0.073461786, w: 0.9968243}
+      scale: {x: 1.0000006, y: 1.0000037, z: 1.0000002}
+    - name: DEF-f_middle.02.R
+      parentName: DEF-f_middle.01.R
+      position: {x: 7.4505804e-11, y: 0.00036400085, z: 1.9557773e-10}
+      rotation: {x: 0.00013252159, y: -0.0000068478384, z: -0.00045081353, w: 0.9999999}
+      scale: {x: 1.0000001, y: 0.999996, z: 1.0000004}
+    - name: DEF-f_middle.03.R
+      parentName: DEF-f_middle.02.R
+      position: {x: -0, y: 0.00034951512, z: -8.8475643e-10}
+      rotation: {x: 0.0006243185, y: -0.0000036652386, z: -0.0003718472, w: 0.99999976}
+      scale: {x: 0.9999994, y: 1.0000011, z: 0.9999999}
+    - name: ORG-palm.03.R
+      parentName: DEF-hand.R
+      position: {x: -0.000007905866, y: 0.00036125796, z: -0.000032726897}
+      rotation: {x: -0.03888149, y: 0.72763866, z: -0.025410814, w: 0.68438625}
+      scale: {x: 1.0000002, y: 0.9999998, z: 1.0000006}
+    - name: DEF-f_ring.01.R
+      parentName: ORG-palm.03.R
+      position: {x: -7.4505804e-11, y: 0.00067381957, z: -2.7939676e-10}
+      rotation: {x: 0.019371489, y: -0.00005987286, z: 0.045316067, w: 0.9987849}
+      scale: {x: 1.0000004, y: 1.0000005, z: 0.9999992}
+    - name: DEF-f_ring.02.R
+      parentName: DEF-f_ring.01.R
+      position: {x: 3.7252902e-11, y: 0.0003217551, z: -2.4214386e-10}
+      rotation: {x: 0.00073903595, y: 0.000016686394, z: -0.0000415916, w: 0.9999997}
+      scale: {x: 0.9999999, y: 0.99999964, z: 1.0000001}
+    - name: DEF-f_ring.03.R
+      parentName: DEF-f_ring.02.R
+      position: {x: 5.5879353e-11, y: 0.00029873053, z: 6.1467287e-10}
+      rotation: {x: 0.002789934, y: 0.000016889182, z: 0.0014663483, w: 0.999995}
+      scale: {x: 1, y: 1.0000007, z: 1.0000006}
+    - name: ORG-palm.04.R
+      parentName: DEF-hand.R
+      position: {x: -0.000007965546, y: 0.00033615396, z: -0.00012235131}
+      rotation: {x: -0.1271514, y: 0.71752584, z: -0.11875629, w: 0.6744524}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1.0000007}
+    - name: DEF-f_pinky.01.R
+      parentName: ORG-palm.04.R
+      position: {x: -0, y: 0.0006645201, z: -1.11758706e-10}
+      rotation: {x: 0.0126302065, y: 0.001228511, z: 0.17265986, w: 0.98489976}
+      scale: {x: 1.0000008, y: 0.9999964, z: 1}
+    - name: DEF-f_pinky.02.R
+      parentName: DEF-f_pinky.01.R
+      position: {x: 9.313225e-11, y: 0.00023355469, z: 1.3038516e-10}
+      rotation: {x: -0.0013863393, y: 0.00003833474, z: 0.001901819, w: 0.9999973}
+      scale: {x: 0.99999994, y: 1, z: 0.99999934}
+    - name: DEF-f_pinky.03.R
+      parentName: DEF-f_pinky.02.R
+      position: {x: -0, y: 0.00020557898, z: 6.3329936e-10}
+      rotation: {x: 0.00051317835, y: -0.000027237686, z: -0.0015390391, w: 0.99999875}
+      scale: {x: 0.9999995, y: 1.0000037, z: 0.99999994}
+    - name: Humano_Anim_064-4957-W1_01_LOD0
+      parentName: Humano_Anim_064-4957-W1_01_LOD0(Clone)
+      position: {x: 0.000000054538248, y: -0.00000012218392, z: 0.0000000042189057}
+      rotation: {x: -0.7071069, y: -1.3119744e-10, z: 2.4429475e-10, w: 0.7071067}
+      scale: {x: 100, y: 99.999985, z: 100.000015}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

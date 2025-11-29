@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{5BEB9705-2EDC-4561-8299-B42FBB114239}" SchemaVersion="123">
+	<Events>
+		<WorkUnit Name="Environment Events" ID="{5BEB9705-2EDC-4561-8299-B42FBB114239}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Thunder" ID="{77F63D95-0DCD-44E1-8E07-96C162B0D386}">
+					<ChildrenList>
+						<Action Name="" ID="{F695FC6C-3398-407B-A3E9-5D5C68684CE0}" ShortID="575673811">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="AMB_Weather_Thunder" ID="{77228391-1602-4C91-961A-56BD48A3433A}" WorkUnitID="{031F3329-BFD3-46E5-9436-0033F99CC513}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Rain" ID="{F4C10434-A2AE-4B15-9441-92A06FCE64B6}">
+					<ChildrenList>
+						<Action Name="" ID="{009FA0A5-CDFF-453A-94E7-4A7092C9424A}" ShortID="263344146">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="AMB_Rain_Medium_Loop" ID="{F1046B11-35AE-4FB5-A2A6-C698A1F96AA3}" WorkUnitID="{031F3329-BFD3-46E5-9436-0033F99CC513}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Amb_Fade_Out" ID="{0BA2D3ED-8420-4C28-86D9-267DB1EAD630}">
+					<ChildrenList>
+						<Action Name="" ID="{9BFEE33A-CBB8-402D-89DC-3D6D2A62D1AF}" ShortID="779335032">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="11"/>
+								<Property Name="FadeInCurve" Type="int16" Value="1"/>
+								<Property Name="FadeTime" Type="Real64" Value="1.5"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+								<Property Name="Volume" Type="Real64" Value="-96"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Amb" ID="{B80B8B9C-07B0-4FE4-A4B1-3FBAFA345578}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Amb_Fade_In" ID="{F50B1740-B1DA-4B5E-A779-5A412D392B42}">
+					<ChildrenList>
+						<Action Name="" ID="{A192736D-9812-4138-A1B6-72037D30F565}" ShortID="150599649">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="11"/>
+								<Property Name="FadeInCurve" Type="int16" Value="1"/>
+								<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+								<Property Name="Volume" Type="Real64" Value="-10"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Amb" ID="{B80B8B9C-07B0-4FE4-A4B1-3FBAFA345578}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

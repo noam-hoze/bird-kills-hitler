@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{3CED7D2E-1AE4-4F98-8D4E-FA1628D032A9}" SchemaVersion="123">
+	<Events>
+		<WorkUnit Name="Dialogue Events" ID="{3CED7D2E-1AE4-4F98-8D4E-FA1628D032A9}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="shout_phrase_3" ID="{E5311AE8-9F65-46E2-B441-F07105A34E07}">
+					<ChildrenList>
+						<Action Name="" ID="{849D24C5-275C-4E79-BDBD-D0857178BCA6}" ShortID="305653091">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="VO__Hitler_Shout_02" ID="{A2465329-1AF1-46C0-AD83-5EF4DBC3C352}" WorkUnitID="{4A1D12BE-B356-47F0-9CF6-9EE29A567908}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="shout_combat_phrase" ID="{99A57695-54CA-43B7-BF03-38BDD32A75B0}">
+					<ChildrenList>
+						<Action Name="" ID="{04B1E78D-1CB7-43C2-9C28-38B8BFEEAFA5}" ShortID="276078653">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="VO_Hitler_Shout_03" ID="{3945F0E4-852E-4521-AD49-5D199B5CAC23}" WorkUnitID="{4A1D12BE-B356-47F0-9CF6-9EE29A567908}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="shout_phrase_2" ID="{C46A9FA6-445D-4618-808A-7C0C6AE9D79F}">
+					<ChildrenList>
+						<Action Name="" ID="{E5FA7B50-666E-41AC-BE3F-B5A49F7F44E3}" ShortID="156800147">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64" Value="-96"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="VO_Hitler_Shout_01" ID="{13B373DD-1EE1-49AD-AEBB-F761742F89D5}" WorkUnitID="{4A1D12BE-B356-47F0-9CF6-9EE29A567908}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{8F45B4D6-BBB4-429F-9979-976E2B783212}" SchemaVersion="123">
+	<States>
+		<WorkUnit Name="Default Work Unit" ID="{8F45B4D6-BBB4-429F-9979-976E2B783212}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="state" ID="{10FFE8B7-FD4B-4E08-B68E-0BA795BE60DB}">
+					<ChildrenList>
+						<State Name="None" ID="{C33DCFC5-5CCA-45C7-BB64-E92427B85933}"/>
+						<State Name="Combat" ID="{7DDCDBF0-43D5-4758-8604-C3B7C2E8BE76}"/>
+						<State Name="Explore" ID="{F67E3DDC-B714-42DD-A0E1-A35227108750}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="music" ID="{D8A21634-151A-47D6-AE6B-94FAC3CE7FD5}">
+					<ChildrenList>
+						<State Name="None" ID="{C86F5FB1-7227-4E7E-A0C1-A4196DBB599D}"/>
+						<State Name="Music_2" ID="{4C46E9CC-0F13-4BE8-97CD-49000F876979}"/>
+						<State Name="Music_1" ID="{EE9FAC44-BF85-4534-9B80-43D57A78272C}"/>
+						<State Name="Music_3" ID="{861D267D-2B4B-4B0B-90B4-E2AD4BDDEE13}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</States>
+</WwiseDocument>

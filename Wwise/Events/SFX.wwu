@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{41FB6F4E-9BFC-4B45-AE2D-1A946CC45C24}" SchemaVersion="123">
+	<Events>
+		<WorkUnit Name="SFX" ID="{41FB6F4E-9BFC-4B45-AE2D-1A946CC45C24}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Blood_Splatter" ID="{A6FEED48-932D-4127-B2BF-090BCF0A4F2D}">
+					<ChildrenList>
+						<Action Name="" ID="{490AE7C0-7472-4365-A3BB-620794C4E0F9}" ShortID="246177615">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Blood_Splatter" ID="{B45F008D-D26E-413D-AB55-63D913FC2E26}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Typewriter_Sound" ID="{C194B4F6-AF44-4203-8AD4-BDB6BE6D2A53}">
+					<ChildrenList>
+						<Action Name="" ID="{2F3AA4D2-7E76-4716-96EE-E032C208D513}" ShortID="815407586">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Typewriter_RND" ID="{2C24DB4B-356B-4750-BBF0-02EBBCFD585C}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Message_Teleport" ID="{8489F44F-5AD1-4B0E-9CC3-FE5F3DC9ADB3}">
+					<ChildrenList>
+						<Action Name="" ID="{580D31DA-F7BA-4C1A-896C-648B84D15F15}" ShortID="199134879">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Message_Teleport" ID="{2CB514D7-212E-4606-9A99-E16F7A69CB2F}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

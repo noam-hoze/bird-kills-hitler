@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}" SchemaVersion="123">
+	<AudioObjects>
+		<WorkUnit Name="Sfx" ID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}" PersistMode="Standalone">
+			<ChildrenList>
+				<RandomSequenceContainer Name="SFX_Blood_Splatter" ID="{B45F008D-D26E-413D-AB55-63D913FC2E26}" ShortID="1061056477">
+					<PropertyList>
+						<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Blood_Splatter" ID="{522B2F1E-8AB4-4983-BF19-78F2EAAD23E6}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="SFX_Blood_Splatter_01" ID="{5AF7F88A-AFC6-4C93-9F84-2ED1285EB20D}" ShortID="431730764">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect" ID="{5BB2BC02-965B-4E22-B27A-EF36D64932FB}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="18.1945421174474"/>
+										<Property Name="TrimEnd" Type="Real64" Value="21.5928657568413"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="940034233"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect" ID="{5BB2BC02-965B-4E22-B27A-EF36D64932FB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_Blood_Splatter_02" ID="{16332A91-1C99-4E10-B3D6-55F45AAAE6D9}" ShortID="677042892">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect" ID="{20E0182C-DDB5-40D9-A1B4-CF04E0B5D181}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="24.606506445282"/>
+										<Property Name="TrimEnd" Type="Real64" Value="27.4286464284249"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="854910676"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect" ID="{20E0182C-DDB5-40D9-A1B4-CF04E0B5D181}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_Blood_Splatter_03" ID="{C7DB8F16-6478-472C-BE79-367ECC9EB551}" ShortID="183589240">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect" ID="{F33E7B47-B5D6-4B38-B974-7B0E37594990}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="33.0414169840824"/>
+										<Property Name="TrimEnd" Type="Real64" Value="34.8787723315203"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="56607945"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect" ID="{F33E7B47-B5D6-4B38-B974-7B0E37594990}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_Blood_Splatter_04" ID="{02D15FE6-D1C1-4E43-896C-603BD4252C13}" ShortID="1045499594">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect" ID="{752AB4A8-6565-4F20-8735-3EB0C5BD48A9}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="35.6570460884527"/>
+										<Property Name="TrimEnd" Type="Real64" Value="38.4650248729983"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="280749937"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect" ID="{752AB4A8-6565-4F20-8735-3EB0C5BD48A9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="SFX_Typewriter_RND" ID="{2C24DB4B-356B-4750-BBF0-02EBBCFD585C}" ShortID="1021826391">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="2"/>
+						<Property Name="Color" Type="int16" Value="3"/>
+						<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Typewriter" ID="{1657837C-D0B9-45DB-9296-53411F66F104}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="SFX_Typewriter_02" ID="{F00CDB5A-03D9-4607-9FA6-C1589704FF25}" ShortID="827472142">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="typewriter-typing-68696" ID="{92A8FD56-E979-43D7-A522-CFCA98918D7F}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="2.44011236422509"/>
+										<Property Name="TrimEnd" Type="Real64" Value="2.48559132207534"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>typewriter-typing-68696.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="982516367"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="typewriter-typing-68696" ID="{92A8FD56-E979-43D7-A522-CFCA98918D7F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_Typewriter_01" ID="{8365D9FE-BBE6-4495-A080-01A88BA75756}" ShortID="740465064">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="typewriter-typing-68696" ID="{E2A6BA1A-095F-476B-B9AA-E2D43BFD22FC}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.18601559326438"/>
+										<Property Name="TrimEnd" Type="Real64" Value="1.27147434077664"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>typewriter-typing-68696.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="431402020"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="typewriter-typing-68696" ID="{E2A6BA1A-095F-476B-B9AA-E2D43BFD22FC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_Typewriter_05" ID="{64493964-6F3D-40BB-9ACD-1090AECB35C3}" ShortID="501102123">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="typewriter-typing-68696" ID="{3012803A-C78E-4FE0-8DDC-478A19905D70}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="23.2202179555119"/>
+										<Property Name="TrimEnd" Type="Real64" Value="23.4168752445401"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>typewriter-typing-68696.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="560684185"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="typewriter-typing-68696" ID="{3012803A-C78E-4FE0-8DDC-478A19905D70}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_Typewriter_03" ID="{3B98EB43-A602-41EF-AEE4-35DEF6E83A49}" ShortID="996310646">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="typewriter-typing-68696" ID="{B02A616A-5D59-4DF1-93D3-2B00D43E0AFF}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="2.71355574383427"/>
+										<Property Name="TrimEnd" Type="Real64" Value="2.83751624169826"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>typewriter-typing-68696.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="674002588"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="typewriter-typing-68696" ID="{B02A616A-5D59-4DF1-93D3-2B00D43E0AFF}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_Typewriter_04" ID="{CE0B1BC1-5BC7-4241-AA9D-C18557A4F49F}" ShortID="596492473">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="typewriter-typing-68696" ID="{813349FE-A3F5-4D55-AB02-AB650F98A2F7}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="6.1764868972097"/>
+										<Property Name="TrimEnd" Type="Real64" Value="6.28383179446514"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>typewriter-typing-68696.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="446501376"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="typewriter-typing-68696" ID="{813349FE-A3F5-4D55-AB02-AB650F98A2F7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_Typewriter_06" ID="{CCE502ED-96F1-4C53-8A81-BE5FA568547E}" ShortID="1007276398">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="typewriter-typing-68696" ID="{91F95E6C-AC36-40E1-9B4C-76AFB3C02E7B}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="12.1453996585924"/>
+										<Property Name="TrimEnd" Type="Real64" Value="12.2576418254942"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>typewriter-typing-68696.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="833347506"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="typewriter-typing-68696" ID="{91F95E6C-AC36-40E1-9B4C-76AFB3C02E7B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<ActorMixer Name="SFX_Message_Teleport" ID="{05C5F8FA-F8E0-415F-A805-63D1A4631A97}" ShortID="552234175">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="14"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-6</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Message_Teleport" ID="{44272B2E-C4BA-40A1-BA66-D994EB650EC2}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="SFX_Message_Teleport" ID="{2CB514D7-212E-4606-9A99-E16F7A69CB2F}" ShortID="111289498">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="ESM_Ambient_Game_Puzzle_Portal_Close_1_Teleportation_Magic_Wizard_Technology" ID="{0FB081AA-0C41-4FB6-93C6-10479B7C8A7F}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.371741141564208"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>ESM_Ambient_Game_Puzzle_Portal_Close_1_Teleportation_Magic_Wizard_Technology.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="71192034"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="ESM_Ambient_Game_Puzzle_Portal_Close_1_Teleportation_Magic_Wizard_Technology" ID="{0FB081AA-0C41-4FB6-93C6-10479B7C8A7F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</ActorMixer>
+				<ActorMixer Name="SFX_Sax_Shot" ID="{C7E24D0F-DFB2-407B-8B78-CEAAB1175FFE}" ShortID="412156076">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="GunshotMachineGun_BW_56657" ID="{5E7A76B7-ECCC-4A8B-B5BE-449072D72D06}" ShortID="1023720727">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="GunshotMachineGun_BW_56657" ID="{42BBEC60-78AE-45D8-9EA8-51D881268D2B}">
+									<Language>SFX</Language>
+									<AudioFile>GunshotMachineGun_BW.56657.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="696808037"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="GunshotMachineGun_BW_56657" ID="{42BBEC60-78AE-45D8-9EA8-51D881268D2B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</ActorMixer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

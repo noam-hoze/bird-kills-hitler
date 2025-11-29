@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{4A1D12BE-B356-47F0-9CF6-9EE29A567908}" SchemaVersion="123">
+	<AudioObjects>
+		<WorkUnit Name="Dialogue" ID="{4A1D12BE-B356-47F0-9CF6-9EE29A567908}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="VO" ID="{0D6E249F-CDAD-49D9-A502-277E5789C525}" ShortID="785025143">
+					<ChildrenList>
+						<ActorMixer Name="VO_Hitler_Shouts" ID="{03D0F891-F1F3-46AC-99EB-DA53B6AB1FC6}" ShortID="796123924">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="10"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="UserAuxSendVolume0" Type="Real64">
+									<ValueList>
+										<Value>-16</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="VO__Hitler_Shout_02" ID="{A2465329-1AF1-46C0-AD83-5EF4DBC3C352}" ShortID="719899087">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="IsVoice" Type="bool" Value="True"/>
+										<Property Name="OverridePositioning" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>11</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+										</Reference>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="_ Vocal-1-1" ID="{F594D119-3E92-43D9-B8C5-6B14C0D874AD}">
+											<Language>English(US)</Language>
+											<AudioFile>_ Vocal-1-1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="849894880"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="_ Vocal-1-1" ID="{F594D119-3E92-43D9-B8C5-6B14C0D874AD}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="VO_Hitler_Shout_01" ID="{13B373DD-1EE1-49AD-AEBB-F761742F89D5}" ShortID="697689022">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="Color" Type="int16" Value="10"/>
+										<Property Name="IsVoice" Type="bool" Value="True"/>
+										<Property Name="OverrideColor" Type="bool" Value="True"/>
+										<Property Name="OverridePositioning" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>12</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+										</Reference>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="_ Vocal-1" ID="{A7D59402-7A19-4999-BB20-611FA3393A91}">
+											<Language>English(US)</Language>
+											<AudioFile>_ Vocal-1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="750306237"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="_ Vocal-1" ID="{A7D59402-7A19-4999-BB20-611FA3393A91}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="VO_Hitler_Shout_03" ID="{3945F0E4-852E-4521-AD49-5D199B5CAC23}" ShortID="551269895">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="IsVoice" Type="bool" Value="True"/>
+										<Property Name="OverridePositioning" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>12</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+										</Reference>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="_ Vocal-2" ID="{3F2C4CBC-51EA-499A-A34C-9876C8267889}">
+											<Language>English(US)</Language>
+											<AudioFile>_ Vocal-2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="22621026"/>
+											</MediaIDList>
+										</AudioFileSource>
+										<AudioFileSource Name="_1" ID="{BE066201-86C9-4DA1-92CB-D3B78C939172}">
+											<Language>English(US)</Language>
+											<AudioFile>_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="474789023"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="_1" ID="{BE066201-86C9-4DA1-92CB-D3B78C939172}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</ActorMixer>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>
