@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{031F3329-BFD3-46E5-9436-0033F99CC513}" SchemaVersion="123">
-	<AudioObjects>
+<WwiseDocument Type="WorkUnit" ID="{031F3329-BFD3-46E5-9436-0033F99CC513}" SchemaVersion="133">
+	<Containers>
 		<WorkUnit Name="Amb" ID="{031F3329-BFD3-46E5-9436-0033F99CC513}" PersistMode="Standalone">
 			<ChildrenList>
-				<ActorMixer Name="AMB_Weather" ID="{48711D34-0186-47A1-A2EE-5692BEB339EC}" ShortID="1046586380">
+				<PropertyContainer Name="AMB_Weather" ID="{48711D34-0186-47A1-A2EE-5692BEB339EC}" ShortID="1046586380">
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -134,7 +134,7 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
-						<ActorMixer Name="AMB_Weather_Rain" ID="{2B7E1719-B057-4A2F-B2AD-29F076BD7E7A}" ShortID="929608612">
+						<PropertyContainer Name="AMB_Weather_Rain" ID="{2B7E1719-B057-4A2F-B2AD-29F076BD7E7A}" ShortID="929608612">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -177,9 +177,8 @@
 							</ChildrenList>
 							<ObjectLists>
 								<ObjectList Name="RTPC">
-									<Reference>
-										<Local>
-											<RTPC Name="" ID="{DDC5C2AB-5437-44DB-B0FA-81C64AF03BC8}" ShortID="376525252">
+									
+								<RTPC Name="" ID="{DDC5C2AB-5437-44DB-B0FA-81C64AF03BC8}" ShortID="376525252">
 												<PropertyList>
 													<Property Name="PropertyName" Type="string" Value="Volume"/>
 												</PropertyList>
@@ -228,15 +227,12 @@
 														</Custom>
 													</Reference>
 												</ReferenceList>
-											</RTPC>
-										</Local>
-									</Reference>
-								</ObjectList>
+											</RTPC></ObjectList>
 							</ObjectLists>
-						</ActorMixer>
+						</PropertyContainer>
 					</ChildrenList>
-				</ActorMixer>
+				</PropertyContainer>
 			</ChildrenList>
 		</WorkUnit>
-	</AudioObjects>
+	</Containers>
 </WwiseDocument>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}" SchemaVersion="123">
-	<AudioObjects>
+<WwiseDocument Type="WorkUnit" ID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}" SchemaVersion="133">
+	<Containers>
 		<WorkUnit Name="Sfx" ID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}" PersistMode="Standalone">
 			<ChildrenList>
 				<RandomSequenceContainer Name="SFX_Blood_Splatter" ID="{B45F008D-D26E-413D-AB55-63D913FC2E26}" ShortID="1061056477">
@@ -306,7 +306,7 @@
 						</Sound>
 					</ChildrenList>
 				</RandomSequenceContainer>
-				<ActorMixer Name="SFX_Message_Teleport" ID="{05C5F8FA-F8E0-415F-A805-63D1A4631A97}" ShortID="552234175">
+				<PropertyContainer Name="SFX_Message_Teleport" ID="{05C5F8FA-F8E0-415F-A805-63D1A4631A97}" ShortID="552234175">
 					<PropertyList>
 						<Property Name="Color" Type="int16" Value="14"/>
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
@@ -352,8 +352,8 @@
 							</ActiveSourceList>
 						</Sound>
 					</ChildrenList>
-				</ActorMixer>
-				<ActorMixer Name="SFX_Sax_Shot" ID="{C7E24D0F-DFB2-407B-8B78-CEAAB1175FFE}" ShortID="412156076">
+				</PropertyContainer>
+				<PropertyContainer Name="SFX_Sax_Shot" ID="{C7E24D0F-DFB2-407B-8B78-CEAAB1175FFE}" ShortID="412156076">
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -386,8 +386,8 @@
 							</ActiveSourceList>
 						</Sound>
 					</ChildrenList>
-				</ActorMixer>
+				</PropertyContainer>
 			</ChildrenList>
 		</WorkUnit>
-	</AudioObjects>
+	</Containers>
 </WwiseDocument>

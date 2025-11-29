@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{4A1D12BE-B356-47F0-9CF6-9EE29A567908}" SchemaVersion="123">
-	<AudioObjects>
+<WwiseDocument Type="WorkUnit" ID="{4A1D12BE-B356-47F0-9CF6-9EE29A567908}" SchemaVersion="133">
+	<Containers>
 		<WorkUnit Name="Dialogue" ID="{4A1D12BE-B356-47F0-9CF6-9EE29A567908}" PersistMode="Standalone">
 			<ChildrenList>
 				<Folder Name="VO" ID="{0D6E249F-CDAD-49D9-A502-277E5789C525}" ShortID="785025143">
 					<ChildrenList>
-						<ActorMixer Name="VO_Hitler_Shouts" ID="{03D0F891-F1F3-46AC-99EB-DA53B6AB1FC6}" ShortID="796123924">
+						<PropertyContainer Name="VO_Hitler_Shouts" ID="{03D0F891-F1F3-46AC-99EB-DA53B6AB1FC6}" ShortID="796123924">
 							<PropertyList>
 								<Property Name="Color" Type="int16" Value="10"/>
 								<Property Name="OverrideColor" Type="bool" Value="True"/>
@@ -147,10 +147,10 @@
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
-						</ActorMixer>
+						</PropertyContainer>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>
 		</WorkUnit>
-	</AudioObjects>
+	</Containers>
 </WwiseDocument>

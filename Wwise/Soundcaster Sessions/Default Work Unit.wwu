@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{F2867C92-493F-4C57-AD6D-87C784619D08}" SchemaVersion="123">
+<WwiseDocument Type="WorkUnit" ID="{F2867C92-493F-4C57-AD6D-87C784619D08}" SchemaVersion="133">
 	<SoundcasterSessions>
 		<WorkUnit Name="Default Work Unit" ID="{F2867C92-493F-4C57-AD6D-87C784619D08}" PersistMode="Standalone">
 			<ChildrenList>
@@ -30,17 +30,6 @@
 							<Position X="4" Y="1"/>
 						</Module>
 					</ModuleList>
-					<RTPCValueList ShowAll="true">
-						<RTPCValue>
-							<GameParameterRef Name="rainVolumeRTPC" ID="{B61BCE3C-A0A0-4470-9858-0A770DAD5BC1}"/>
-							<Value>5.80969816682138E-318</Value>
-						</RTPCValue>
-					</RTPCValueList>
-					<CurrentStateList ShowAll="true">
-						<CurrentStateRef Name="Music_3" ID="{861D267D-2B4B-4B0B-90B4-E2AD4BDDEE13}"/>
-						<CurrentStateRef Name="Combat" ID="{7DDCDBF0-43D5-4758-8604-C3B7C2E8BE76}"/>
-					</CurrentStateList>
-					<CurrentSwitchList ShowAll="true"/>
 				</SoundcasterSession>
 			</ChildrenList>
 		</WorkUnit>

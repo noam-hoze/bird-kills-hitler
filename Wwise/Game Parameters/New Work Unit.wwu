@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{7971B10C-5EF9-41BB-BFE2-4EF3CE835CFD}" SchemaVersion="123">
+<WwiseDocument Type="WorkUnit" ID="{7971B10C-5EF9-41BB-BFE2-4EF3CE835CFD}" SchemaVersion="133">
 	<GameParameters>
 		<WorkUnit Name="New Work Unit" ID="{7971B10C-5EF9-41BB-BFE2-4EF3CE835CFD}" PersistMode="Standalone">
 			<ChildrenList>

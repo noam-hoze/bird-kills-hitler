@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{5BEB9705-2EDC-4561-8299-B42FBB114239}" SchemaVersion="123">
+<WwiseDocument Type="WorkUnit" ID="{5BEB9705-2EDC-4561-8299-B42FBB114239}" SchemaVersion="133">
 	<Events>
 		<WorkUnit Name="Environment Events" ID="{5BEB9705-2EDC-4561-8299-B42FBB114239}" PersistMode="Standalone">
 			<ChildrenList>

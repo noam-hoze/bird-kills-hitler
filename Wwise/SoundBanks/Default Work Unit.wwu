@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{7A4D76B0-74F5-4163-9F00-6A0CA2BC6E2C}" SchemaVersion="123">
+<WwiseDocument Type="WorkUnit" ID="{7A4D76B0-74F5-4163-9F00-6A0CA2BC6E2C}" SchemaVersion="133">
 	<SoundBanks>
 		<WorkUnit Name="Default Work Unit" ID="{7A4D76B0-74F5-4163-9F00-6A0CA2BC6E2C}" PersistMode="Standalone">
 			<ChildrenList>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{48A67570-2E01-4B76-A2C6-72A1D7CF39C6}" SchemaVersion="123">
-	<AudioObjects>
+<WwiseDocument Type="WorkUnit" ID="{48A67570-2E01-4B76-A2C6-72A1D7CF39C6}" SchemaVersion="133">
+	<Containers>
 		<WorkUnit Name="Default Work Unit" ID="{48A67570-2E01-4B76-A2C6-72A1D7CF39C6}" PersistMode="Standalone"/>
-	</AudioObjects>
+	</Containers>
 </WwiseDocument>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{41FB6F4E-9BFC-4B45-AE2D-1A946CC45C24}" SchemaVersion="123">
+<WwiseDocument Type="WorkUnit" ID="{41FB6F4E-9BFC-4B45-AE2D-1A946CC45C24}" SchemaVersion="133">
 	<Events>
 		<WorkUnit Name="SFX" ID="{41FB6F4E-9BFC-4B45-AE2D-1A946CC45C24}" PersistMode="Standalone">
 			<ChildrenList>

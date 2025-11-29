@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{14988BEE-5CE1-46A1-AC05-067CA3FE726E}" SchemaVersion="123">
+<WwiseDocument Type="WorkUnit" ID="{14988BEE-5CE1-46A1-AC05-067CA3FE726E}" SchemaVersion="133">
 	<ControlSurfaceSessions>
 		<WorkUnit Name="Default Work Unit" ID="{14988BEE-5CE1-46A1-AC05-067CA3FE726E}" PersistMode="Standalone">
 			<ChildrenList>
