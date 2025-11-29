@@ -26633,7 +26633,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1878889524}
-  m_LocalRotation: {x: -0.09130913, y: 0.90795773, z: -0.30771023, w: -0.26942503}
+  m_LocalRotation: {x: -0.091309115, y: 0.90795773, z: -0.3077103, w: -0.26942492}
   m_LocalPosition: {x: 0, y: 8.14, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -29801,6 +29801,11 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: e6903394f751e4bd297a5cc15eea040d,
+      type: 2}
+  bloodSplatterSoundEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 673eac5b6d75d485d842b2d1d12a2cdf,
       type: 2}
   projectilePrefab: {fileID: 8039217772709648041, guid: b3aa7b5c44c3e43f5b1280a353b76c02,
     type: 3}

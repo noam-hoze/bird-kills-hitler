@@ -40,6 +40,9 @@ public class HitlerBehavior : MonoBehaviour
     [Header("Shoot Sound Event")]
     public AK.Wwise.Event shootSoundEvent;
 
+    [Header("Blood Splatter Sound Event")]
+    public AK.Wwise.Event bloodSplatterSoundEvent;
+
     // Health Bar UI
     private float maxHealth = 100f;
     private float currentHealth;
@@ -446,6 +449,13 @@ public class HitlerBehavior : MonoBehaviour
             UpdateHealthBar();
 
             hitParticle.Play();
+            
+            // Play blood splatter sound
+            if (bloodSplatterSoundEvent != null)
+            {
+                bloodSplatterSoundEvent.Post(gameObject);
+            }
+            
             currentState = HitlerState.Hit;
             print("hit");
             navM.velocity = Vector3.zero;
