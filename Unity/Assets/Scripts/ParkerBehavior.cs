@@ -32,6 +32,12 @@ public class ParkerBehavior : MonoBehaviour
     private Color backgroundColor = new Color(0.8f, 0.2f, 0.2f, 0.8f);
     private Color healthBarColor = new Color(0f, 1f, 0f, 1f);  // Pure green
 
+    // Blood effect
+    public ParticleSystem hitParticle;
+    
+    [Header("Blood Splatter Sound Event")]
+    public AK.Wwise.Event bloodSplatterSoundEvent;
+
     // Death sequence components (mirror Hitler's setup)
     public PlayableDirector deathTimeLineAsset;
     public Transform deathCameraPivot;
@@ -248,6 +254,14 @@ public class ParkerBehavior : MonoBehaviour
             Debug.Log("Calling UpdateHealthBar()");
             
             UpdateHealthBar();
+
+            hitParticle.Play();
+            
+            // Play blood splatter sound
+            if (bloodSplatterSoundEvent != null)
+            {
+                bloodSplatterSoundEvent.Post(gameObject);
+            }
 
             // Check for death
             if (currentHealth <= 0)
