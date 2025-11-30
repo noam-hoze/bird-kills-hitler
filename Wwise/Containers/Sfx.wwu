@@ -5,9 +5,13 @@
 			<ChildrenList>
 				<RandomSequenceContainer Name="SFX_Blood_Splatter" ID="{B45F008D-D26E-413D-AB55-63D913FC2E26}" ShortID="1061056477">
 					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="2"/>
 						<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 					</PropertyList>
 					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Blood Splatter Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+						</Reference>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
 						</Reference>
@@ -29,13 +33,13 @@
 								<AudioFileSource Name="Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect" ID="{5BB2BC02-965B-4E22-B27A-EF36D64932FB}">
 									<PropertyList>
 										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="18.1945421174474"/>
-										<Property Name="TrimEnd" Type="Real64" Value="21.5928657568413"/>
+										<Property Name="TrimBegin" Type="Real64" Value="21.4472778531306"/>
+										<Property Name="TrimEnd" Type="Real64" Value="23.2618555703582"/>
 									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Blood-Hits-Sound-Effects-Headshot-Blood-Sound-Effect.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="940034233"/>
+										<MediaID ID="832624854"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
@@ -71,6 +75,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="SFX_Blood_Splatter_03" ID="{C7DB8F16-6478-472C-BE79-367ECC9EB551}" ShortID="183589240">
+							<PropertyList>
+								<Property Name="Pitch" Type="int32">
+									<ValueList>
+										<Value>420</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>

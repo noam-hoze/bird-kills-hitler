@@ -22,7 +22,7 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+									<ObjectRef Name="Blood Splatter Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -45,7 +45,7 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
-											<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+											<ObjectRef Name="Blood Splatter Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
 										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -82,7 +82,7 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
-											<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+											<ObjectRef Name="Blood Splatter Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
 										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -117,7 +117,7 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
-											<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+											<ObjectRef Name="Blood Splatter Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
 										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -181,7 +181,7 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
-											<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+											<ObjectRef Name="Blood Splatter Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
 										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -228,7 +228,7 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
-											<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+											<ObjectRef Name="Blood Splatter Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
 										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -274,7 +274,7 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
-											<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+											<ObjectRef Name="Blood Splatter Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
 										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -326,7 +326,7 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
-											<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+											<ObjectRef Name="Blood Splatter Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
 										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -371,7 +371,7 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
-											<ObjectRef Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+											<ObjectRef Name="Blood Splatter Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
 										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>

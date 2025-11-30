@@ -3,7 +3,7 @@
 	<Attenuations>
 		<WorkUnit Name="Default Work Unit" ID="{520547E5-BEF5-49B8-B9A6-6163861A8850}" PersistMode="Standalone">
 			<ChildrenList>
-				<Attenuation Name="New Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" ShortID="563652302">
+				<Attenuation Name="Blood Splatter Attenuation" ID="{15CD1D58-E3D1-497C-8FA0-CF3454639B7E}" ShortID="563652302">
 					<CurveUsageInfoList>
 						<VolumeDryUsage>
 							<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
@@ -17,6 +17,12 @@
 											<YPos>0</YPos>
 											<Flags>5</Flags>
 											<SegmentShape>Log1</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.60551</XPos>
+											<YPos>-50.47493</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Exp1</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>100</XPos>

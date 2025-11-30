@@ -18,6 +18,10 @@
 							<Position X="1" Y="1"/>
 						</Module>
 						<Module>
+							<ObjectRef Name="SFX_Blood_Splatter" ID="{B45F008D-D26E-413D-AB55-63D913FC2E26}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
+							<Position X="1" Y="4"/>
+						</Module>
+						<Module>
 							<ObjectRef Name="Bird_shoots_phrase_2" ID="{D935B2F1-94A5-4D52-879E-23A0FA7F8F42}" WorkUnitID="{DBBE090C-AC7E-4E31-A7E9-743FA17102CD}"/>
 							<Position X="2" Y="1"/>
 						</Module>
