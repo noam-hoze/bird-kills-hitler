@@ -42,9 +42,19 @@
 				<Event Name="Play_VO_Hitler_Shoot_Shout" ID="{D2C042F6-CE68-4645-83AB-D1A35AE66392}">
 					<ChildrenList>
 						<Action Name="" ID="{17D0D090-A6FD-4AC9-87B3-B0DE119047EA}" ShortID="697372328">
+							<PropertyList>
+								<Property Name="Delay" Type="Real64" Value="0.3"/>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="Hitler_Shoot_shouts" ID="{B938B5B7-57A6-45A2-BB17-42EADA200A66}" WorkUnitID="{4A1D12BE-B356-47F0-9CF6-9EE29A567908}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{164EED7C-2BAE-4A5F-81FF-AD12D267AC06}" ShortID="550879387">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Hand_Swings" ID="{C86C7F19-9872-45E2-8175-EEDE76ED6B8D}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
