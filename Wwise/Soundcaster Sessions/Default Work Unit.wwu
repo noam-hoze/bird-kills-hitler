@@ -10,6 +10,10 @@
 							<Position X="0" Y="1"/>
 						</Module>
 						<Module>
+							<ObjectRef Name="Play_SFX_Footsteps" ID="{102B1742-1294-4298-B247-4C8BAE0922E4}" WorkUnitID="{41FB6F4E-9BFC-4B45-AE2D-1A946CC45C24}"/>
+							<Position X="0" Y="3"/>
+						</Module>
+						<Module>
 							<ObjectRef Name="Play_Rain" ID="{F4C10434-A2AE-4B15-9441-92A06FCE64B6}" WorkUnitID="{5BEB9705-2EDC-4561-8299-B42FBB114239}"/>
 							<Position X="1" Y="0"/>
 						</Module>

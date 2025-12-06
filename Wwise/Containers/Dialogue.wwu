@@ -7,16 +7,19 @@
 					<ChildrenList>
 						<PropertyContainer Name="VO_Hitler_Shouts" ID="{03D0F891-F1F3-46AC-99EB-DA53B6AB1FC6}" ShortID="796123924">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
 								<Property Name="Color" Type="int16" Value="10"/>
-								<Property Name="OverrideColor" Type="bool" Value="True"/>
-								<Property Name="UserAuxSendVolume0" Type="Real64">
+								<Property Name="EnableAttenuation" Type="bool" Value="False"/>
+								<Property Name="ListenerRelativeRouting" Type="bool" Value="False"/>
+								<Property Name="OutputBusVolume" Type="Real64">
 									<ValueList>
-										<Value>-16</Value>
+										<Value>7.5</Value>
 									</ValueList>
 								</Property>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>5</Value>
+										<Value>12</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -28,7 +31,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+									<ObjectRef Name="Dialogue" ID="{18526DC7-12A0-42B8-8379-C2C42098DC57}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -39,7 +42,7 @@
 										<Property Name="OverridePositioning" Type="bool" Value="True"/>
 										<Property Name="Volume" Type="Real64">
 											<ValueList>
-												<Value>11</Value>
+												<Value>12</Value>
 											</ValueList>
 										</Property>
 									</PropertyList>
@@ -149,6 +152,9 @@
 							</ChildrenList>
 						</PropertyContainer>
 						<RandomSequenceContainer Name="Hitler_Shoot_shouts" ID="{B938B5B7-57A6-45A2-BB17-42EADA200A66}" ShortID="87109079">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>

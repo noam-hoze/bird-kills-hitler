@@ -2847,6 +2847,11 @@
 									</ValueList>
 								</Property>
 								<Property Name="Color" Type="int16" Value="5"/>
+								<Property Name="OutputBusVolume" Type="Real64">
+									<ValueList>
+										<Value>12</Value>
+									</ValueList>
+								</Property>
 								<Property Name="OverrideColor" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
@@ -2859,6 +2864,11 @@
 							<PropertyList>
 								<Property Name="Color" Type="int16" Value="19"/>
 								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 						</Bus>
 						<Bus Name="SFX" ID="{07B0FB57-3DAF-4C55-9AC9-92213FDF42BA}">
@@ -2874,6 +2884,7 @@
 								</Bus>
 								<Bus Name="Blood_Splatter" ID="{522B2F1E-8AB4-4983-BF19-78F2EAAD23E6}"/>
 								<Bus Name="Message_Teleport" ID="{44272B2E-C4BA-40A1-BA66-D994EB650EC2}"/>
+								<Bus Name="Footsteps" ID="{6041EA8D-56A8-4DBF-AABE-6BF77345F607}"/>
 							</ChildrenList>
 						</Bus>
 						<Bus Name="Amb" ID="{B80B8B9C-07B0-4FE4-A4B1-3FBAFA345578}">
@@ -2881,6 +2892,11 @@
 								<Property Name="BusVolume" Type="Real64">
 									<ValueList>
 										<Value>-10</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-9</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>

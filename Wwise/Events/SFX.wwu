@@ -36,6 +36,27 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_SFX_Footsteps" ID="{102B1742-1294-4298-B247-4C8BAE0922E4}">
+					<ChildrenList>
+						<Action Name="" ID="{C5A9B616-C88B-4458-A753-B31E95453296}" ShortID="881941837">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Footsteps" ID="{BB8F4F06-BD8A-450F-BC62-435885B64FCE}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{DB8ACBC5-40B7-4FB7-B7AA-C8F71A2038C0}" ShortID="540684663">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="23"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="switch_gravel" ID="{2BB515D8-5DC9-44E2-ABE7-1ADD2ED2E0E4}" WorkUnitID="{66BEE3EE-0707-4FDA-A5A0-BFA76C4D1328}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

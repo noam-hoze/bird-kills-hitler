@@ -96,3 +96,4 @@ public class AttackScript : MonoBehaviour
         fpsController.TopClamp = idleRotClamp;
     }
 }
+

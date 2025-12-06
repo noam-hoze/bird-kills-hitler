@@ -397,7 +397,7 @@
 														</Point>
 														<Point>
 															<XPos>0.001</XPos>
-															<YPos>-0</YPos>
+															<YPos>0</YPos>
 															<Flags>0</Flags>
 															<SegmentShape>Log1</SegmentShape>
 														</Point>
@@ -609,6 +609,328 @@
 						</Sound>
 					</ChildrenList>
 				</RandomSequenceContainer>
+				<SwitchContainer Name="SFX_Footsteps" ID="{BB8F4F06-BD8A-450F-BC62-435885B64FCE}" ShortID="40683024">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="2"/>
+						<Property Name="OutputBusVolume" Type="Real64">
+							<ValueList>
+								<Value>12</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="switch_gravel" ID="{2BB515D8-5DC9-44E2-ABE7-1ADD2ED2E0E4}" WorkUnitID="{66BEE3EE-0707-4FDA-A5A0-BFA76C4D1328}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Footsteps" ID="{6041EA8D-56A8-4DBF-AABE-6BF77345F607}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="switch_group_surface" ID="{915C0EA6-AC37-4392-9584-DC85E3DD9F66}" WorkUnitID="{66BEE3EE-0707-4FDA-A5A0-BFA76C4D1328}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<RandomSequenceContainer Name="SFX_Random_Footsteps_Gravel" ID="{01A13672-427F-45FA-A0F3-ACB7303589B2}" ShortID="753407988">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_Footsteps_Gravel_01" ID="{89B1F3F6-DECD-4CE8-B966-042E3A645854}" ShortID="414097346">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{9FA6BC15-380A-4DA2-9979-C6BC3505B4A1}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.687786286708866"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="720812013"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{9FA6BC15-380A-4DA2-9979-C6BC3505B4A1}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Footsteps_Gravel_02" ID="{98A96FFE-A412-4584-BB65-1541D4C2E143}" ShortID="763097540">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{AC462E52-7E80-4FEE-8569-23ACEBD2058B}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.542324749527463"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.28185802586064"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="848057285"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{AC462E52-7E80-4FEE-8569-23ACEBD2058B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Footsteps_Gravel_03" ID="{327C1F17-854F-4028-B727-AF2C950B4DBD}" ShortID="519876849">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{778734C3-C671-4AF7-901F-EC648C382ABF}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.23255624892605"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.72557827547402"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="244474931"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{778734C3-C671-4AF7-901F-EC648C382ABF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Footsteps_Gravel_04" ID="{A0B416F2-E0B9-407D-A13D-0CDD23519BB7}" ShortID="406127981">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{6C646CD1-70C0-4514-9234-9F128DDCAF02}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.82418324841056"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.4158097748726"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="52533171"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{6C646CD1-70C0-4514-9234-9F128DDCAF02}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Footsteps_Gravel_05" ID="{5FDFBF99-4DC0-4740-878F-B289B6E72A88}" ShortID="778311761">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{22DC046F-94B5-4448-9CC6-C5D14276C32A}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="12.1776557393894"/>
+												<Property Name="TrimEnd" Type="Real64" Value="12.8127651859491"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="540616203"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{22DC046F-94B5-4448-9CC6-C5D14276C32A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Footsteps_Gravel_06" ID="{3446F69A-BDED-486A-95C0-FA406EF66C29}" ShortID="4281001">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{86905414-8F7B-4051-8E7E-1ED8FACAEEAD}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="12.7332783910465"/>
+												<Property Name="TrimEnd" Type="Real64" Value="13.4000255730351"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="162898946"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{86905414-8F7B-4051-8E7E-1ED8FACAEEAD}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Footsteps_Gravel_07" ID="{492D828D-2AAC-4618-995D-16F07C8BEDFC}" ShortID="657648296">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{7242DB09-0555-48AA-B2E5-D25EAA93F2AE}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="14.4558598061467"/>
+												<Property Name="TrimEnd" Type="Real64" Value="14.9518796391134"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="900571410"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{7242DB09-0555-48AA-B2E5-D25EAA93F2AE}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Footsteps_Gravel_08" ID="{C7F0C83E-2206-4A72-897A-95DF4436C94D}" ShortID="159043770">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{FB1CA753-A49A-4342-A075-ED8410A559BD}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="18.6441818384783"/>
+												<Property Name="TrimEnd" Type="Real64" Value="19.4251956651343"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="334229978"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{FB1CA753-A49A-4342-A075-ED8410A559BD}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Footsteps_Gravel_09" ID="{724D2E98-9B8D-48AC-8378-BDCB93F318E4}" ShortID="495996728">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{5EB8FED4-546E-488B-A29A-9D1D7024582E}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="19.4053334596063"/>
+												<Property Name="TrimEnd" Type="Real64" Value="19.9456135757774"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="611226094"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{5EB8FED4-546E-488B-A29A-9D1D7024582E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Footsteps_Gravel_10" ID="{43F6DFB8-76C6-4F65-92A6-948D1EC6C359}" ShortID="366294692">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{4EE0A3C1-2C25-411A-87C2-DF611E582626}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="20.7522974636235"/>
+												<Property Name="TrimEnd" Type="Real64" Value="21.384416034614"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="185252272"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ES_Asphalt, Gravel, Male, Leather Sole, Walk, Scuff - Epidemic Sound" ID="{4EE0A3C1-2C25-411A-87C2-DF611E582626}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="SFX_Random_Footsteps_Gravel" ID="{01A13672-427F-45FA-A0F3-ACB7303589B2}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="switch_gravel" ID="{2BB515D8-5DC9-44E2-ABE7-1ADD2ED2E0E4}"/>
+								<ItemList>
+									<ItemRef Name="SFX_Random_Footsteps_Gravel" ID="{01A13672-427F-45FA-A0F3-ACB7303589B2}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>
