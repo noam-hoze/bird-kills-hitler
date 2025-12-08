@@ -175,19 +175,22 @@ public class HitlerShout : MonoBehaviour
 
     private IEnumerator TVOpenEffectCoroutine()
     {
-        if (tvOpenSound != null && tvOpenSound.IsValid())
-        {
-            tvOpenSound.Post(gameObject);
-        }
-
         float elapsed = 0f;
         Vector3 startScale = new Vector3(0.01f, 0.01f, originalScale.z);
+        bool soundPlayed = false;
         
         while (elapsed < openDuration)
         {
             elapsed += Time.deltaTime;
             float t = elapsed / openDuration;
             float curveValue = openCurve.Evaluate(t);
+            
+            // Play sound after animation starts to be visible
+            if (!soundPlayed && curveValue > 0.1f && tvOpenSound != null && tvOpenSound.IsValid())
+            {
+                tvOpenSound.Post(gameObject);
+                soundPlayed = true;
+            }
             
             frame.transform.localScale = new Vector3(
                 Mathf.Lerp(startScale.x, originalScale.x, curveValue),
@@ -216,20 +219,23 @@ public class HitlerShout : MonoBehaviour
     {
         isClosing = true;
 
-        if (tvCloseSound != null && tvCloseSound.IsValid())
-        {
-            tvCloseSound.Post(gameObject);
-        }
-
         float elapsed = 0f;
         Vector3 startScale = frame.transform.localScale;
         Vector3 endScale = new Vector3(0.01f, 0.01f, originalScale.z);
+        bool soundPlayed = false;
         
         while (elapsed < closeDuration)
         {
             elapsed += Time.deltaTime;
             float t = elapsed / closeDuration;
             float curveValue = closeCurve.Evaluate(t);
+            
+            // Play sound after animation starts to close
+            if (!soundPlayed && curveValue > 0.1f && tvCloseSound != null && tvCloseSound.IsValid())
+            {
+                tvCloseSound.Post(gameObject);
+                soundPlayed = true;
+            }
             
             frame.transform.localScale = new Vector3(
                 Mathf.Lerp(startScale.x, endScale.x, curveValue),

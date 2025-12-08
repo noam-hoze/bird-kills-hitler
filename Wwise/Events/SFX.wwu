@@ -30,7 +30,7 @@
 						<Action Name="" ID="{580D31DA-F7BA-4C1A-896C-648B84D15F15}" ShortID="199134879">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="SFX_Message_Teleport" ID="{2CB514D7-212E-4606-9A99-E16F7A69CB2F}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
+									<ObjectRef Name="SFX_Message_Teleport_Open" ID="{C627954D-7158-47C9-873D-B98C3ED5DAFB}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -45,13 +45,25 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
-						<Action Name="" ID="{DB8ACBC5-40B7-4FB7-B7AA-C8F71A2038C0}" ShortID="540684663">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="23"/>
-							</PropertyList>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_SFX_Message_Teleport_Close" ID="{2DA54238-064B-4AB1-A455-A66AFA242A55}">
+					<ChildrenList>
+						<Action Name="" ID="{5532C7F3-122F-4DB0-890C-B4CC91763373}" ShortID="670580494">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="switch_gravel" ID="{2BB515D8-5DC9-44E2-ABE7-1ADD2ED2E0E4}" WorkUnitID="{66BEE3EE-0707-4FDA-A5A0-BFA76C4D1328}"/>
+									<ObjectRef Name="SFX_Message_Teleport_Close" ID="{257F6F1F-16B9-49E7-8CBF-91E918A23514}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_SFX_Eerie" ID="{13E84CD5-B35E-4F41-A089-C7D1F2ADA8F7}">
+					<ChildrenList>
+						<Action Name="" ID="{A000B0B6-78D4-4D89-BFA6-D2F28C4E538F}" ShortID="323447496">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Eerie" ID="{B3F5B85C-44C9-4684-9F26-79B78E1551FD}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

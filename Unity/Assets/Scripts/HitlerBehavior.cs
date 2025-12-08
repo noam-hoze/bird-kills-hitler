@@ -43,6 +43,9 @@ public class HitlerBehavior : MonoBehaviour
     [Header("Blood Splatter Sound Event")]
     public AK.Wwise.Event bloodSplatterSoundEvent;
 
+    [Header("Eerie Sound Event")]
+    public AK.Wwise.Event eerieSoundEvent;
+
     // Health Bar UI
     private float maxHealth = 100f;
     private float currentHealth;
@@ -89,6 +92,11 @@ public class HitlerBehavior : MonoBehaviour
 
     private bool hasStartedFadeIn = false;
     private bool isGameOver = false;  // Track if Parker is dead
+    
+    // Distance threshold tracking for eerie sound
+    private bool hasTriggered80_90 = false;
+    private bool hasTriggered70_80 = false;
+    private bool hasTriggered60_70 = false;
 
     // Start is called before the first frame update
     void Start()
@@ -216,6 +224,51 @@ public class HitlerBehavior : MonoBehaviour
         if (parkerBehavior != null && parkerBehavior.IsDead())
         {
             isGameOver = true;
+        }
+
+        // Update distance RTPC
+        if (player != null)
+        {
+            float distance = Vector3.Distance(transform.position, player.transform.position);
+            AkSoundEngine.SetRTPCValue("distanceFromHitler", distance, null);
+            Debug.Log($"Distance from Hitler to Parker: {distance:F2} | Current State: {currentState}");
+            
+            // Trigger eerie sound at distance thresholds (approaching Hitler)
+            if (distance >= 80f && distance <= 90f && !hasTriggered80_90)
+            {
+                if (eerieSoundEvent != null)
+                {
+                    eerieSoundEvent.Post(gameObject);
+                }
+                hasTriggered80_90 = true;
+                Debug.Log("Triggered eerie sound at 80-90 distance");
+            }
+            else if (distance >= 70f && distance < 80f && !hasTriggered70_80)
+            {
+                if (eerieSoundEvent != null)
+                {
+                    eerieSoundEvent.Post(gameObject);
+                }
+                hasTriggered70_80 = true;
+                Debug.Log("Triggered eerie sound at 70-80 distance");
+            }
+            else if (distance >= 60f && distance < 70f && !hasTriggered60_70)
+            {
+                if (eerieSoundEvent != null)
+                {
+                    eerieSoundEvent.Post(gameObject);
+                }
+                hasTriggered60_70 = true;
+                Debug.Log("Triggered eerie sound at 60-70 distance");
+            }
+            
+            // Reset triggers if player moves away
+            if (distance > 90f)
+            {
+                hasTriggered80_90 = false;
+                hasTriggered70_80 = false;
+                hasTriggered60_70 = false;
+            }
         }
 
         // Smooth health bar animation

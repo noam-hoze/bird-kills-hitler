@@ -93,23 +93,25 @@ public class TVOpenEffect : MonoBehaviour
     private IEnumerator TVOpenEffectCoroutine()
     {
         isOpening = true;
-
-        // Add a small delay before playing sound
-        yield return new WaitForSeconds(0.01f);
-
-        if (tvOpenSound != null && isSoundReady)
-        {
-            tvOpenSound.Post(gameObject);
-        }
+        Debug.Log("TVOpenEffectCoroutine started");
 
         float elapsed = 0f;
         Vector3 startScale = new Vector3(0.01f, 0.01f, originalScale.z);
+        bool soundPlayed = false;
         
         while (elapsed < openDuration)
         {
             elapsed += Time.deltaTime;
             float t = elapsed / openDuration;
             float curveValue = openCurve.Evaluate(t);
+            
+            // Play sound after animation starts to be visible
+            if (!soundPlayed && curveValue > 0.1f && tvOpenSound != null && tvOpenSound.IsValid())
+            {
+                Debug.Log($"Playing OPEN sound: {tvOpenSound.Name}");
+                tvOpenSound.Post(gameObject);
+                soundPlayed = true;
+            }
             
             transform.localScale = new Vector3(
                 Mathf.Lerp(startScale.x, originalScale.x, curveValue),
@@ -156,21 +158,31 @@ public class TVOpenEffect : MonoBehaviour
     {
         isClosing = true;
         isOpen = false;
-
-        if (tvCloseSound != null && isSoundReady)
+        Debug.Log("TVCloseEffectCoroutine started");
+        Debug.Log($"tvCloseSound null? {tvCloseSound == null}");
+        if (tvCloseSound != null)
         {
-            tvCloseSound.Post(gameObject);
+            Debug.Log($"tvCloseSound name: {tvCloseSound.Name}, IsValid: {tvCloseSound.IsValid()}");
         }
 
         float elapsed = 0f;
         Vector3 startScale = transform.localScale;
         Vector3 endScale = new Vector3(0.01f, 0.01f, originalScale.z);
+        bool soundPlayed = false;
         
         while (elapsed < closeDuration)
         {
             elapsed += Time.deltaTime;
             float t = elapsed / closeDuration;
             float curveValue = closeCurve.Evaluate(t);
+            
+            // Play sound after animation starts to close
+            if (!soundPlayed && curveValue > 0.1f && tvCloseSound != null && tvCloseSound.IsValid())
+            {
+                Debug.Log($"Playing CLOSE sound: {tvCloseSound.Name}");
+                tvCloseSound.Post(gameObject);
+                soundPlayed = true;
+            }
             
             transform.localScale = new Vector3(
                 Mathf.Lerp(startScale.x, endScale.x, curveValue),

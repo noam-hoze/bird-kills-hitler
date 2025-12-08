@@ -9,6 +9,61 @@
 						<Switch Name="switch_concrete" ID="{2B7FABE7-31AC-40E0-9B93-78CDA6A132E7}"/>
 					</ChildrenList>
 				</SwitchGroup>
+				<SwitchGroup Name="hitler_distance_switch" ID="{48BDCC13-1250-46AA-A898-2395F5D62563}">
+					<PropertyList>
+						<Property Name="UseGameParameter" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Switch Name="far" ID="{81C06B5C-3E34-4EA1-B22B-AC63E0370DC0}"/>
+						<Switch Name="mid" ID="{CF2AD9DE-F83C-4E98-B2AB-A376C53BE0A9}"/>
+						<Switch Name="close" ID="{259F2427-135C-4B52-AEAC-A6A46C922031}"/>
+					</ChildrenList>
+					<SwitchOnRTPC>
+						<GameParameterRef Name="distanceFromHitler" ID="{F999960D-2EE8-4593-8E2A-F62AA2038A22}"/>
+						<Curve Name="" ID="{BBE6B539-6D64-479C-A79A-BC4550D7E813}">
+							<PropertyList>
+								<Property Name="Flags" Type="int32" Value="65537"/>
+							</PropertyList>
+							<PointList>
+								<Point>
+									<XPos>0</XPos>
+									<YPos>1</YPos>
+									<Flags>5</Flags>
+								</Point>
+								<Point>
+									<XPos>0.001</XPos>
+									<YPos>0</YPos>
+									<Flags>0</Flags>
+								</Point>
+								<Point>
+									<XPos>60</XPos>
+									<YPos>3</YPos>
+									<Flags>0</Flags>
+								</Point>
+								<Point>
+									<XPos>70</XPos>
+									<YPos>2</YPos>
+									<Flags>0</Flags>
+								</Point>
+								<Point>
+									<XPos>80</XPos>
+									<YPos>1</YPos>
+									<Flags>0</Flags>
+								</Point>
+								<Point>
+									<XPos>90</XPos>
+									<YPos>0</YPos>
+									<Flags>0</Flags>
+								</Point>
+								<Point>
+									<XPos>100</XPos>
+									<YPos>0</YPos>
+									<Flags>37</Flags>
+								</Point>
+							</PointList>
+						</Curve>
+					</SwitchOnRTPC>
+				</SwitchGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</Switches>

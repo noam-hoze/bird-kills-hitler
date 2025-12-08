@@ -22,16 +22,36 @@
 							<Position X="1" Y="1"/>
 						</Module>
 						<Module>
+							<ObjectRef Name="Play_SFX_Footsteps" ID="{102B1742-1294-4298-B247-4C8BAE0922E4}" WorkUnitID="{41FB6F4E-9BFC-4B45-AE2D-1A946CC45C24}"/>
+							<Position X="1" Y="3"/>
+						</Module>
+						<Module>
 							<ObjectRef Name="SFX_Blood_Splatter" ID="{B45F008D-D26E-413D-AB55-63D913FC2E26}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
 							<Position X="1" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_SFX_Message_Teleport_Close" ID="{2DA54238-064B-4AB1-A455-A66AFA242A55}" WorkUnitID="{41FB6F4E-9BFC-4B45-AE2D-1A946CC45C24}"/>
+							<Position X="2" Y="0"/>
 						</Module>
 						<Module>
 							<ObjectRef Name="Bird_shoots_phrase_2" ID="{D935B2F1-94A5-4D52-879E-23A0FA7F8F42}" WorkUnitID="{DBBE090C-AC7E-4E31-A7E9-743FA17102CD}"/>
 							<Position X="2" Y="1"/>
 						</Module>
 						<Module>
+							<ObjectRef Name="Play_Message_Teleport" ID="{8489F44F-5AD1-4B0E-9CC3-FE5F3DC9ADB3}" WorkUnitID="{41FB6F4E-9BFC-4B45-AE2D-1A946CC45C24}"/>
+							<Position X="2" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Message_Teleport" ID="{8489F44F-5AD1-4B0E-9CC3-FE5F3DC9ADB3}" WorkUnitID="{41FB6F4E-9BFC-4B45-AE2D-1A946CC45C24}"/>
+							<Position X="3" Y="0"/>
+						</Module>
+						<Module>
 							<ObjectRef Name="Combat" ID="{E7CEC887-840E-4AC4-B2AC-D02E65B042BB}" WorkUnitID="{DBBE090C-AC7E-4E31-A7E9-743FA17102CD}"/>
 							<Position X="3" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Eerie" ID="{B3F5B85C-44C9-4684-9F26-79B78E1551FD}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
+							<Position X="3" Y="4"/>
 						</Module>
 						<Module>
 							<ObjectRef Name="Stop_All" ID="{A688DA3E-BA64-45B0-B758-5A7186C02697}" WorkUnitID="{DBBE090C-AC7E-4E31-A7E9-743FA17102CD}"/>
