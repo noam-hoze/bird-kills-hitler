@@ -8831,6 +8831,7 @@
 										</MusicSegment>
 										<MusicSegment Name="prefix_2" ID="{250233E4-B7AA-46EB-8195-1CC746982FE4}" ShortID="1024048526">
 											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="2"/>
 												<Property Name="EndPosition" Type="Real64" Value="89846.0137661395"/>
 											</PropertyList>
 											<ReferenceList>
@@ -8842,117 +8843,6 @@
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
-												<MusicTrack Name="bird_perfix_2" ID="{350AAC91-1453-4FA5-99E0-D33D5C60CC7C}" ShortID="617375645">
-													<PropertyList>
-														<Property Name="3DSpatialization" Type="int16" Value="2"/>
-														<Property Name="OverridePositioning" Type="bool" Value="True"/>
-													</PropertyList>
-													<ReferenceList>
-														<Reference Name="Attenuation">
-															<ObjectRef Name="Shot Attenuation" ID="{D15B8662-6970-4667-AC5A-D921F85D7B10}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
-														</Reference>
-														<Reference Name="OutputBus">
-															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-														</Reference>
-														<Reference Name="TransitionRoot">
-															<Custom>
-																<MusicTransition Name="Root" ID="{79FC4C5A-E0E7-436D-9CE1-65E8026A52AD}">
-																	<PropertyList>
-																		<Property Name="IsFolder" Type="bool" Value="True"/>
-																	</PropertyList>
-																	<TransitionInfo/>
-																</MusicTransition>
-															</Custom>
-														</Reference>
-													</ReferenceList>
-													<ChildrenList>
-														<AudioFileSource Name="bird_phrase_2" ID="{2B0A21BC-659F-45E0-9C53-08F347A7C782}">
-															<Language>SFX</Language>
-															<AudioFile>bird_phrase_2.wav</AudioFile>
-															<MediaIDList>
-																<MediaID ID="746253068"/>
-															</MediaIDList>
-														</AudioFileSource>
-													</ChildrenList>
-													<ObjectLists>
-														<ObjectList Name="Sequences">
-															<MusicTrackSequence Name="" ID="{AD8FFFB0-5D95-477F-9227-746BE7379400}">
-																<ObjectLists>
-																	<ObjectList Name="Clips">
-																		<MusicClip Name="bird_phrase_2" ID="{0A3E92D0-EB8A-4E77-B799-DC3E80B3BCA4}">
-																			<PropertyList>
-																				<Property Name="BeginTrimOffset" Type="Real64" Value="236.893696918735"/>
-																				<Property Name="EndTrimOffset" Type="Real64" Value="8582.90746305827"/>
-																				<Property Name="FadeInMode" Type="int16" Value="0"/>
-																				<Property Name="PlayAt" Type="Real64" Value="-236.893696918735"/>
-																			</PropertyList>
-																			<AudioSourceRef Name="bird_phrase_2" ID="{2B0A21BC-659F-45E0-9C53-08F347A7C782}"/>
-																			<PropertyCurveList>
-																				<PropertyCurve PropertyName="Highpass">
-																					<Curve Name="" ID="{F3B52EE7-337A-445C-BA0B-BDF6785C1C2D}">
-																						<PropertyList>
-																							<Property Name="Flags" Type="int32" Value="1"/>
-																						</PropertyList>
-																						<PointList>
-																							<Point>
-																								<XPos>0.23689</XPos>
-																								<YPos>0</YPos>
-																								<Flags>5</Flags>
-																							</Point>
-																							<Point>
-																								<XPos>8.58291</XPos>
-																								<YPos>0</YPos>
-																								<Flags>37</Flags>
-																							</Point>
-																						</PointList>
-																					</Curve>
-																				</PropertyCurve>
-																				<PropertyCurve PropertyName="Lowpass">
-																					<Curve Name="" ID="{BDA1916C-9705-41F0-82E3-748271695CAF}">
-																						<PropertyList>
-																							<Property Name="Flags" Type="int32" Value="1"/>
-																						</PropertyList>
-																						<PointList>
-																							<Point>
-																								<XPos>0.23689</XPos>
-																								<YPos>0</YPos>
-																								<Flags>5</Flags>
-																							</Point>
-																							<Point>
-																								<XPos>8.58291</XPos>
-																								<YPos>0</YPos>
-																								<Flags>37</Flags>
-																							</Point>
-																						</PointList>
-																					</Curve>
-																				</PropertyCurve>
-																				<PropertyCurve PropertyName="Volume">
-																					<Curve Name="" ID="{03C4BF9C-263E-4CAE-8DAA-BC62683E6FE6}">
-																						<PropertyList>
-																							<Property Name="Flags" Type="int32" Value="3"/>
-																						</PropertyList>
-																						<PointList>
-																							<Point>
-																								<XPos>0.23689</XPos>
-																								<YPos>0</YPos>
-																								<Flags>5</Flags>
-																							</Point>
-																							<Point>
-																								<XPos>8.58291</XPos>
-																								<YPos>0</YPos>
-																								<Flags>37</Flags>
-																							</Point>
-																						</PointList>
-																					</Curve>
-																				</PropertyCurve>
-																			</PropertyCurveList>
-																		</MusicClip>
-																	</ObjectList>
-																</ObjectLists>
-															</MusicTrackSequence>
-														</ObjectList>
-													</ObjectLists>
-												</MusicTrack>
 												<MusicTrack Name="wagner_prefix_2" ID="{59EC76C2-C841-4BCF-A799-ECB07221ACA4}" ShortID="694930783">
 													<ReferenceList>
 														<Reference Name="OutputBus">
@@ -8991,63 +8881,6 @@
 																				<Property Name="PlayAt" Type="Real64" Value="1500"/>
 																			</PropertyList>
 																			<AudioSourceRef Name="distance_2_wagner_prefix" ID="{3000E63E-8C8D-498C-BB9B-B2F1E475A2DC}"/>
-																		</MusicClip>
-																	</ObjectList>
-																</ObjectLists>
-															</MusicTrackSequence>
-														</ObjectList>
-													</ObjectLists>
-												</MusicTrack>
-												<MusicTrack Name="gun_shot" ID="{B1384333-E62A-44B1-AA72-32CF522C5D9B}" ShortID="758196771">
-													<PropertyList>
-														<Property Name="3DSpatialization" Type="int16" Value="2"/>
-														<Property Name="OverridePositioning" Type="bool" Value="True"/>
-														<Property Name="Volume" Type="Real64">
-															<ValueList>
-																<Value>6</Value>
-															</ValueList>
-														</Property>
-													</PropertyList>
-													<ReferenceList>
-														<Reference Name="Attenuation">
-															<ObjectRef Name="Shot Attenuation" ID="{D15B8662-6970-4667-AC5A-D921F85D7B10}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
-														</Reference>
-														<Reference Name="OutputBus">
-															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-														</Reference>
-														<Reference Name="TransitionRoot">
-															<Custom>
-																<MusicTransition Name="Root" ID="{DA1461E9-D998-4987-8EB9-FFFE9CFD1997}">
-																	<PropertyList>
-																		<Property Name="IsFolder" Type="bool" Value="True"/>
-																	</PropertyList>
-																	<TransitionInfo/>
-																</MusicTransition>
-															</Custom>
-														</Reference>
-													</ReferenceList>
-													<ChildrenList>
-														<AudioFileSource Name="gun_shot" ID="{A3775948-F591-448E-80FC-B92F7DA69FA1}">
-															<Language>SFX</Language>
-															<AudioFile>gun_shot.wav</AudioFile>
-															<MediaIDList>
-																<MediaID ID="132004820"/>
-															</MediaIDList>
-														</AudioFileSource>
-													</ChildrenList>
-													<ObjectLists>
-														<ObjectList Name="Sequences">
-															<MusicTrackSequence Name="" ID="{EC2749C8-02E5-4B62-A25F-A3F1F3A68CA1}">
-																<ObjectLists>
-																	<ObjectList Name="Clips">
-																		<MusicClip Name="gun_shot" ID="{C26912B1-E5BC-4D0A-A51D-C47D7A7D4542}">
-																			<PropertyList>
-																				<Property Name="EndTrimOffset" Type="Real64" Value="291.583333333333"/>
-																				<Property Name="FadeInMode" Type="int16" Value="0"/>
-																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																				<Property Name="PlayAt" Type="Real64" Value="51.4227366854253"/>
-																			</PropertyList>
-																			<AudioSourceRef Name="gun_shot" ID="{A3775948-F591-448E-80FC-B92F7DA69FA1}"/>
 																		</MusicClip>
 																	</ObjectList>
 																</ObjectLists>
@@ -9130,6 +8963,7 @@
 									<ChildrenList>
 										<MusicSegment Name="prefix_3" ID="{43276FDF-CF83-4884-933B-6D91B6879DB8}" ShortID="982680344">
 											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="2"/>
 												<Property Name="EndPosition" Type="Real64" Value="10015.9736663086"/>
 											</PropertyList>
 											<ReferenceList>
@@ -9141,57 +8975,6 @@
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
-												<MusicTrack Name="bird_prefix_3_" ID="{A607C8A4-0A87-4273-86AB-2E6F91DC71F5}" ShortID="60867312">
-													<PropertyList>
-														<Property Name="3DSpatialization" Type="int16" Value="2"/>
-														<Property Name="OverridePositioning" Type="bool" Value="True"/>
-													</PropertyList>
-													<ReferenceList>
-														<Reference Name="Attenuation">
-															<ObjectRef Name="Shot Attenuation" ID="{D15B8662-6970-4667-AC5A-D921F85D7B10}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
-														</Reference>
-														<Reference Name="OutputBus">
-															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-														</Reference>
-														<Reference Name="TransitionRoot">
-															<Custom>
-																<MusicTransition Name="Root" ID="{7CF11B32-CA98-440B-9565-0F5886AF2022}">
-																	<PropertyList>
-																		<Property Name="IsFolder" Type="bool" Value="True"/>
-																	</PropertyList>
-																	<TransitionInfo/>
-																</MusicTransition>
-															</Custom>
-														</Reference>
-													</ReferenceList>
-													<ChildrenList>
-														<AudioFileSource Name="bird_phrase_3" ID="{D6FB3BDE-5438-4862-98BA-AD4D65179750}">
-															<Language>SFX</Language>
-															<AudioFile>bird_phrase_3.wav</AudioFile>
-															<MediaIDList>
-																<MediaID ID="702614960"/>
-															</MediaIDList>
-														</AudioFileSource>
-													</ChildrenList>
-													<ObjectLists>
-														<ObjectList Name="Sequences">
-															<MusicTrackSequence Name="" ID="{5276764A-4CCF-40D7-90FC-74EB67DFE984}">
-																<ObjectLists>
-																	<ObjectList Name="Clips">
-																		<MusicClip Name="bird_phrase_3" ID="{C83CAFA0-8B06-4EFC-822F-CC74F4EE54EE}">
-																			<PropertyList>
-																				<Property Name="EndTrimOffset" Type="Real64" Value="4069.18367346939"/>
-																				<Property Name="FadeInMode" Type="int16" Value="0"/>
-																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																			</PropertyList>
-																			<AudioSourceRef Name="bird_phrase_3" ID="{D6FB3BDE-5438-4862-98BA-AD4D65179750}"/>
-																		</MusicClip>
-																	</ObjectList>
-																</ObjectLists>
-															</MusicTrackSequence>
-														</ObjectList>
-													</ObjectLists>
-												</MusicTrack>
 												<MusicTrack Name="wagner_prefix_3" ID="{441604D0-B0E9-45A2-847E-21B516561DDD}" ShortID="642345569">
 													<ReferenceList>
 														<Reference Name="Conversion">
@@ -9308,6 +9091,7 @@
 												<MusicTrack Name="gun_shot" ID="{29E58CA8-BA4D-4E42-8F02-717DB145F59A}" ShortID="833064634">
 													<PropertyList>
 														<Property Name="3DSpatialization" Type="int16" Value="2"/>
+														<Property Name="OverrideOutput" Type="bool" Value="True"/>
 														<Property Name="OverridePositioning" Type="bool" Value="True"/>
 														<Property Name="Volume" Type="Real64">
 															<ValueList>
@@ -9320,7 +9104,7 @@
 															<ObjectRef Name="Shot Attenuation" ID="{D15B8662-6970-4667-AC5A-D921F85D7B10}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
 														</Reference>
 														<Reference Name="OutputBus">
-															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+															<ObjectRef Name="3D" ID="{40B40A86-F6B5-4B4F-BA39-47B670F7DB5C}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
 														</Reference>
 														<Reference Name="TransitionRoot">
 															<Custom>

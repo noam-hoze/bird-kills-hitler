@@ -983,6 +983,177 @@
 						</GroupingList>
 					</GroupingInfo>
 				</SwitchContainer>
+				<SwitchContainer Name="SFX_Parkers_Shots" ID="{68D104B8-6D22-4D38-B678-BFC0392A06A4}" ShortID="222149765">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="None" ID="{C86F5FB1-7227-4E7E-A0C1-A4196DBB599D}" WorkUnitID="{8F45B4D6-BBB4-429F-9979-976E2B783212}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="music" ID="{D8A21634-151A-47D6-AE6B-94FAC3CE7FD5}" WorkUnitID="{8F45B4D6-BBB4-429F-9979-976E2B783212}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<BlendContainer Name="Music_2" ID="{067B7559-2D28-43E0-A33C-2D793B9E04D2}" ShortID="555493222">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
+								<Property Name="OverridePositioning" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Shot Attenuation" ID="{D15B8662-6970-4667-AC5A-D921F85D7B10}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="bird_prefix_2" ID="{10DBA384-7A36-4AC2-BA2C-AFD1F6876880}" ShortID="717798106">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="bird_phrase_2" ID="{D8FD945F-6DDF-4CFB-B2C0-F33E536458CC}">
+											<Language>SFX</Language>
+											<AudioFile>bird_phrase_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="375620988"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="bird_phrase_2" ID="{D8FD945F-6DDF-4CFB-B2C0-F33E536458CC}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="gun_shot" ID="{969BCC9D-C2FC-415D-87B2-36F48B3FB209}" ShortID="81776584">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="gun_shot" ID="{42C33594-3451-439D-84F6-1E9ACCB9823D}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>gun_shot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="282606785"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="gun_shot" ID="{42C33594-3451-439D-84F6-1E9ACCB9823D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</BlendContainer>
+						<BlendContainer Name="Music_3" ID="{12D3EC0C-7A0F-4484-8365-B6D231570A93}" ShortID="942854469">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
+								<Property Name="OverridePositioning" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Shot Attenuation" ID="{D15B8662-6970-4667-AC5A-D921F85D7B10}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="bird_phrase_3" ID="{9FE77BA9-3023-4457-ACF6-B828C9C19C41}" ShortID="221800968">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="bird_phrase_3" ID="{ECBE0DCD-0839-40AC-A446-2C9C3E81F059}">
+											<Language>SFX</Language>
+											<AudioFile>bird_phrase_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="276591322"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="bird_phrase_3" ID="{ECBE0DCD-0839-40AC-A446-2C9C3E81F059}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="gun_shot" ID="{5CCA149C-B91C-41F7-8BF2-B8531B509079}" ShortID="418715982">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="gun_shot" ID="{A8785A38-C195-44C5-A007-839E23A168A0}">
+											<Language>SFX</Language>
+											<AudioFile>gun_shot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="282606785"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="gun_shot" ID="{A8785A38-C195-44C5-A007-839E23A168A0}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</BlendContainer>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="Music_3" ID="{12D3EC0C-7A0F-4484-8365-B6D231570A93}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Music_2" ID="{067B7559-2D28-43E0-A33C-2D793B9E04D2}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Music_3" ID="{861D267D-2B4B-4B0B-90B4-E2AD4BDDEE13}"/>
+								<ItemList>
+									<ItemRef Name="Music_3" ID="{12D3EC0C-7A0F-4484-8365-B6D231570A93}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Music_2" ID="{4C46E9CC-0F13-4BE8-97CD-49000F876979}"/>
+								<ItemList>
+									<ItemRef Name="Music_2" ID="{067B7559-2D28-43E0-A33C-2D793B9E04D2}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

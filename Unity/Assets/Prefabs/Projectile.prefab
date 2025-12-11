@@ -4926,6 +4926,8 @@ GameObject:
   - component: {fileID: 8039217772709648043}
   - component: {fileID: 8039217772709648044}
   - component: {fileID: -225480749857897022}
+  - component: {fileID: 8219085837945294230}
+  - component: {fileID: 5188116655622945409}
   m_Layer: 0
   m_Name: Projectile
   m_TagString: Projectile
@@ -4993,3 +4995,49 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   particle: {fileID: 2952026026069454426}
+--- !u!114 &8219085837945294230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8039217772709648041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83184fa7ce61e470b8e2ef98dd513e73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  detectPhrase1:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: f58214be1da9348489f910a5ca91a715,
+      type: 2}
+  detectPhrase2:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 23e6164f283a548018d8946f89e5fb80,
+      type: 2}
+--- !u!114 &5188116655622945409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8039217772709648041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d22cfc5d13349949b6aa640c372ea5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_listeners:
+    initialListenerList: []
+    useDefaultListeners: 1
+  isEnvironmentAware: 1
+  isStaticObject: 0
+  usePositionOffsetData: 0
+  m_positionOffsetData:
+    KeepMe: 0
+    positionOffset: {x: 0, y: 0, z: 0}
+  scalingFactor: 1
+  m_posOffsetData: {fileID: 0}
+  listenerMask: 1

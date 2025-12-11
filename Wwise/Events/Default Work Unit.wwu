@@ -102,6 +102,13 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
+						<Action Name="" ID="{7F77D54F-BF7A-46C5-A382-041635A802DE}" ShortID="586059535">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Parkers_Shots" ID="{68D104B8-6D22-4D38-B678-BFC0392A06A4}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
 					</ChildrenList>
 				</Event>
 				<Event Name="Bird_shoots_phrase_2" ID="{D935B2F1-94A5-4D52-879E-23A0FA7F8F42}">
@@ -117,6 +124,13 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="Music_3" ID="{861D267D-2B4B-4B0B-90B4-E2AD4BDDEE13}" WorkUnitID="{8F45B4D6-BBB4-429F-9979-976E2B783212}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{3EB080EA-A2B9-4858-96EE-EA6834172456}" ShortID="548042727">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Parkers_Shots" ID="{68D104B8-6D22-4D38-B678-BFC0392A06A4}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

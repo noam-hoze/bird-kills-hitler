@@ -58,6 +58,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_SFX_Parkers_Shots" ID="{BFC5EDA7-A9A6-47D0-AEC3-586E19782153}">
+					<ChildrenList>
+						<Action Name="" ID="{14964D7F-678E-49BD-9B7A-B35E163D65F3}" ShortID="213129732">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Parkers_Shots" ID="{68D104B8-6D22-4D38-B678-BFC0392A06A4}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
