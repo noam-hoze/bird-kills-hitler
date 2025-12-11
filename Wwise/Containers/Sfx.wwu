@@ -331,28 +331,6 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Sound Name="SFX_Message_Teleport_Open" ID="{C627954D-7158-47C9-873D-B98C3ED5DAFB}" ShortID="780117512">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="open_window" ID="{2BAC3C04-CF2D-49A1-BB58-C2DDA7C1C338}">
-									<Language>SFX</Language>
-									<AudioFile>open_window.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="825726635"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="open_window" ID="{2BAC3C04-CF2D-49A1-BB58-C2DDA7C1C338}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
 						<Sound Name="SFX_Message_Teleport_Close" ID="{257F6F1F-16B9-49E7-8CBF-91E918A23514}" ShortID="976175493">
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -373,6 +351,28 @@
 							</ChildrenList>
 							<ActiveSourceList>
 								<ActiveSource Name="close_window" ID="{CC9E16F8-2D3F-4002-9C5F-CEC3040A8C89}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFX_Message_Teleport_Open" ID="{5AD92392-F4F4-4952-83F4-44A35BFC6737}" ShortID="901385774">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="open_window_new" ID="{755D3A88-A5E0-4D3D-ABFC-5596A522B085}">
+									<Language>SFX</Language>
+									<AudioFile>open_window_new.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="370580351"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="open_window_new" ID="{755D3A88-A5E0-4D3D-ABFC-5596A522B085}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
 					</ChildrenList>
@@ -978,220 +978,6 @@
 								<SwitchRef Name="switch_gravel" ID="{2BB515D8-5DC9-44E2-ABE7-1ADD2ED2E0E4}"/>
 								<ItemList>
 									<ItemRef Name="SFX_fs_gravel" ID="{3735744A-D2BB-4188-B8EB-864ECB281C01}"/>
-								</ItemList>
-							</Grouping>
-						</GroupingList>
-					</GroupingInfo>
-				</SwitchContainer>
-				<SwitchContainer Name="SFX_Eerie" ID="{B3F5B85C-44C9-4684-9F26-79B78E1551FD}" ShortID="784110603">
-					<ReferenceList>
-						<Reference Name="Conversion">
-							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
-						</Reference>
-						<Reference Name="OutputBus">
-							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-						</Reference>
-						<Reference Name="SwitchGroupOrStateGroup">
-							<ObjectRef Name="hitler_distance_switch" ID="{48BDCC13-1250-46AA-A898-2395F5D62563}" WorkUnitID="{66BEE3EE-0707-4FDA-A5A0-BFA76C4D1328}"/>
-						</Reference>
-					</ReferenceList>
-					<ChildrenList>
-						<Sound Name="ES_Bells, Reversed, Horror - Epidemic Sound" ID="{A0D08103-782C-4A8C-B8EC-D15F629E371D}" ShortID="534575996">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="ES_Bells, Reversed, Horror - Epidemic Sound" ID="{50A3ED27-D4CE-4760-9125-61FD8D1A3872}">
-									<Language>SFX</Language>
-									<AudioFile>ES_Bells, Reversed, Horror - Epidemic Sound.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="788686513"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="ES_Bells, Reversed, Horror - Epidemic Sound" ID="{50A3ED27-D4CE-4760-9125-61FD8D1A3872}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="ES_Horror, Impact, Digital Scream 02 - Epidemic Sound" ID="{B47E9555-6F05-4440-943C-2B454A721DA0}" ShortID="1030157476">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="ES_Horror, Impact, Digital Scream 02 - Epidemic Sound" ID="{4D8DAE58-7290-4EC4-9E12-C3673E5D73A3}">
-									<Language>SFX</Language>
-									<AudioFile>ES_Horror, Impact, Digital Scream 02 - Epidemic Sound.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="518158441"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="ES_Horror, Impact, Digital Scream 02 - Epidemic Sound" ID="{4D8DAE58-7290-4EC4-9E12-C3673E5D73A3}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="ES_Horror, Impact, Nightmare 02 - Epidemic Sound" ID="{F7CCF29D-C217-4735-A72E-C6DEE02449E5}" ShortID="301420366">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="ES_Horror, Impact, Nightmare 02 - Epidemic Sound" ID="{1A59BBA3-1E4A-4017-B6DC-8E400D02DD0D}">
-									<Language>SFX</Language>
-									<AudioFile>ES_Horror, Impact, Nightmare 02 - Epidemic Sound.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="986260034"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="ES_Horror, Impact, Nightmare 02 - Epidemic Sound" ID="{1A59BBA3-1E4A-4017-B6DC-8E400D02DD0D}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="ES_Horror, Metallic Stab, Jumpscare - Epidemic Sound" ID="{FA88BEA4-3502-4157-B55A-47B1335BF48D}" ShortID="738860900">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="ES_Horror, Metallic Stab, Jumpscare - Epidemic Sound" ID="{FADAFEAA-4E99-4207-8CC2-1A789F617AC1}">
-									<Language>SFX</Language>
-									<AudioFile>ES_Horror, Metallic Stab, Jumpscare - Epidemic Sound.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="862024784"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="ES_Horror, Metallic Stab, Jumpscare - Epidemic Sound" ID="{FADAFEAA-4E99-4207-8CC2-1A789F617AC1}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="ES_Horror, Stab, Dark, Scary, Cinematic 01 - Epidemic Sound" ID="{DC30325B-B0B5-45C8-9F3E-E067C0B02F7C}" ShortID="137941345">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="ES_Horror, Stab, Dark, Scary, Cinematic 01 - Epidemic Sound" ID="{AE16D1BD-054F-465A-89EE-CC8E7C48C0BD}">
-									<Language>SFX</Language>
-									<AudioFile>ES_Horror, Stab, Dark, Scary, Cinematic 01 - Epidemic Sound.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="744208090"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="ES_Horror, Stab, Dark, Scary, Cinematic 01 - Epidemic Sound" ID="{AE16D1BD-054F-465A-89EE-CC8E7C48C0BD}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="ES_Impact, Dark, Cinematic, Spooky, Airy - Epidemic Sound" ID="{B5A14E19-F406-4273-9B2B-DC98435F7BAC}" ShortID="591714419">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="ES_Impact, Dark, Cinematic, Spooky, Airy - Epidemic Sound" ID="{E6F45857-95C8-41AC-AC8E-7E9FBD66A141}">
-									<Language>SFX</Language>
-									<AudioFile>ES_Impact, Dark, Cinematic, Spooky, Airy - Epidemic Sound.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="440817048"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="ES_Impact, Dark, Cinematic, Spooky, Airy - Epidemic Sound" ID="{E6F45857-95C8-41AC-AC8E-7E9FBD66A141}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="ES_Swell, Reverse, Horror, Hit - Epidemic Sound" ID="{B1588D31-3062-44A5-8AB7-11C198805996}" ShortID="951459695">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="ES_Swell, Reverse, Horror, Hit - Epidemic Sound" ID="{547674C4-AB4C-40D6-876F-D7D269517036}">
-									<Language>SFX</Language>
-									<AudioFile>ES_Swell, Reverse, Horror, Hit - Epidemic Sound.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="1035166220"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="ES_Swell, Reverse, Horror, Hit - Epidemic Sound" ID="{547674C4-AB4C-40D6-876F-D7D269517036}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-					</ChildrenList>
-					<GroupingInfo>
-						<GroupingBehaviorList>
-							<GroupingBehavior>
-								<ItemRef Name="ES_Bells, Reversed, Horror - Epidemic Sound" ID="{A0D08103-782C-4A8C-B8EC-D15F629E371D}"/>
-							</GroupingBehavior>
-							<GroupingBehavior>
-								<ItemRef Name="ES_Impact, Dark, Cinematic, Spooky, Airy - Epidemic Sound" ID="{B5A14E19-F406-4273-9B2B-DC98435F7BAC}"/>
-							</GroupingBehavior>
-							<GroupingBehavior>
-								<ItemRef Name="ES_Swell, Reverse, Horror, Hit - Epidemic Sound" ID="{B1588D31-3062-44A5-8AB7-11C198805996}"/>
-							</GroupingBehavior>
-							<GroupingBehavior>
-								<ItemRef Name="ES_Horror, Impact, Digital Scream 02 - Epidemic Sound" ID="{B47E9555-6F05-4440-943C-2B454A721DA0}"/>
-							</GroupingBehavior>
-							<GroupingBehavior>
-								<ItemRef Name="ES_Horror, Stab, Dark, Scary, Cinematic 01 - Epidemic Sound" ID="{DC30325B-B0B5-45C8-9F3E-E067C0B02F7C}"/>
-							</GroupingBehavior>
-							<GroupingBehavior>
-								<ItemRef Name="ES_Horror, Impact, Nightmare 02 - Epidemic Sound" ID="{F7CCF29D-C217-4735-A72E-C6DEE02449E5}"/>
-							</GroupingBehavior>
-							<GroupingBehavior>
-								<ItemRef Name="ES_Horror, Metallic Stab, Jumpscare - Epidemic Sound" ID="{FA88BEA4-3502-4157-B55A-47B1335BF48D}"/>
-							</GroupingBehavior>
-						</GroupingBehaviorList>
-						<GroupingList>
-							<Grouping>
-								<SwitchRef Name="close" ID="{259F2427-135C-4B52-AEAC-A6A46C922031}"/>
-								<ItemList>
-									<ItemRef Name="ES_Swell, Reverse, Horror, Hit - Epidemic Sound" ID="{B1588D31-3062-44A5-8AB7-11C198805996}"/>
-								</ItemList>
-							</Grouping>
-							<Grouping>
-								<SwitchRef Name="far" ID="{81C06B5C-3E34-4EA1-B22B-AC63E0370DC0}"/>
-								<ItemList>
-									<ItemRef Name="ES_Horror, Stab, Dark, Scary, Cinematic 01 - Epidemic Sound" ID="{DC30325B-B0B5-45C8-9F3E-E067C0B02F7C}"/>
-								</ItemList>
-							</Grouping>
-							<Grouping>
-								<SwitchRef Name="mid" ID="{CF2AD9DE-F83C-4E98-B2AB-A376C53BE0A9}"/>
-								<ItemList>
-									<ItemRef Name="ES_Horror, Metallic Stab, Jumpscare - Epidemic Sound" ID="{FA88BEA4-3502-4157-B55A-47B1335BF48D}"/>
 								</ItemList>
 							</Grouping>
 						</GroupingList>

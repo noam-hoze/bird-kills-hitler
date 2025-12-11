@@ -30,7 +30,7 @@
 						<Action Name="" ID="{580D31DA-F7BA-4C1A-896C-648B84D15F15}" ShortID="199134879">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="SFX_Message_Teleport_Open" ID="{C627954D-7158-47C9-873D-B98C3ED5DAFB}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
+									<ObjectRef Name="SFX_Message_Teleport_Open" ID="{5AD92392-F4F4-4952-83F4-44A35BFC6737}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -53,17 +53,6 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="SFX_Message_Teleport_Close" ID="{257F6F1F-16B9-49E7-8CBF-91E918A23514}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_SFX_Eerie" ID="{13E84CD5-B35E-4F41-A089-C7D1F2ADA8F7}">
-					<ChildrenList>
-						<Action Name="" ID="{A000B0B6-78D4-4D89-BFA6-D2F28C4E538F}" ShortID="323447496">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SFX_Eerie" ID="{B3F5B85C-44C9-4684-9F26-79B78E1551FD}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

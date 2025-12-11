@@ -50,10 +50,6 @@
 							<Position X="3" Y="1"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="SFX_Eerie" ID="{B3F5B85C-44C9-4684-9F26-79B78E1551FD}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
-							<Position X="3" Y="4"/>
-						</Module>
-						<Module>
 							<ObjectRef Name="Stop_All" ID="{A688DA3E-BA64-45B0-B758-5A7186C02697}" WorkUnitID="{DBBE090C-AC7E-4E31-A7E9-743FA17102CD}"/>
 							<Position X="4" Y="1"/>
 						</Module>
