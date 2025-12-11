@@ -84,18 +84,6 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
-						<Action Name="" ID="{DD1B9DEE-A41F-4CC1-9E6B-6A823FB69F76}" ShortID="499337928">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-								<Property Name="FadeOutCurve" Type="int16" Value="1"/>
-								<Property Name="FadeTime" Type="Real64" Value="0.5"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SFX_Eerie" ID="{18B97D8C-2CFA-4B3F-B325-A076C61FAFE5}" WorkUnitID="{42CCCC69-41B7-4D7B-8590-2EA11D82C34E}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
 					</ChildrenList>
 				</Event>
 				<Event Name="Bird_shoots_phrase_1" ID="{5024AD77-8A34-43E6-9726-91980FE2CC0F}">
