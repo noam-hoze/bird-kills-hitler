@@ -465,6 +465,14 @@ public class HitlerBehavior : MonoBehaviour
 
             if (currentHealth <= 0)
             {
+                if (ParkerBehavior.godModeEnabled)
+                {
+                    Debug.Log("Hitler reached 0 health, but Debug Mode is ON - skipping death.");
+                    currentState = HitlerState.Idle;
+                    navM.enabled = true;
+                    StartCoroutine(LoopAnimationStates());
+                    return;
+                }
                 currentState = HitlerState.Hit;  // Set state to Hit when dead
                 anim.SetInteger("State", 3);
                 navM.enabled = false;

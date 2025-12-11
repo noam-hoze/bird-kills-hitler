@@ -9,6 +9,7 @@ public class ParkerBehavior : MonoBehaviour
 {
     // Add God Mode Flag
     [Header("Debug Settings")]
+    public bool enableDebugMode = false;
     public static bool godModeEnabled = false;
 
     private float maxHealth = 100f;
@@ -84,6 +85,11 @@ public class ParkerBehavior : MonoBehaviour
             canvas.gameObject.SetActive(false);
         }
         isFading = false;
+    }
+
+    void Awake()
+    {
+        godModeEnabled = enableDebugMode;
     }
 
     void Start()
@@ -241,37 +247,34 @@ public class ParkerBehavior : MonoBehaviour
 
     public void TakeDamage(float amount)
     {
-        // Check God Mode flag before applying damage
-        if (!godModeEnabled)
+        Debug.Log($"TakeDamage called with amount: {amount}");
+        Debug.Log($"Before damage - Current Health: {currentHealth}, Max Health: {maxHealth}");
+        
+        float previousHealth = currentHealth;
+        currentHealth = Mathf.Max(0f, currentHealth - amount);
+        
+        Debug.Log($"After damage calculation - Previous Health: {previousHealth}, New Health: {currentHealth}");
+        Debug.Log("Calling UpdateHealthBar()");
+        
+        UpdateHealthBar();
+
+        hitParticle.Play();
+        
+        // Play blood splatter sound
+        if (bloodSplatterSoundEvent != null)
         {
-            Debug.Log($"TakeDamage called with amount: {amount}");
-            Debug.Log($"Before damage - Current Health: {currentHealth}, Max Health: {maxHealth}");
-            
-            float previousHealth = currentHealth;
-            currentHealth = Mathf.Max(0f, currentHealth - amount);
-            
-            Debug.Log($"After damage calculation - Previous Health: {previousHealth}, New Health: {currentHealth}");
-            Debug.Log("Calling UpdateHealthBar()");
-            
-            UpdateHealthBar();
-
-            hitParticle.Play();
-            
-            // Play blood splatter sound
-            if (bloodSplatterSoundEvent != null)
-            {
-                bloodSplatterSoundEvent.Post(gameObject);
-            }
-
-            // Check for death
-            if (currentHealth <= 0)
-            {
-                Die();
-            }
+            bloodSplatterSoundEvent.Post(gameObject);
         }
-        else
+
+        // Check for death
+        if (currentHealth <= 0)
         {
-            Debug.Log("Parker took damage, but God Mode is ON!");
+            if (godModeEnabled)
+            {
+                Debug.Log("Parker reached 0 health, but Debug Mode is ON - skipping death.");
+                return;
+            }
+            Die();
         }
     }
 
