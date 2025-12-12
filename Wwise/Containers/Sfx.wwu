@@ -1154,6 +1154,2272 @@
 						</GroupingList>
 					</GroupingInfo>
 				</SwitchContainer>
+				<BlendContainer Name="SFX_Parker_Phrases" ID="{46CFD0AE-FC14-4CF6-809D-6AF16D3D19DF}" ShortID="656147319">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="2"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Phrase_1" ID="{25EC015E-0427-4000-9BC3-282358479ABE}" ShortID="891158703">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_1_Bus" ID="{625603B4-2D1B-48A3-93F3-41455775750E}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 1" ID="{90BCABE4-DAF5-49D8-BE3C-781EF6A9E992}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="680654784"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 1" ID="{90BCABE4-DAF5-49D8-BE3C-781EF6A9E992}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_2" ID="{402306F2-01A5-4560-8BA9-9043C3437E92}" ShortID="101972789">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_2_Bus" ID="{1BBF37B1-B9D6-41EE-92D4-028051A62B5F}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 2" ID="{DC74A8A5-258D-4F1D-A62D-8D0765D7BE5A}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="848209743"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 2" ID="{DC74A8A5-258D-4F1D-A62D-8D0765D7BE5A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_3" ID="{D9B414B0-ACD6-4726-B3ED-34B0683B68EF}" ShortID="818021399">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_3_Bus" ID="{F1E2C453-A294-4B0D-937D-8CE6E900733D}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 3" ID="{7D7630DF-D9C2-4FFC-B00D-11D759507B10}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="274653238"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 3" ID="{7D7630DF-D9C2-4FFC-B00D-11D759507B10}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_4" ID="{B8B0BD38-31BD-4412-8A0E-99AFD4AFCBEE}" ShortID="532119027">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_4_Bus" ID="{3A8D4E63-7662-41C1-B2BC-E7052FF618C4}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 4" ID="{7CFBA4E9-DD0A-463E-937C-55F1A57F94AA}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="530480921"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 4" ID="{7CFBA4E9-DD0A-463E-937C-55F1A57F94AA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_5" ID="{064DB99B-2362-4E96-BF37-3BC12BB6D608}" ShortID="275139538">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_5_Bus" ID="{0134FACE-8B44-4DFF-8A15-41DC9B00A99B}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 5" ID="{AD55F048-8ED2-4633-A4DC-3002C006ECCB}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 5.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1033010899"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 5" ID="{AD55F048-8ED2-4633-A4DC-3002C006ECCB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_6" ID="{D16F7770-271A-4DEC-887E-F44B5F689D31}" ShortID="119479560">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_6_Bus" ID="{80BB4711-E775-4145-B41B-66021CDFC421}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 6" ID="{E65771E9-FD75-413E-930E-DE62F51D58DA}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 6.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="971321692"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 6" ID="{E65771E9-FD75-413E-930E-DE62F51D58DA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_7" ID="{BA115D48-53FF-4C1C-83FB-B033C2775AD2}" ShortID="2873651">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_7_Bus" ID="{E83801C9-0D1F-4DCF-A89E-7D58936D09CB}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 7" ID="{B79031AC-6874-46C2-8EB8-866ADA63253F}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 7.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="683606121"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 7" ID="{B79031AC-6874-46C2-8EB8-866ADA63253F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_8" ID="{B9C5BF0E-ABA2-4A76-AAE8-67BE359ED533}" ShortID="714233739">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_8_Bus" ID="{09FC3AEE-F2A6-4203-8194-563121247CC4}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 8" ID="{F99C057B-28C0-4A97-A2DE-6469420AE67B}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 8.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="410453035"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 8" ID="{F99C057B-28C0-4A97-A2DE-6469420AE67B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_9" ID="{E220579F-494B-4134-826D-B146EF749373}" ShortID="687239909">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_9_Bus" ID="{0E150C78-0546-4840-8897-0C1F09E2752C}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 9" ID="{1E1658D9-695D-47B9-A816-8774C9721E81}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 9.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="998351196"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 9" ID="{1E1658D9-695D-47B9-A816-8774C9721E81}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_10" ID="{0A3F02FD-BAF9-4E54-9306-D8D1D4A4BCA6}" ShortID="73294677">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_10_Bus" ID="{6968CA74-793C-4D79-BF4C-00A6B7E6C7DF}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 10" ID="{75D29529-6E91-442A-B31B-794AAAFCC374}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 10.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="443624718"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 10" ID="{75D29529-6E91-442A-B31B-794AAAFCC374}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_11" ID="{DD0674D0-46AA-46D0-B35A-F7AB58C5D13B}" ShortID="522248121">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_11_Bus" ID="{8827C193-C605-46A4-826D-580F8F19415C}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 11" ID="{08A124E1-4AE3-4EF8-89C6-F5E4A28C7EAF}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 11.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="954285632"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 11" ID="{08A124E1-4AE3-4EF8-89C6-F5E4A28C7EAF}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_12" ID="{3C49E3EF-77D3-4599-A39B-990B3347CA69}" ShortID="321050352">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_12_Bus" ID="{8BAC750F-A342-4BC0-AED0-3F5BD005E693}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 12" ID="{6031F1EF-8411-4BE4-9458-8AB8BC5C4D11}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 12.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="536176714"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 12" ID="{6031F1EF-8411-4BE4-9458-8AB8BC5C4D11}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_13" ID="{447ACF6A-3211-4787-9BDE-053C3FA95822}" ShortID="707636637">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_13_Bus" ID="{C814FCFB-C4A8-4744-99A4-10A3B9C99ED1}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 13" ID="{44D894FD-F881-497C-85FD-29E03C908C12}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 13.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="447997660"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 13" ID="{44D894FD-F881-497C-85FD-29E03C908C12}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_14" ID="{42EBAD5D-42CE-4D1E-8922-3C6CB3FFC0D8}" ShortID="715577609">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_14_Bus" ID="{2C37AE58-AD46-4945-B7DF-FF209C61BE24}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 14" ID="{758D707E-E2DF-4CEA-BDA6-8563C029687B}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 14.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="175192425"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 14" ID="{758D707E-E2DF-4CEA-BDA6-8563C029687B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_15" ID="{1393AD06-A6D8-4F69-A67D-291588DDB1D0}" ShortID="274373688">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_15_Bus" ID="{D71827FD-AB68-4BA0-93CF-8FB516665ABE}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 15" ID="{7D9092C5-AC17-4F63-8260-D0EA9486F53C}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 15.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1025965133"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 15" ID="{7D9092C5-AC17-4F63-8260-D0EA9486F53C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_16" ID="{A855EBCA-148C-4E11-9EDE-43B7E3B67500}" ShortID="499437890">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_16_Bus" ID="{ED851113-945E-4463-9B27-AF28B3C0420B}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 16" ID="{0DD1DEB2-A3C9-4E00-984C-5940E2227C9C}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 16.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1020643838"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 16" ID="{0DD1DEB2-A3C9-4E00-984C-5940E2227C9C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_17" ID="{64895ED8-4584-4166-974D-3D89BDB42EB0}" ShortID="411133600">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_17_Bus" ID="{9104566F-9D46-4409-A5F7-C4FD9D90596B}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 17" ID="{3C831D0B-4248-44D8-8685-4749FA9E7863}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 17.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1061867532"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 17" ID="{3C831D0B-4248-44D8-8685-4749FA9E7863}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_18" ID="{3EE1B234-D096-445E-8151-5C3C8190FC0A}" ShortID="710609009">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_18_Bus" ID="{9718DFCB-5BF2-4843-812E-AC0D14B14574}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 18" ID="{594CCEBE-B662-4FAF-951A-A43FE1986DD2}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 18.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="826058795"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 18" ID="{594CCEBE-B662-4FAF-951A-A43FE1986DD2}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_19" ID="{DF825C63-AF9E-4EAF-AE82-0E16BA078823}" ShortID="282507050">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_19_Bus" ID="{F1F94B8A-FFA7-4999-9F14-0CF88F03546D}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 19" ID="{A7BDEDCD-DC07-40F8-91D9-FF3BE78A05C4}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 19.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="23939584"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 19" ID="{A7BDEDCD-DC07-40F8-91D9-FF3BE78A05C4}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_20" ID="{CE239528-C3EF-4462-A862-FBA62C3969CE}" ShortID="53804701">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_20_Bus" ID="{4824CAC3-0907-4FF0-88AE-4681AC078097}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 20" ID="{0EB6F198-4EFC-44B2-AC4C-2680DFF87536}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 20.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="354721962"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 20" ID="{0EB6F198-4EFC-44B2-AC4C-2680DFF87536}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_21" ID="{7832E697-46B2-4C09-ABE0-31ACD43438E4}" ShortID="434836934">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_21_Bus" ID="{F3A01D59-70CD-4813-81B7-CDBFFE2C7745}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 21" ID="{4C4A71BE-6E5D-4850-89DD-CF8D27DE3CDF}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 21.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1037679109"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 21" ID="{4C4A71BE-6E5D-4850-89DD-CF8D27DE3CDF}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_22" ID="{B77596C7-7B73-452C-97E2-B2012A9B63AD}" ShortID="418800379">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_22_Bus" ID="{DF16F3D9-DAA9-4B75-B466-6ED15CE368F6}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 22" ID="{F41F69EE-43C8-4924-B36E-86AA39E1582D}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 22.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="232419818"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 22" ID="{F41F69EE-43C8-4924-B36E-86AA39E1582D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_23" ID="{1ADFC40D-F872-49E6-B35F-EC6BBD51D08D}" ShortID="420130504">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_23_Bus" ID="{961F270A-7F3C-49BC-94A0-CFBDC1683423}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 23" ID="{FA4DB25C-D4A6-4DA2-92CC-0539C0EC5FEB}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 23.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="243817262"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 23" ID="{FA4DB25C-D4A6-4DA2-92CC-0539C0EC5FEB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_24" ID="{4823A4F4-BFB6-4BA5-A559-67B219412E63}" ShortID="852985889">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_24_Bus" ID="{40A0B337-1E61-4013-81A9-FBD297E3E3BC}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 24" ID="{0C854065-FD29-4BA2-AEAC-290D918AB3EE}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 24.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="308277368"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 24" ID="{0C854065-FD29-4BA2-AEAC-290D918AB3EE}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_25" ID="{8187A499-2DD7-40FB-A75F-A32971848461}" ShortID="450884492">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_25_Bus" ID="{A636101D-D0F7-4C5B-B2B3-971F5D01FFF8}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 25" ID="{A80F6A13-DA5F-4525-8757-785F384D02F7}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 25.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="134305704"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 25" ID="{A80F6A13-DA5F-4525-8757-785F384D02F7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_26" ID="{E4F6CB42-7A14-4A9F-9FF6-94D1C9A75607}" ShortID="974850755">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_26_Bus" ID="{52633F06-F706-41EF-A610-6F708E9DA0D3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 26" ID="{DEAE3236-0B34-49A9-85CE-7386DB181855}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 26.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="235143555"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 26" ID="{DEAE3236-0B34-49A9-85CE-7386DB181855}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_27" ID="{E0C66A7D-5F6D-40E3-B636-F228983057D9}" ShortID="1020402763">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_27_Bus" ID="{D4129F34-F6EF-4F04-A672-44543A4202CB}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 27" ID="{0ADADFBC-8EB0-454E-A476-5218F633FB73}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 27.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="695327520"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 27" ID="{0ADADFBC-8EB0-454E-A476-5218F633FB73}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_28" ID="{5ABFA560-16A8-4087-8021-B447222F365B}" ShortID="996637353">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_28_Bus" ID="{BC66B774-9EF6-47C3-93CD-418E2E9A908F}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 28" ID="{5E0C0B3B-26CD-4B7D-AF5E-8C3E31748531}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 28.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="60059747"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 28" ID="{5E0C0B3B-26CD-4B7D-AF5E-8C3E31748531}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_29" ID="{EDB19BC2-2717-428A-BFFA-89DC9BE0324B}" ShortID="536955105">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_29_Bus" ID="{78593BB9-445C-47B7-9902-8E572CF6869A}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 29" ID="{97307443-6E7C-42B9-BDCF-527BF5FF9C57}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 29.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="335019467"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 29" ID="{97307443-6E7C-42B9-BDCF-527BF5FF9C57}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_30" ID="{FB341BB8-CF72-4703-8FCC-20514337A724}" ShortID="514589198">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_30_Bus" ID="{60D844DB-E0A3-4590-8ADF-11BE08A2C290}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 30" ID="{D815543D-006B-442C-9439-FA4F6BEC1F8A}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 30.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="130133721"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 30" ID="{D815543D-006B-442C-9439-FA4F6BEC1F8A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_31" ID="{2BD22A3C-87B7-4A47-A27E-40771479A4BE}" ShortID="19573742">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_31_Bus" ID="{026F0A0B-5364-4E95-B527-0AFD5A0F59DD}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 31" ID="{A6277E61-070B-4656-9295-3D0D0EABB97E}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 31.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="413162965"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 31" ID="{A6277E61-070B-4656-9295-3D0D0EABB97E}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_32" ID="{170B35F8-6883-4566-87BD-4B677B46101C}" ShortID="178083186">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_32_Bus" ID="{62E66180-9219-4F79-BA30-A6944FC2F39A}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 32" ID="{6026BEB1-48AF-431D-9EAB-07747442FAF1}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 32.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="582944391"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 32" ID="{6026BEB1-48AF-431D-9EAB-07747442FAF1}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_33" ID="{D1677998-4C27-4DD2-8FC7-C66F179B80E5}" ShortID="921409726">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_33_Bus" ID="{BC4589E7-BA8F-49AD-9049-B49FC1AF39C2}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 33" ID="{138968D5-DB0A-422F-92B6-B5D6A6160CF3}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 33.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="917666"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 33" ID="{138968D5-DB0A-422F-92B6-B5D6A6160CF3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_34" ID="{8C749BD9-2ADC-4A89-803E-CAA51EB76FB8}" ShortID="310905403">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_34_Bus" ID="{C3B24F3C-5D5F-4AF8-A056-63528725AFE2}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 34" ID="{A0333FE5-5C0A-4E32-BA65-DEB48CB87D20}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 34.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="859217087"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 34" ID="{A0333FE5-5C0A-4E32-BA65-DEB48CB87D20}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_35" ID="{84E2A118-44A1-44FD-8BD7-B16D406821A2}" ShortID="393479146">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_35_Bus" ID="{B8DB7AAF-D127-46A5-9558-2C89647AD6EE}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 35" ID="{CC58B647-4421-46D8-B8D3-BCB2199CD06E}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 35.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="767878524"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 35" ID="{CC58B647-4421-46D8-B8D3-BCB2199CD06E}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_36" ID="{A83F97DF-B356-4309-A71F-A46C2666124D}" ShortID="681810333">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_36_Bus" ID="{7D864314-C3ED-40BD-9821-411ACC7E71D5}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 36" ID="{317CA742-521D-4998-8D06-D94B49420CC3}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 36.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="94558349"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 36" ID="{317CA742-521D-4998-8D06-D94B49420CC3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_37" ID="{B9420B02-5AA2-4D5D-BD91-0D1901FBD0CB}" ShortID="648637113">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_37_Bus" ID="{8CF318DF-7E76-4AF2-9D2C-E6412BA3B9CB}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 37" ID="{5C1F236E-B37B-49A7-BAE7-A7B013438FFA}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 37.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="503584800"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 37" ID="{5C1F236E-B37B-49A7-BAE7-A7B013438FFA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_38" ID="{056DD598-3C3B-423E-BD11-8152C51B00C9}" ShortID="77398568">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_38_Bus" ID="{0751FF79-0A43-4E9D-AB1E-F3BDC51279FA}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 38" ID="{BAE8CD5D-0183-40B1-B700-5776A1580F10}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 38.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="259908881"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 38" ID="{BAE8CD5D-0183-40B1-B700-5776A1580F10}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_39" ID="{F68DB0B0-E6F9-4810-87AB-77E8459400D5}" ShortID="866747539">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_39_Bus" ID="{7340B7A2-A02E-491E-9DDB-2BBEF3C0D321}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 39" ID="{95814C11-51E5-4DDB-814D-183956087B36}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 39.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1072149979"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 39" ID="{95814C11-51E5-4DDB-814D-183956087B36}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_40" ID="{267D25AB-0836-4B9A-8837-1E7E2F663921}" ShortID="715110145">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_40_Bus" ID="{6C9A2B32-0933-4298-9A5E-7D8F7FAC0804}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 40" ID="{1904B95D-4838-4D73-822A-93FA255F1B0B}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 40.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="524121152"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 40" ID="{1904B95D-4838-4D73-822A-93FA255F1B0B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_41" ID="{1C1609F9-541F-43A0-A80A-DD1C5AC38622}" ShortID="121229380">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_41_Bus" ID="{B1E0F646-A612-44EA-874A-92A686979733}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 41" ID="{988A7D7A-8197-47DB-8723-C25F096B3C28}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 41.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="873308291"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 41" ID="{988A7D7A-8197-47DB-8723-C25F096B3C28}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_42" ID="{09749CEA-6E35-43BA-AB05-E220D930A79C}" ShortID="654669634">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_42_Bus" ID="{58E01836-C348-44BB-A9C5-ED0BA0E8E16D}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 42" ID="{AAF2A9AF-D763-4170-8137-2066178FD1B3}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 42.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="722020749"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 42" ID="{AAF2A9AF-D763-4170-8137-2066178FD1B3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_43" ID="{316AA0FE-16C8-4E1F-9E5C-F3E6AB331358}" ShortID="590125772">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_43_Bus" ID="{D90B897B-C2D7-476C-8CC4-1BBE53E29C4F}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 43" ID="{048E64F1-2719-4831-BF4E-408E25FD23E8}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 43.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="939626974"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 43" ID="{048E64F1-2719-4831-BF4E-408E25FD23E8}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_44" ID="{5EFD10A8-5953-4BE3-BDFD-C00009E92EE2}" ShortID="522116855">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_44_Bus" ID="{5DDA4D38-6D05-4156-A4CE-73DCFB64BF5A}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 44" ID="{9A05F81C-EA0D-49EF-8BF8-C0EC6BD7DA96}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 44.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="568847586"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 44" ID="{9A05F81C-EA0D-49EF-8BF8-C0EC6BD7DA96}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_45" ID="{A1309CD9-73EE-49D5-AE8C-E8A71C5B65FB}" ShortID="5881582">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_45_Bus" ID="{E086E79A-3B11-4B17-B517-42147350A677}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 45" ID="{B0743844-7605-40B9-B5C8-66744FE416C9}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 45.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="310303442"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 45" ID="{B0743844-7605-40B9-B5C8-66744FE416C9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_46" ID="{30815036-5322-4836-A8AB-AD1C64562FAB}" ShortID="848715742">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_46_Bus" ID="{E539B298-4EF1-479E-A45A-49FCD65E9621}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 46" ID="{F019CAB4-34E9-4D41-8967-4EF5C0D92C4C}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 46.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="651936122"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 46" ID="{F019CAB4-34E9-4D41-8967-4EF5C0D92C4C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_47" ID="{7DB51FE1-07C5-4D70-8CBE-36BC58ED3D7A}" ShortID="6530561">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_47_Bus" ID="{3EFD8DF3-55B3-4960-A5B8-23C337581605}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 47" ID="{D4B890A1-6CE6-4287-AD1A-D1CB6347E372}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 47.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="557185877"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 47" ID="{D4B890A1-6CE6-4287-AD1A-D1CB6347E372}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_48" ID="{36F3BD23-D8E1-4D86-9264-A49218A560D2}" ShortID="417007592">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_48_Bus" ID="{4C6D682E-81B5-4C7E-A290-9507FCE03458}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 48" ID="{73199912-866C-4BB5-A671-AC76F50088E8}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 48.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="324272676"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 48" ID="{73199912-866C-4BB5-A671-AC76F50088E8}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_49" ID="{749DA6FC-A09E-442A-9EF3-F202342DD1BD}" ShortID="1069774873">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_49_Bus" ID="{1A934D3F-3B8F-4AF9-86F1-C0556C4F2C41}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 49" ID="{EDAD5D4B-8EE6-4FE8-8742-315277676B39}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 49.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1027793657"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 49" ID="{EDAD5D4B-8EE6-4FE8-8742-315277676B39}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_50" ID="{47A9C3F8-F56B-4096-A0CE-38662460FAC5}" ShortID="663089072">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_50_Bus" ID="{26FD9EA7-750A-4F9D-A499-45FEA5F6056A}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 50" ID="{319E9208-A012-4391-8079-D1452D5C01EB}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 50.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="966220991"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 50" ID="{319E9208-A012-4391-8079-D1452D5C01EB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_51" ID="{DC2602F3-AEF2-440F-A390-3019D68463BA}" ShortID="262789622">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_51_Bus" ID="{8C6AFBDD-FBA7-4289-A442-543D9B47252A}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 51" ID="{1A9E96B9-F40A-4416-B464-1709D065F674}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 51.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="430572121"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 51" ID="{1A9E96B9-F40A-4416-B464-1709D065F674}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_52" ID="{9442D03D-FA5C-4635-A206-376F95144BB4}" ShortID="322852826">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_52_Bus" ID="{203F89E5-3E94-4B32-95F9-09FCC376B02B}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 52" ID="{93834CB5-00A2-4081-82F0-1FD68EDE00E8}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 52.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1003007126"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 52" ID="{93834CB5-00A2-4081-82F0-1FD68EDE00E8}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_53" ID="{9AF3A60C-B605-4759-AAFF-6D80E176C150}" ShortID="314641795">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_53_Bus" ID="{AD29373E-9BD9-4471-8A8C-F810F70C6817}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 53" ID="{38541082-4B22-4929-9990-05F82CF10F11}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 53.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="17301029"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 53" ID="{38541082-4B22-4929-9990-05F82CF10F11}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_54" ID="{9626CC43-C473-4401-A932-C1153C3629CA}" ShortID="587046035">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_54_Bus" ID="{FBA7A25C-7BE0-4482-A80E-FE0DEA84599B}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 54" ID="{F8FAB2F8-2AD0-4CBF-9077-BF6F04F5890D}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 54.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="901280968"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 54" ID="{F8FAB2F8-2AD0-4CBF-9077-BF6F04F5890D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_55" ID="{14455013-BB5D-444D-B176-43934ABFAC3B}" ShortID="800924181">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_55_Bus" ID="{9C07B0BC-8187-49A0-9D3B-5BAD409A7732}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 55" ID="{5C3A33E3-2C07-402D-B43E-DE73D9FD691C}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 55.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="194945557"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 55" ID="{5C3A33E3-2C07-402D-B43E-DE73D9FD691C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_56" ID="{EAC2CDA2-AD42-47D9-8DFB-3FEFFC32FB3C}" ShortID="502208911">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_56_Bus" ID="{97CCC84E-795C-4E45-9BE7-A9A28909E905}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 56" ID="{F985EDC8-0468-458B-97ED-F3DF01A968E1}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 56.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="173501061"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 56" ID="{F985EDC8-0468-458B-97ED-F3DF01A968E1}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_57" ID="{F9B4827B-9848-4A69-AE7C-EE706F2DB72F}" ShortID="288652389">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_57_Bus" ID="{7630E365-D1AF-4077-871A-3D5D04413773}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 57" ID="{868D2764-706B-4CD8-93B0-87792AC79732}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 57.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="927461236"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 57" ID="{868D2764-706B-4CD8-93B0-87792AC79732}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_58" ID="{1E9CF389-4D9E-474D-8AC4-D8F2AFDB785D}" ShortID="1072469547">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_58_Bus" ID="{83F21E83-18A3-499E-8D32-434A1B38BCA7}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 58" ID="{12A9AD81-50EF-47DC-956C-66F0FD8A3B80}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 58.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="736377751"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 58" ID="{12A9AD81-50EF-47DC-956C-66F0FD8A3B80}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_59" ID="{1B53DE6C-E608-456A-904E-EF038BB43412}" ShortID="917613245">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_59_Bus" ID="{0433A1DF-0AC9-4C9B-8A50-D615C7862636}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 59" ID="{0B7CF3AF-FB15-4165-AC5D-F20A4060DED3}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 59.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="72894795"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 59" ID="{0B7CF3AF-FB15-4165-AC5D-F20A4060DED3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_60" ID="{CBDD53FE-EEC4-4D69-98E5-B81620C87E98}" ShortID="842396528">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_60_Bus" ID="{81388792-6EDE-427C-80C8-06B6BDDC1F37}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 60" ID="{4E8ED527-D7AF-4D9D-81C3-5A253B9E206A}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 60.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="608000227"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 60" ID="{4E8ED527-D7AF-4D9D-81C3-5A253B9E206A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_61" ID="{2CF120F3-EC1C-464B-8DEB-2E864778BF6B}" ShortID="863756177">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_61_Bus" ID="{434D0FBF-31FF-42C2-A05A-C44737179B83}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 61" ID="{89003D79-ADFE-4564-BFC4-F3172F3DA363}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 61.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="189148662"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 61" ID="{89003D79-ADFE-4564-BFC4-F3172F3DA363}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_62" ID="{8DB54CE8-521E-4C63-B115-C3A6F3BD71F9}" ShortID="889148276">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_62_Bus" ID="{FD991A2E-96F0-423B-A0FC-3B5A7315F453}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 62" ID="{8A25E748-86C6-4254-9BB7-C85CE0C2AD3F}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 62.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="46634359"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 62" ID="{8A25E748-86C6-4254-9BB7-C85CE0C2AD3F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_63" ID="{F6560E8D-234B-4E7E-A48F-FD741E0A10E9}" ShortID="148039415">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_63_Bus" ID="{C8519049-9810-4EE3-8193-3BDD024575D2}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 63" ID="{7124B4DC-925C-4948-A103-39B6A6C9AE49}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 63.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="753395435"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 63" ID="{7124B4DC-925C-4948-A103-39B6A6C9AE49}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_64" ID="{7DDE00EE-A129-45EA-9472-340ACBA78418}" ShortID="1005854635">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_64_Bus" ID="{D2A67B18-CC72-435A-B129-0BB51D7922F2}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 64" ID="{25A039A2-FBE1-4C95-8A4C-1405AEA61998}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 64.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="756195426"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 64" ID="{25A039A2-FBE1-4C95-8A4C-1405AEA61998}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_65" ID="{59D1423C-5740-4049-A55C-F15019933BBC}" ShortID="255761368">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_65_Bus" ID="{37289C90-84B2-4426-8851-0E7B3DCCE0E2}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 65" ID="{55F89049-9CFC-4A8A-A2C7-EEF25B4B35AE}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 65.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="982380994"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 65" ID="{55F89049-9CFC-4A8A-A2C7-EEF25B4B35AE}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_66" ID="{F680D6E7-88ED-4A1B-AD20-09E27AD75B69}" ShortID="165005033">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_66_Bus" ID="{7093DC75-C188-40A9-B2E6-F4FA00D34649}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 66" ID="{AE79B2B4-FB7E-4CF9-B995-4A1AA0711774}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 66.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="670862285"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 66" ID="{AE79B2B4-FB7E-4CF9-B995-4A1AA0711774}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_67" ID="{E1171B3D-F75B-4225-AB79-24A8535E367D}" ShortID="1067749595">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_67_Bus" ID="{9C6CB61F-CEDB-484A-8746-2AA8A8FB47B4}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 67" ID="{C6664C94-FD05-45C9-AD68-87A818C7A076}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 67.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="559773179"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 67" ID="{C6664C94-FD05-45C9-AD68-87A818C7A076}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_68" ID="{B2F111C2-FEDE-4CFE-9785-78218EE63994}" ShortID="706513312">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_68_Bus" ID="{DFB783B5-A245-44F8-A3C2-13E03B290C1A}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 68" ID="{19E04D2F-5100-4421-B407-1F10A9A37FFD}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 68.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="779638714"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 68" ID="{19E04D2F-5100-4421-B407-1F10A9A37FFD}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_69" ID="{33FA0018-9636-400C-8BA3-FAC22D7A61B2}" ShortID="431464760">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_69_Bus" ID="{8309EBDA-069D-4AF1-81C6-DE974CEDED2F}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 69" ID="{44C7B90A-8ADD-4245-B21F-9855EB65DDB9}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 69.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="793095568"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 69" ID="{44C7B90A-8ADD-4245-B21F-9855EB65DDB9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_70" ID="{EBF2EC2F-995E-44F8-80CD-1C61EF368FFB}" ShortID="66815113">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_70_Bus" ID="{2049E4E9-3F4F-4646-887C-F1CBAD369B6C}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 70" ID="{810A1F8A-0BE9-464B-A799-392C04327EA5}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 70.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="540068945"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 70" ID="{810A1F8A-0BE9-464B-A799-392C04327EA5}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_71" ID="{8BBBCCDA-5613-450F-9D9F-BC50F659E76E}" ShortID="425430573">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_71_Bus" ID="{DD91F9C5-114E-494D-90B0-6BF89A797976}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 72" ID="{32A2A520-3D29-49BE-86BD-C52FBE04FCD8}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 72.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="472210542"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 72" ID="{32A2A520-3D29-49BE-86BD-C52FBE04FCD8}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_72" ID="{C92643D2-E88E-4B22-B01E-E60AAEE40025}" ShortID="188073277">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_72_Bus" ID="{E3EA2ECD-74A7-496A-9F4C-CB57F3FD47BB}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 73" ID="{B89DAF52-5990-4A83-B118-3D03593EF47C}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 73.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1042890816"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 73" ID="{B89DAF52-5990-4A83-B118-3D03593EF47C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_73" ID="{D8CACB35-677B-4C53-B65E-9CB9301CB5FF}" ShortID="317998768">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_73_Bus" ID="{97756F91-0829-4615-AACF-CD4B896243FE}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 74" ID="{40F33B0F-A2A8-49E4-BFAD-A34CC0BB6AC3}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 74.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="561673171"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 74" ID="{40F33B0F-A2A8-49E4-BFAD-A34CC0BB6AC3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_74" ID="{480C3481-BDC1-4FF9-86DB-EA18143D8DBC}" ShortID="850176233">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_74_Bus" ID="{375C08A1-AB6D-402D-A902-A2BD9FDF7CC0}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 75" ID="{7CD787EE-D694-4C6F-A8D6-2B5C563020CC}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 75.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="569355563"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 75" ID="{7CD787EE-D694-4C6F-A8D6-2B5C563020CC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Phrase_75" ID="{89444B2E-2EF0-435F-99ED-49E8C05ADAE9}" ShortID="1037363991">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Track_75_Bus" ID="{41F78F83-9E00-444D-B470-383065E7E7F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="_ 76" ID="{A7EA936A-BF5B-4D04-AC9A-39A08CE80902}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
+										</Reference>
+									</ReferenceList>
+									<Language>SFX</Language>
+									<AudioFile>_ 76.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="819416615"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="_ 76" ID="{A7EA936A-BF5B-4D04-AC9A-39A08CE80902}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</BlendContainer>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

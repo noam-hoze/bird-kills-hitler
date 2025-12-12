@@ -21,6 +21,7 @@
 					<ChildrenList>
 						<Bus Name="Bird Phrases" ID="{2C5AF936-D1EB-4476-AA3C-FD4A5CD35C2B}">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
 								<Property Name="Color" Type="int16" Value="23"/>
 								<Property Name="OverrideColor" Type="bool" Value="True"/>
 							</PropertyList>

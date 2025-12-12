@@ -11,6 +11,7 @@ public class CombatMusicController : MonoBehaviour
     // Static reference to the current instance
     private static CombatMusicController Instance;
     private HitlerBehavior hitlerBehavior;
+    private uint phrasesPlayingID = 0; // Track the playing ID of the SFX phrases
 
     private void Awake()
     {
@@ -43,6 +44,15 @@ public class CombatMusicController : MonoBehaviour
     {
         AkMusicSyncCallbackInfo musicInfo = (AkMusicSyncCallbackInfo)in_info;
         Debug.Log($"Music callback received - Type: {in_type}, MusicSyncType: {musicInfo.musicSyncType}, CustomCue: {musicInfo.userCueName}, Position: {musicInfo.playingID}, ShouldSwitch: {Instance.shouldSwitchTrack}, CurrentTrack: {Instance.selectedTrackIndex}");
+
+        // Handle "playPhrases" cue - trigger SFX BlendContainer
+        if (musicInfo.musicSyncType == AkCallbackType.AK_MusicSyncUserCue && musicInfo.userCueName == "playPhrases")
+        {
+            Debug.Log("[PHRASES] playPhrases cue received - starting SFX phrases");
+            Instance.phrasesPlayingID = AkSoundEngine.PostEvent("Play_SFX_Parker_Phrases", Instance.gameObject);
+            Debug.Log($"[PHRASES] SFX phrases started with playing ID: {Instance.phrasesPlayingID}");
+            return;
+        }
 
         // Only switch track if this is a User Cue callback and the switch flag is enabled (set by left mouse click).
         if (musicInfo.musicSyncType == AkCallbackType.AK_MusicSyncUserCue && Instance.shouldSwitchTrack)
