@@ -32,11 +32,10 @@ public class PlayBirdHitlerDetectPhrase : MonoBehaviour
                 detectPhrase2?.Post(gameObject);
                 break;
             default:
-                detectPhrase1?.Post(gameObject);
                 break;
         }
 
         // advance state for the next projectile
-        nextState = nextState == 1 ? 2 : 1;
+        nextState++;
     }
 }
