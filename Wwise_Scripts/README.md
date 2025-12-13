@@ -11,6 +11,8 @@ This folder contains WAAPI scripts for automating Wwise project operations, alon
 - **04_configure_3d_spatialization.py** - Enables 3D spatialization on Bird Phrases bus
 - **05_set_bus_routing.py** - Sets bus routing with OverrideOutput enabled (critical!)
 - **06_set_rtpc_simulation_values.py** - Sets RTPC simulation values for testing in Wwise
+- **07_enable_phrase_looping.py** - Enables infinite looping on all phrase AudioFileSource objects
+- **08_setup_cascading_ducking.py** - Sets up cascading auto-ducking for Track buses (2,850 relationships)
 
 ## Prerequisites
 
@@ -37,6 +39,8 @@ python3 Wwise_Scripts/03_create_event.py
 python3 Wwise_Scripts/04_configure_3d_spatialization.py
 python3 Wwise_Scripts/05_set_bus_routing.py  # If routing isn't working
 python3 Wwise_Scripts/06_set_rtpc_simulation_values.py  # For testing in Wwise
+python3 Wwise_Scripts/07_enable_phrase_looping.py  # Enable infinite looping
+python3 Wwise_Scripts/08_setup_cascading_ducking.py  # Setup cascading ducking
 ```
 
 ## What These Scripts Do
@@ -53,6 +57,44 @@ python3 Wwise_Scripts/06_set_rtpc_simulation_values.py  # For testing in Wwise
 - Uses `ak.wwise.core.object.copy` for reliable copying
 
 ### 3. Create Event
+- Creates `Play_SFX_Parker_Phrases` event
+- Triggers the SFX BlendContainer for spatialized playback
+
+### 4. Configure 3D Spatialization
+- Enables 3D spatialization on Bird Phrases parent bus
+- Allows phrases to follow projectile position in 3D space
+
+### 5. Set Bus Routing
+- Ensures each phrase routes to its corresponding Track_X_Bus
+- Enables OverrideOutput for proper bus routing
+
+### 6. Set RTPC Simulation Values
+- Sets simulation values for testing in Wwise Authoring
+- Allows you to hear phrases without running Unity
+
+### 7. Enable Phrase Looping
+- Enables infinite looping on all AudioFileSource objects
+- Phrases continue playing throughout combat
+
+### 8. Setup Cascading Ducking
+- Configures auto-ducking on all Track buses (76 buses)
+- Each Track_X_Bus ducks all lower-numbered Track buses
+- Creates cascading priority: newer phrases duck older ones
+- Total: 2,850 ducking relationships configured automatically
+- Parameters: -25dB ducking, 1s fade in/out
+
+## Cascading Ducking Details
+
+The script creates a priority system where:
+- Track_1_Bus: No ducking (lowest priority)
+- Track_2_Bus: Ducks Track_1_Bus
+- Track_3_Bus: Ducks Track_1_Bus, Track_2_Bus
+- ...
+- Track_76_Bus: Ducks all 75 previous buses (highest priority)
+
+When a phrase plays on Track_5_Bus, it automatically ducks any phrases playing on Track_1 through Track_4 by -25dB.
+
+### 3. Create Event (continued)
 - Creates `Play_SFX_Parker_Phrases` event
 - Adds Play action targeting the BlendContainer
 - Ready for Unity integration
