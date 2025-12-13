@@ -10004,64 +10004,6 @@
 														</ObjectList>
 													</ObjectLists>
 												</MusicTrack>
-												<MusicTrack Name="gun_shot" ID="{29E58CA8-BA4D-4E42-8F02-717DB145F59A}" ShortID="833064634">
-													<PropertyList>
-														<Property Name="3DSpatialization" Type="int16" Value="2"/>
-														<Property Name="OverrideOutput" Type="bool" Value="True"/>
-														<Property Name="OverridePositioning" Type="bool" Value="True"/>
-														<Property Name="Volume" Type="Real64">
-															<ValueList>
-																<Value>6</Value>
-															</ValueList>
-														</Property>
-													</PropertyList>
-													<ReferenceList>
-														<Reference Name="Attenuation">
-															<ObjectRef Name="Shot Attenuation" ID="{D15B8662-6970-4667-AC5A-D921F85D7B10}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
-														</Reference>
-														<Reference Name="OutputBus">
-															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
-														</Reference>
-														<Reference Name="TransitionRoot">
-															<Custom>
-																<MusicTransition Name="Root" ID="{077D2E1E-3A8F-4619-B20D-8662150ECB4C}">
-																	<PropertyList>
-																		<Property Name="IsFolder" Type="bool" Value="True"/>
-																	</PropertyList>
-																	<TransitionInfo/>
-																</MusicTransition>
-															</Custom>
-														</Reference>
-													</ReferenceList>
-													<ChildrenList>
-														<AudioFileSource Name="gun_shot" ID="{B65AFB86-7699-4E8E-A010-CBEBA41164CE}">
-															<Language>SFX</Language>
-															<AudioFile>gun_shot.wav</AudioFile>
-															<MediaIDList>
-																<MediaID ID="132004820"/>
-															</MediaIDList>
-														</AudioFileSource>
-													</ChildrenList>
-													<ObjectLists>
-														<ObjectList Name="Sequences">
-															<MusicTrackSequence Name="" ID="{C1AA302A-C1C7-4ED8-9E31-89925C5D77A8}">
-																<ObjectLists>
-																	<ObjectList Name="Clips">
-																		<MusicClip Name="gun_shot" ID="{E9D874C5-514E-4317-A958-C0B3E877E784}">
-																			<PropertyList>
-																				<Property Name="EndTrimOffset" Type="Real64" Value="291.583333333333"/>
-																				<Property Name="FadeInMode" Type="int16" Value="0"/>
-																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																				<Property Name="PlayAt" Type="Real64" Value="49.7293642950308"/>
-																			</PropertyList>
-																			<AudioSourceRef Name="gun_shot" ID="{B65AFB86-7699-4E8E-A010-CBEBA41164CE}"/>
-																		</MusicClip>
-																	</ObjectList>
-																</ObjectLists>
-															</MusicTrackSequence>
-														</ObjectList>
-													</ObjectLists>
-												</MusicTrack>
 											</ChildrenList>
 											<ObjectLists>
 												<ObjectList Name="Cues">

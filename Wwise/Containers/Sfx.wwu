@@ -1325,12 +1325,15 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="bird_prefix_2" ID="{10DBA384-7A36-4AC2-BA2C-AFD1F6876880}" ShortID="717798106">
+									<PropertyList>
+										<Property Name="OverrideOutput" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+											<ObjectRef Name="Phrase_1" ID="{F911F2A9-2976-4DE4-93AB-B45F5BDF5D7F}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -1391,12 +1394,15 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="bird_phrase_3" ID="{9FE77BA9-3023-4457-ACF6-B828C9C19C41}" ShortID="221800968">
+									<PropertyList>
+										<Property Name="OverrideOutput" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
+											<ObjectRef Name="Phrase_2" ID="{95F34DAA-0BD9-41CB-A251-851803AA0703}" WorkUnitID="{AA882D23-C095-4993-A3F5-D2D55763BCB5}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>

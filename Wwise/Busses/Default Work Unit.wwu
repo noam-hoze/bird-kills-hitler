@@ -3000,6 +3000,24 @@
 									</ReferenceList>
 								</Bus>
 								<Bus Name="Footsteps" ID="{6041EA8D-56A8-4DBF-AABE-6BF77345F607}"/>
+								<Bus Name="ParkerPhrases" ID="{510C7B94-BA3C-4794-8408-0421E529249F}">
+									<ChildrenList>
+										<Bus Name="Phrase_1" ID="{F911F2A9-2976-4DE4-93AB-B45F5BDF5D7F}"/>
+										<Bus Name="Phrase_2" ID="{95F34DAA-0BD9-41CB-A251-851803AA0703}">
+											<DuckingList>
+												<DuckItem>
+													<BusRef Name="Phrase_1" ID="{F911F2A9-2976-4DE4-93AB-B45F5BDF5D7F}"/>
+													<DuckingParam>
+														<Volume>-25</Volume>
+														<FadeInTime>1</FadeInTime>
+														<FadeOutTime>1</FadeOutTime>
+														<FadeCurve>FadeLinear</FadeCurve>
+													</DuckingParam>
+												</DuckItem>
+											</DuckingList>
+										</Bus>
+									</ChildrenList>
+								</Bus>
 							</ChildrenList>
 						</Bus>
 						<Bus Name="Amb" ID="{B80B8B9C-07B0-4FE4-A4B1-3FBAFA345578}">
