@@ -51,6 +51,14 @@ public class CombatMusicController : MonoBehaviour
         AkMusicSyncCallbackInfo musicInfo = (AkMusicSyncCallbackInfo)in_info;
         Debug.Log($"Music callback received - Type: {in_type}, MusicSyncType: {musicInfo.musicSyncType}, CustomCue: {musicInfo.userCueName}, Position: {musicInfo.playingID}, ShouldSwitch: {Instance.shouldSwitchTrack}, CurrentTrack: {Instance.selectedTrackIndex}");
 
+        // Handle "startLoop" cue - reset track switch flag for new loop
+        if (musicInfo.musicSyncType == AkCallbackType.AK_MusicSyncUserCue && musicInfo.userCueName == "startLoop")
+        {
+            Debug.Log("[LOOP] startLoop cue received - resetting shouldSwitchTrack");
+            Instance.shouldSwitchTrack = false;
+            return;
+        }
+
         // Handle "playPhrases" cue - trigger SFX BlendContainer
         if (musicInfo.musicSyncType == AkCallbackType.AK_MusicSyncUserCue && musicInfo.userCueName == "playPhrases")
         {

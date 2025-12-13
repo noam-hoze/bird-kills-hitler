@@ -4581,6 +4581,11 @@
 													<Property Name="TimeMs" Type="Real64" Value="26486.7482352515"/>
 												</PropertyList>
 											</MusicCue>
+											<MusicCue Name="startloop" ID="{6680A4EB-53EC-4272-9DF5-E4697E355063}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="2"/>
+												</PropertyList>
+											</MusicCue>
 										</ObjectList>
 									</ObjectLists>
 								</MusicSegment>
