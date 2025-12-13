@@ -12,6 +12,12 @@ public class CombatMusicController : MonoBehaviour
     private static CombatMusicController Instance;
     private HitlerBehavior hitlerBehavior;
     private uint phrasesPlayingID = 0; // Track the playing ID of the SFX phrases
+    
+    [Header("3D Spatialization")]
+    [Tooltip("The projectile GameObject to emit phrases from")]
+    public GameObject projectileObject;
+    
+    private GameObject currentProjectile; // Current projectile for position tracking (updated via UpdatePhraseProjectile)
 
     private void Awake()
     {
@@ -49,8 +55,11 @@ public class CombatMusicController : MonoBehaviour
         if (musicInfo.musicSyncType == AkCallbackType.AK_MusicSyncUserCue && musicInfo.userCueName == "playPhrases")
         {
             Debug.Log("[PHRASES] playPhrases cue received - starting SFX phrases");
+            
+            // Post event on this controller - we'll update position to track projectiles
             Instance.phrasesPlayingID = AkSoundEngine.PostEvent("Play_SFX_Parker_Phrases", Instance.gameObject);
             Debug.Log($"[PHRASES] SFX phrases started with playing ID: {Instance.phrasesPlayingID}");
+            
             return;
         }
 
@@ -72,8 +81,35 @@ public class CombatMusicController : MonoBehaviour
         }
     }
 
+    /// <summary>
+    /// Updates the projectile that the phrase sounds should track.
+    /// Call this from the projectile spawn code when a new projectile is created.
+    /// </summary>
+    public void UpdatePhraseProjectile(GameObject projectile)
+    {
+        currentProjectile = projectile;
+        Debug.Log($"[PHRASES] Updated phrase projectile to: {(projectile != null ? projectile.name : "null")}");
+    }
+
     private void Update()
     {
+        // Only update phrase position if we have an active projectile
+        // When projectile is destroyed, sound stays at last position and attenuates naturally
+        if (phrasesPlayingID != 0 && currentProjectile != null)
+        {
+            Transform projectileTransform = currentProjectile.transform;
+            Vector3 pos = projectileTransform.position;
+            Vector3 forward = projectileTransform.forward;
+            Vector3 up = projectileTransform.up;
+            
+            AkSoundEngine.SetObjectPosition(
+                gameObject,
+                pos.x, pos.y, pos.z,
+                forward.x, forward.y, forward.z,
+                up.x, up.y, up.z
+            );
+        }
+        
         // We only want to switch tracks if the intro has completed and we haven't already switched tracks
         if (Input.GetMouseButtonDown(0) && HitlerBehavior.HasCompletedIntro && !shouldSwitchTrack)
         {

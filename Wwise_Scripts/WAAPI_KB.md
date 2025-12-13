@@ -87,7 +87,39 @@ client.call("ak.wwise.core.object.setReference", {
 - Even if you set the OutputBus reference, it won't be used unless override is enabled
 - This is the "Override Parent" checkbox in Wwise UI (Routing tab)
 
-### 4. Creating Structure with Audio
+### 4. Enabling Audio Looping on AudioFileSource
+
+**PROBLEM**: Setting loop properties via WAAPI doesn't work reliably. The "Loop → Enable" checkbox remains unchecked.
+
+**ROOT CAUSE**: Loop properties need to be set in the XML file with specific property types and values.
+
+**SOLUTION**: Modify the XML directly to add loop properties to AudioFileSource objects:
+
+```xml
+<AudioFileSource Name="_ 1" ID="{...}">
+    <PropertyList>
+        <Property Name="LoopEnd" Type="Real64" Value="0"/>
+        <Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+        <Property Name="TrimEnd" Type="Real64" Value="0"/>
+    </PropertyList>
+    <!-- ... other elements ... -->
+</AudioFileSource>
+```
+
+**REQUIRED PROPERTIES**:
+- `OverrideWavLoop` (Type: bool, Value: True) - Enables the "Loop → Enable" checkbox
+- `LoopEnd` (Type: Real64, Value: 0) - Sets loop point to end of file (0 = infinite loop)
+- `TrimEnd` (Type: Real64, Value: 0) - No trimming at the end of the file
+
+**AFTER MODIFYING XML**:
+1. Save the XML file
+2. In Wwise: Right-click the work unit → **Reload**
+3. Verify the Loop checkbox is now enabled
+4. Regenerate SoundBanks
+
+**SCRIPT**: Use `07_enable_phrase_looping.py` to automate this for all phrases.
+
+### 5. Creating Structure with Audio
 
 **BEST PRACTICE WORKFLOW**:
 

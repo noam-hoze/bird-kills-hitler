@@ -1160,6 +1160,9 @@
 						<Property Name="OverridePositioning" Type="bool" Value="True"/>
 					</PropertyList>
 					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Shot Attenuation" ID="{D15B8662-6970-4667-AC5A-D921F85D7B10}" WorkUnitID="{520547E5-BEF5-49B8-B9A6-6163861A8850}"/>
+						</Reference>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
 						</Reference>
@@ -1170,6 +1173,7 @@
 					<ChildrenList>
 						<Sound Name="Phrase_1" ID="{25EC015E-0427-4000-9BC3-282358479ABE}" ShortID="891158703">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1182,6 +1186,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 1" ID="{90BCABE4-DAF5-49D8-BE3C-781EF6A9E992}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1200,6 +1209,7 @@
 						</Sound>
 						<Sound Name="Phrase_2" ID="{402306F2-01A5-4560-8BA9-9043C3437E92}" ShortID="101972789">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1212,6 +1222,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 2" ID="{DC74A8A5-258D-4F1D-A62D-8D0765D7BE5A}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1230,6 +1244,7 @@
 						</Sound>
 						<Sound Name="Phrase_3" ID="{D9B414B0-ACD6-4726-B3ED-34B0683B68EF}" ShortID="818021399">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1242,6 +1257,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 3" ID="{7D7630DF-D9C2-4FFC-B00D-11D759507B10}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1260,6 +1279,7 @@
 						</Sound>
 						<Sound Name="Phrase_4" ID="{B8B0BD38-31BD-4412-8A0E-99AFD4AFCBEE}" ShortID="532119027">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1272,6 +1292,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 4" ID="{7CFBA4E9-DD0A-463E-937C-55F1A57F94AA}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1290,6 +1314,7 @@
 						</Sound>
 						<Sound Name="Phrase_5" ID="{064DB99B-2362-4E96-BF37-3BC12BB6D608}" ShortID="275139538">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1302,6 +1327,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 5" ID="{AD55F048-8ED2-4633-A4DC-3002C006ECCB}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1320,6 +1349,7 @@
 						</Sound>
 						<Sound Name="Phrase_6" ID="{D16F7770-271A-4DEC-887E-F44B5F689D31}" ShortID="119479560">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1332,6 +1362,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 6" ID="{E65771E9-FD75-413E-930E-DE62F51D58DA}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1350,6 +1384,7 @@
 						</Sound>
 						<Sound Name="Phrase_7" ID="{BA115D48-53FF-4C1C-83FB-B033C2775AD2}" ShortID="2873651">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1362,6 +1397,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 7" ID="{B79031AC-6874-46C2-8EB8-866ADA63253F}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1380,6 +1419,7 @@
 						</Sound>
 						<Sound Name="Phrase_8" ID="{B9C5BF0E-ABA2-4A76-AAE8-67BE359ED533}" ShortID="714233739">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1392,6 +1432,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 8" ID="{F99C057B-28C0-4A97-A2DE-6469420AE67B}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1410,6 +1454,7 @@
 						</Sound>
 						<Sound Name="Phrase_9" ID="{E220579F-494B-4134-826D-B146EF749373}" ShortID="687239909">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1422,6 +1467,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 9" ID="{1E1658D9-695D-47B9-A816-8774C9721E81}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1440,6 +1489,7 @@
 						</Sound>
 						<Sound Name="Phrase_10" ID="{0A3F02FD-BAF9-4E54-9306-D8D1D4A4BCA6}" ShortID="73294677">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1452,6 +1502,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 10" ID="{75D29529-6E91-442A-B31B-794AAAFCC374}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1470,6 +1524,7 @@
 						</Sound>
 						<Sound Name="Phrase_11" ID="{DD0674D0-46AA-46D0-B35A-F7AB58C5D13B}" ShortID="522248121">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1482,6 +1537,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 11" ID="{08A124E1-4AE3-4EF8-89C6-F5E4A28C7EAF}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1500,6 +1559,7 @@
 						</Sound>
 						<Sound Name="Phrase_12" ID="{3C49E3EF-77D3-4599-A39B-990B3347CA69}" ShortID="321050352">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1512,6 +1572,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 12" ID="{6031F1EF-8411-4BE4-9458-8AB8BC5C4D11}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1530,6 +1594,7 @@
 						</Sound>
 						<Sound Name="Phrase_13" ID="{447ACF6A-3211-4787-9BDE-053C3FA95822}" ShortID="707636637">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1542,6 +1607,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 13" ID="{44D894FD-F881-497C-85FD-29E03C908C12}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1560,6 +1629,7 @@
 						</Sound>
 						<Sound Name="Phrase_14" ID="{42EBAD5D-42CE-4D1E-8922-3C6CB3FFC0D8}" ShortID="715577609">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1572,6 +1642,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 14" ID="{758D707E-E2DF-4CEA-BDA6-8563C029687B}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1590,6 +1664,7 @@
 						</Sound>
 						<Sound Name="Phrase_15" ID="{1393AD06-A6D8-4F69-A67D-291588DDB1D0}" ShortID="274373688">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1602,6 +1677,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 15" ID="{7D9092C5-AC17-4F63-8260-D0EA9486F53C}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1620,6 +1699,7 @@
 						</Sound>
 						<Sound Name="Phrase_16" ID="{A855EBCA-148C-4E11-9EDE-43B7E3B67500}" ShortID="499437890">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1632,6 +1712,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 16" ID="{0DD1DEB2-A3C9-4E00-984C-5940E2227C9C}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1650,6 +1734,7 @@
 						</Sound>
 						<Sound Name="Phrase_17" ID="{64895ED8-4584-4166-974D-3D89BDB42EB0}" ShortID="411133600">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1662,6 +1747,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 17" ID="{3C831D0B-4248-44D8-8685-4749FA9E7863}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1680,6 +1769,7 @@
 						</Sound>
 						<Sound Name="Phrase_18" ID="{3EE1B234-D096-445E-8151-5C3C8190FC0A}" ShortID="710609009">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1692,6 +1782,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 18" ID="{594CCEBE-B662-4FAF-951A-A43FE1986DD2}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1710,6 +1804,7 @@
 						</Sound>
 						<Sound Name="Phrase_19" ID="{DF825C63-AF9E-4EAF-AE82-0E16BA078823}" ShortID="282507050">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1722,6 +1817,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 19" ID="{A7BDEDCD-DC07-40F8-91D9-FF3BE78A05C4}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1740,6 +1839,7 @@
 						</Sound>
 						<Sound Name="Phrase_20" ID="{CE239528-C3EF-4462-A862-FBA62C3969CE}" ShortID="53804701">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1752,6 +1852,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 20" ID="{0EB6F198-4EFC-44B2-AC4C-2680DFF87536}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1770,6 +1874,7 @@
 						</Sound>
 						<Sound Name="Phrase_21" ID="{7832E697-46B2-4C09-ABE0-31ACD43438E4}" ShortID="434836934">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1782,6 +1887,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 21" ID="{4C4A71BE-6E5D-4850-89DD-CF8D27DE3CDF}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1800,6 +1909,7 @@
 						</Sound>
 						<Sound Name="Phrase_22" ID="{B77596C7-7B73-452C-97E2-B2012A9B63AD}" ShortID="418800379">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1812,6 +1922,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 22" ID="{F41F69EE-43C8-4924-B36E-86AA39E1582D}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1830,6 +1944,7 @@
 						</Sound>
 						<Sound Name="Phrase_23" ID="{1ADFC40D-F872-49E6-B35F-EC6BBD51D08D}" ShortID="420130504">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1842,6 +1957,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 23" ID="{FA4DB25C-D4A6-4DA2-92CC-0539C0EC5FEB}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1860,6 +1979,7 @@
 						</Sound>
 						<Sound Name="Phrase_24" ID="{4823A4F4-BFB6-4BA5-A559-67B219412E63}" ShortID="852985889">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1872,6 +1992,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 24" ID="{0C854065-FD29-4BA2-AEAC-290D918AB3EE}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1890,6 +2014,7 @@
 						</Sound>
 						<Sound Name="Phrase_25" ID="{8187A499-2DD7-40FB-A75F-A32971848461}" ShortID="450884492">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1902,6 +2027,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 25" ID="{A80F6A13-DA5F-4525-8757-785F384D02F7}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1920,6 +2049,7 @@
 						</Sound>
 						<Sound Name="Phrase_26" ID="{E4F6CB42-7A14-4A9F-9FF6-94D1C9A75607}" ShortID="974850755">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1932,6 +2062,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 26" ID="{DEAE3236-0B34-49A9-85CE-7386DB181855}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1950,6 +2084,7 @@
 						</Sound>
 						<Sound Name="Phrase_27" ID="{E0C66A7D-5F6D-40E3-B636-F228983057D9}" ShortID="1020402763">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1962,6 +2097,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 27" ID="{0ADADFBC-8EB0-454E-A476-5218F633FB73}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -1980,6 +2119,7 @@
 						</Sound>
 						<Sound Name="Phrase_28" ID="{5ABFA560-16A8-4087-8021-B447222F365B}" ShortID="996637353">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -1992,6 +2132,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 28" ID="{5E0C0B3B-26CD-4B7D-AF5E-8C3E31748531}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2010,6 +2154,7 @@
 						</Sound>
 						<Sound Name="Phrase_29" ID="{EDB19BC2-2717-428A-BFFA-89DC9BE0324B}" ShortID="536955105">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2022,6 +2167,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 29" ID="{97307443-6E7C-42B9-BDCF-527BF5FF9C57}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2040,6 +2189,7 @@
 						</Sound>
 						<Sound Name="Phrase_30" ID="{FB341BB8-CF72-4703-8FCC-20514337A724}" ShortID="514589198">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2052,6 +2202,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 30" ID="{D815543D-006B-442C-9439-FA4F6BEC1F8A}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2070,6 +2224,7 @@
 						</Sound>
 						<Sound Name="Phrase_31" ID="{2BD22A3C-87B7-4A47-A27E-40771479A4BE}" ShortID="19573742">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2082,6 +2237,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 31" ID="{A6277E61-070B-4656-9295-3D0D0EABB97E}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2100,6 +2259,7 @@
 						</Sound>
 						<Sound Name="Phrase_32" ID="{170B35F8-6883-4566-87BD-4B677B46101C}" ShortID="178083186">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2112,6 +2272,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 32" ID="{6026BEB1-48AF-431D-9EAB-07747442FAF1}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2130,6 +2294,7 @@
 						</Sound>
 						<Sound Name="Phrase_33" ID="{D1677998-4C27-4DD2-8FC7-C66F179B80E5}" ShortID="921409726">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2142,6 +2307,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 33" ID="{138968D5-DB0A-422F-92B6-B5D6A6160CF3}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2160,6 +2329,7 @@
 						</Sound>
 						<Sound Name="Phrase_34" ID="{8C749BD9-2ADC-4A89-803E-CAA51EB76FB8}" ShortID="310905403">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2172,6 +2342,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 34" ID="{A0333FE5-5C0A-4E32-BA65-DEB48CB87D20}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2190,6 +2364,7 @@
 						</Sound>
 						<Sound Name="Phrase_35" ID="{84E2A118-44A1-44FD-8BD7-B16D406821A2}" ShortID="393479146">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2202,6 +2377,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 35" ID="{CC58B647-4421-46D8-B8D3-BCB2199CD06E}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2220,6 +2399,7 @@
 						</Sound>
 						<Sound Name="Phrase_36" ID="{A83F97DF-B356-4309-A71F-A46C2666124D}" ShortID="681810333">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2232,6 +2412,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 36" ID="{317CA742-521D-4998-8D06-D94B49420CC3}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2250,6 +2434,7 @@
 						</Sound>
 						<Sound Name="Phrase_37" ID="{B9420B02-5AA2-4D5D-BD91-0D1901FBD0CB}" ShortID="648637113">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2262,6 +2447,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 37" ID="{5C1F236E-B37B-49A7-BAE7-A7B013438FFA}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2280,6 +2469,7 @@
 						</Sound>
 						<Sound Name="Phrase_38" ID="{056DD598-3C3B-423E-BD11-8152C51B00C9}" ShortID="77398568">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2292,6 +2482,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 38" ID="{BAE8CD5D-0183-40B1-B700-5776A1580F10}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2310,6 +2504,7 @@
 						</Sound>
 						<Sound Name="Phrase_39" ID="{F68DB0B0-E6F9-4810-87AB-77E8459400D5}" ShortID="866747539">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2322,6 +2517,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 39" ID="{95814C11-51E5-4DDB-814D-183956087B36}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2340,6 +2539,7 @@
 						</Sound>
 						<Sound Name="Phrase_40" ID="{267D25AB-0836-4B9A-8837-1E7E2F663921}" ShortID="715110145">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2352,6 +2552,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 40" ID="{1904B95D-4838-4D73-822A-93FA255F1B0B}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2370,6 +2574,7 @@
 						</Sound>
 						<Sound Name="Phrase_41" ID="{1C1609F9-541F-43A0-A80A-DD1C5AC38622}" ShortID="121229380">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2382,6 +2587,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 41" ID="{988A7D7A-8197-47DB-8723-C25F096B3C28}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2400,6 +2609,7 @@
 						</Sound>
 						<Sound Name="Phrase_42" ID="{09749CEA-6E35-43BA-AB05-E220D930A79C}" ShortID="654669634">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2412,6 +2622,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 42" ID="{AAF2A9AF-D763-4170-8137-2066178FD1B3}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2430,6 +2644,7 @@
 						</Sound>
 						<Sound Name="Phrase_43" ID="{316AA0FE-16C8-4E1F-9E5C-F3E6AB331358}" ShortID="590125772">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2442,6 +2657,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 43" ID="{048E64F1-2719-4831-BF4E-408E25FD23E8}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2460,6 +2679,7 @@
 						</Sound>
 						<Sound Name="Phrase_44" ID="{5EFD10A8-5953-4BE3-BDFD-C00009E92EE2}" ShortID="522116855">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2472,6 +2692,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 44" ID="{9A05F81C-EA0D-49EF-8BF8-C0EC6BD7DA96}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2490,6 +2714,7 @@
 						</Sound>
 						<Sound Name="Phrase_45" ID="{A1309CD9-73EE-49D5-AE8C-E8A71C5B65FB}" ShortID="5881582">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2502,6 +2727,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 45" ID="{B0743844-7605-40B9-B5C8-66744FE416C9}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2520,6 +2749,7 @@
 						</Sound>
 						<Sound Name="Phrase_46" ID="{30815036-5322-4836-A8AB-AD1C64562FAB}" ShortID="848715742">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2532,6 +2762,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 46" ID="{F019CAB4-34E9-4D41-8967-4EF5C0D92C4C}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2550,6 +2784,7 @@
 						</Sound>
 						<Sound Name="Phrase_47" ID="{7DB51FE1-07C5-4D70-8CBE-36BC58ED3D7A}" ShortID="6530561">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2562,6 +2797,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 47" ID="{D4B890A1-6CE6-4287-AD1A-D1CB6347E372}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2580,6 +2819,7 @@
 						</Sound>
 						<Sound Name="Phrase_48" ID="{36F3BD23-D8E1-4D86-9264-A49218A560D2}" ShortID="417007592">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2592,6 +2832,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 48" ID="{73199912-866C-4BB5-A671-AC76F50088E8}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2610,6 +2854,7 @@
 						</Sound>
 						<Sound Name="Phrase_49" ID="{749DA6FC-A09E-442A-9EF3-F202342DD1BD}" ShortID="1069774873">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2622,6 +2867,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 49" ID="{EDAD5D4B-8EE6-4FE8-8742-315277676B39}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2640,6 +2889,7 @@
 						</Sound>
 						<Sound Name="Phrase_50" ID="{47A9C3F8-F56B-4096-A0CE-38662460FAC5}" ShortID="663089072">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2652,6 +2902,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 50" ID="{319E9208-A012-4391-8079-D1452D5C01EB}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2670,6 +2924,7 @@
 						</Sound>
 						<Sound Name="Phrase_51" ID="{DC2602F3-AEF2-440F-A390-3019D68463BA}" ShortID="262789622">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2682,6 +2937,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 51" ID="{1A9E96B9-F40A-4416-B464-1709D065F674}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2700,6 +2959,7 @@
 						</Sound>
 						<Sound Name="Phrase_52" ID="{9442D03D-FA5C-4635-A206-376F95144BB4}" ShortID="322852826">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2712,6 +2972,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 52" ID="{93834CB5-00A2-4081-82F0-1FD68EDE00E8}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2730,6 +2994,7 @@
 						</Sound>
 						<Sound Name="Phrase_53" ID="{9AF3A60C-B605-4759-AAFF-6D80E176C150}" ShortID="314641795">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2742,6 +3007,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 53" ID="{38541082-4B22-4929-9990-05F82CF10F11}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2760,6 +3029,7 @@
 						</Sound>
 						<Sound Name="Phrase_54" ID="{9626CC43-C473-4401-A932-C1153C3629CA}" ShortID="587046035">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2772,6 +3042,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 54" ID="{F8FAB2F8-2AD0-4CBF-9077-BF6F04F5890D}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2790,6 +3064,7 @@
 						</Sound>
 						<Sound Name="Phrase_55" ID="{14455013-BB5D-444D-B176-43934ABFAC3B}" ShortID="800924181">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2802,6 +3077,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 55" ID="{5C3A33E3-2C07-402D-B43E-DE73D9FD691C}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2820,6 +3099,7 @@
 						</Sound>
 						<Sound Name="Phrase_56" ID="{EAC2CDA2-AD42-47D9-8DFB-3FEFFC32FB3C}" ShortID="502208911">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2832,6 +3112,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 56" ID="{F985EDC8-0468-458B-97ED-F3DF01A968E1}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2850,6 +3134,7 @@
 						</Sound>
 						<Sound Name="Phrase_57" ID="{F9B4827B-9848-4A69-AE7C-EE706F2DB72F}" ShortID="288652389">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2862,6 +3147,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 57" ID="{868D2764-706B-4CD8-93B0-87792AC79732}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2880,6 +3169,7 @@
 						</Sound>
 						<Sound Name="Phrase_58" ID="{1E9CF389-4D9E-474D-8AC4-D8F2AFDB785D}" ShortID="1072469547">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2892,6 +3182,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 58" ID="{12A9AD81-50EF-47DC-956C-66F0FD8A3B80}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2910,6 +3204,7 @@
 						</Sound>
 						<Sound Name="Phrase_59" ID="{1B53DE6C-E608-456A-904E-EF038BB43412}" ShortID="917613245">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2922,6 +3217,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 59" ID="{0B7CF3AF-FB15-4165-AC5D-F20A4060DED3}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2940,6 +3239,7 @@
 						</Sound>
 						<Sound Name="Phrase_60" ID="{CBDD53FE-EEC4-4D69-98E5-B81620C87E98}" ShortID="842396528">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2952,6 +3252,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 60" ID="{4E8ED527-D7AF-4D9D-81C3-5A253B9E206A}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -2970,6 +3274,7 @@
 						</Sound>
 						<Sound Name="Phrase_61" ID="{2CF120F3-EC1C-464B-8DEB-2E864778BF6B}" ShortID="863756177">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -2982,6 +3287,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 61" ID="{89003D79-ADFE-4564-BFC4-F3172F3DA363}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3000,6 +3309,7 @@
 						</Sound>
 						<Sound Name="Phrase_62" ID="{8DB54CE8-521E-4C63-B115-C3A6F3BD71F9}" ShortID="889148276">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3012,6 +3322,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 62" ID="{8A25E748-86C6-4254-9BB7-C85CE0C2AD3F}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3030,6 +3344,7 @@
 						</Sound>
 						<Sound Name="Phrase_63" ID="{F6560E8D-234B-4E7E-A48F-FD741E0A10E9}" ShortID="148039415">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3042,6 +3357,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 63" ID="{7124B4DC-925C-4948-A103-39B6A6C9AE49}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3060,6 +3379,7 @@
 						</Sound>
 						<Sound Name="Phrase_64" ID="{7DDE00EE-A129-45EA-9472-340ACBA78418}" ShortID="1005854635">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3072,6 +3392,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 64" ID="{25A039A2-FBE1-4C95-8A4C-1405AEA61998}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3090,6 +3414,7 @@
 						</Sound>
 						<Sound Name="Phrase_65" ID="{59D1423C-5740-4049-A55C-F15019933BBC}" ShortID="255761368">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3102,6 +3427,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 65" ID="{55F89049-9CFC-4A8A-A2C7-EEF25B4B35AE}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3120,6 +3449,7 @@
 						</Sound>
 						<Sound Name="Phrase_66" ID="{F680D6E7-88ED-4A1B-AD20-09E27AD75B69}" ShortID="165005033">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3132,6 +3462,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 66" ID="{AE79B2B4-FB7E-4CF9-B995-4A1AA0711774}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3150,6 +3484,7 @@
 						</Sound>
 						<Sound Name="Phrase_67" ID="{E1171B3D-F75B-4225-AB79-24A8535E367D}" ShortID="1067749595">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3162,6 +3497,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 67" ID="{C6664C94-FD05-45C9-AD68-87A818C7A076}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3180,6 +3519,7 @@
 						</Sound>
 						<Sound Name="Phrase_68" ID="{B2F111C2-FEDE-4CFE-9785-78218EE63994}" ShortID="706513312">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3192,6 +3532,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 68" ID="{19E04D2F-5100-4421-B407-1F10A9A37FFD}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3210,6 +3554,7 @@
 						</Sound>
 						<Sound Name="Phrase_69" ID="{33FA0018-9636-400C-8BA3-FAC22D7A61B2}" ShortID="431464760">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3222,6 +3567,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 69" ID="{44C7B90A-8ADD-4245-B21F-9855EB65DDB9}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3240,6 +3589,7 @@
 						</Sound>
 						<Sound Name="Phrase_70" ID="{EBF2EC2F-995E-44F8-80CD-1C61EF368FFB}" ShortID="66815113">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3252,6 +3602,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 70" ID="{810A1F8A-0BE9-464B-A799-392C04327EA5}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3270,6 +3624,7 @@
 						</Sound>
 						<Sound Name="Phrase_71" ID="{8BBBCCDA-5613-450F-9D9F-BC50F659E76E}" ShortID="425430573">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3282,6 +3637,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 72" ID="{32A2A520-3D29-49BE-86BD-C52FBE04FCD8}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3300,6 +3659,7 @@
 						</Sound>
 						<Sound Name="Phrase_72" ID="{C92643D2-E88E-4B22-B01E-E60AAEE40025}" ShortID="188073277">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3312,6 +3672,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 73" ID="{B89DAF52-5990-4A83-B118-3D03593EF47C}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3330,6 +3694,7 @@
 						</Sound>
 						<Sound Name="Phrase_73" ID="{D8CACB35-677B-4C53-B65E-9CB9301CB5FF}" ShortID="317998768">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3342,6 +3707,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 74" ID="{40F33B0F-A2A8-49E4-BFAD-A34CC0BB6AC3}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3360,6 +3729,7 @@
 						</Sound>
 						<Sound Name="Phrase_74" ID="{480C3481-BDC1-4FF9-86DB-EA18143D8DBC}" ShortID="850176233">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3372,6 +3742,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 75" ID="{7CD787EE-D694-4C6F-A8D6-2B5C563020CC}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>
@@ -3390,6 +3764,7 @@
 						</Sound>
 						<Sound Name="Phrase_75" ID="{89444B2E-2EF0-435F-99ED-49E8C05ADAE9}" ShortID="1037363991">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
@@ -3402,6 +3777,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="_ 76" ID="{A7EA936A-BF5B-4D04-AC9A-39A08CE80902}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{64A43D05-DB38-4046-BBFE-F86EA7985956}"/>

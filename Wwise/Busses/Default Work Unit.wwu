@@ -2883,7 +2883,15 @@
 										</Property>
 									</PropertyList>
 								</Bus>
-								<Bus Name="Blood_Splatter" ID="{522B2F1E-8AB4-4983-BF19-78F2EAAD23E6}"/>
+								<Bus Name="Blood_Splatter" ID="{522B2F1E-8AB4-4983-BF19-78F2EAAD23E6}">
+									<PropertyList>
+										<Property Name="BusVolume" Type="Real64">
+											<ValueList>
+												<Value>-5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+								</Bus>
 								<Bus Name="Message_Teleport" ID="{44272B2E-C4BA-40A1-BA66-D994EB650EC2}"/>
 								<Bus Name="Footsteps" ID="{6041EA8D-56A8-4DBF-AABE-6BF77345F607}"/>
 							</ChildrenList>

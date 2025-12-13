@@ -54,6 +54,13 @@ public class AttackScript : MonoBehaviour
             Rigidbody rb = projectilePrefab.GetComponent<Rigidbody>();
             rb.AddForce(projectilePrefab.transform.forward * 18f, ForceMode.Impulse);
 
+            // Update phrase spatialization to track this new projectile
+            CombatMusicController controller = FindObjectOfType<CombatMusicController>();
+            if (controller != null)
+            {
+                controller.UpdatePhraseProjectile(projectilePrefab);
+            }
+
             StartCoroutine(LerpSaxAnim());
         }
 
